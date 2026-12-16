@@ -1,77 +1,7157 @@
 {
-  "version": 6,
+  "packName": "Official FitnessLog Complete Master Pack v10",
+  "packId": "pack_official_complete_master_v7",
+  "version": 9,
   "profileId": "default_profile",
-  "exportedAt": "2026-11-07T12:00:00.000Z",
+  "exportedAt": "2026-12-16T18:00:00.000Z",
   "categories": [
     {
-      "id": "group_strength",
+      "id": "group_equipment",
       "name": {
-        "en": "Strength & Power",
-        "et": "Jõud & Võimsus"
+        "en": "Equipment",
+        "es": "Equipamiento",
+        "fr": "Équipement",
+        "de": "Ausrüstung",
+        "et": "Varustus"
       },
       "orderIndex": 0
+    },
+    {
+      "id": "group_muscles",
+      "name": {
+        "en": "Muscles",
+        "es": "Músculos",
+        "fr": "Muscles",
+        "de": "Muskeln",
+        "et": "Lihased"
+      },
+      "orderIndex": 1
+    },
+    {
+      "id": "group_movement_pattern",
+      "name": {
+        "en": "Movement Pattern",
+        "es": "Patrón de movimiento",
+        "fr": "Schéma de mouvement",
+        "de": "Bewegungsmuster",
+        "et": "Liikumismuster"
+      },
+      "orderIndex": 2
+    },
+    {
+      "id": "group_mechanic",
+      "name": {
+        "en": "Mechanic",
+        "es": "Mecánica",
+        "fr": "Mécanique",
+        "de": "Mechanik",
+        "et": "Mehaanika"
+      },
+      "orderIndex": 3
+    },
+    {
+      "id": "group_laterality",
+      "name": {
+        "en": "Laterality",
+        "es": "Lateralidad",
+        "fr": "Latéralité",
+        "de": "Lateralität",
+        "et": "Lateraalsus"
+      },
+      "orderIndex": 4
+    },
+    {
+      "id": "group_force_type",
+      "name": {
+        "en": "Force Type",
+        "es": "Tipo de fuerza",
+        "fr": "Type de force",
+        "de": "Kraftart",
+        "et": "Jõutüüp"
+      },
+      "orderIndex": 5
+    },
+    {
+      "id": "group_discipline",
+      "name": {
+        "en": "Discipline",
+        "es": "Disciplina",
+        "fr": "Discipline",
+        "de": "Disziplin",
+        "et": "Distsipliin"
+      },
+      "orderIndex": 6
+    },
+    {
+      "id": "group_general",
+      "name": {
+        "en": "General",
+        "es": "General",
+        "fr": "Général",
+        "de": "Allgemein",
+        "et": "Üldine"
+      },
+      "orderIndex": 7
     }
   ],
   "tags": [
     {
+      "id": "tag_barbell",
+      "name": {
+        "en": "Barbell",
+        "es": "Barra",
+        "fr": "Barre",
+        "de": "Langhantel",
+        "et": "Kang"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_dumbbell",
+      "name": {
+        "en": "Dumbbell",
+        "es": "Mancuerna",
+        "fr": "Haltère",
+        "de": "Kurzhantel",
+        "et": "Hantel"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_cable",
+      "name": {
+        "en": "Cable",
+        "es": "Polea",
+        "fr": "Poulie",
+        "de": "Kabelzug",
+        "et": "Plokisüsteem"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_machine",
+      "name": {
+        "en": "Machine",
+        "es": "Máquina",
+        "fr": "Machine",
+        "de": "Maschine",
+        "et": "Masin"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_bodyweight",
+      "name": {
+        "en": "Bodyweight",
+        "es": "Peso corporal",
+        "fr": "Poids de corps",
+        "de": "Körpergewicht",
+        "et": "Keharaskus"
+      },
+      "category_group": "group_equipment"
+    },
+    {
       "id": "tag_chest",
       "name": {
         "en": "Chest",
+        "es": "Pecho",
+        "fr": "Pectoraux",
+        "de": "Brust",
         "et": "Rind"
       },
-      "category_group": "group_strength"
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_back",
+      "name": {
+        "en": "Back",
+        "es": "Espalda",
+        "fr": "Dos",
+        "de": "Rücken",
+        "et": "Selg"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_quads",
+      "name": {
+        "en": "Quads",
+        "es": "Cuádriceps",
+        "fr": "Quadriceps",
+        "de": "Quadrizeps",
+        "et": "Nelipea"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_hamstrings",
+      "name": {
+        "en": "Hamstrings",
+        "es": "Isquiotibiales",
+        "fr": "Ischio-jambiers",
+        "de": "Beinbeuger",
+        "et": "Tagareis"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_shoulders",
+      "name": {
+        "en": "Shoulders",
+        "es": "Hombros",
+        "fr": "Épaules",
+        "de": "Schultern",
+        "et": "Õlad"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_biceps",
+      "name": {
+        "en": "Biceps",
+        "es": "Bíceps",
+        "fr": "Biceps",
+        "de": "Bizeps",
+        "et": "Biitseps"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_triceps",
+      "name": {
+        "en": "Triceps",
+        "es": "Tríceps",
+        "fr": "Triceps",
+        "de": "Trizeps",
+        "et": "Triitseps"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_core",
+      "name": {
+        "en": "Core",
+        "es": "Core",
+        "fr": "Gainage",
+        "de": "Rumpf",
+        "et": "Keretreening"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_glutes",
+      "name": {
+        "en": "Glutes",
+        "es": "Glúteos",
+        "fr": "Fessiers",
+        "de": "Gesäß",
+        "et": "Tuharad"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_calves",
+      "name": {
+        "en": "Calves",
+        "es": "Pantorrillas",
+        "fr": "Mollets",
+        "de": "Waden",
+        "et": "Sääred"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_horizontal_push",
+      "name": {
+        "en": "Horizontal Push",
+        "es": "Empuje horizontal",
+        "fr": "Poussée horizontale",
+        "de": "Horizontaler Druck",
+        "et": "Horisontaalne surumine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_horizontal_pull",
+      "name": {
+        "en": "Horizontal Pull",
+        "es": "Tracción horizontal",
+        "fr": "Tirage horizontal",
+        "de": "Horizontaler Zug",
+        "et": "Horisontaalne tõmme"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_vertical_push",
+      "name": {
+        "en": "Vertical Push",
+        "es": "Empuje vertical",
+        "fr": "Poussée verticale",
+        "de": "Vertikaler Druck",
+        "et": "Vertikaalne surumine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_vertical_pull",
+      "name": {
+        "en": "Vertical Pull",
+        "es": "Tracción vertical",
+        "fr": "Tirage vertical",
+        "de": "Vertikaler Zug",
+        "et": "Vertikaalne tõmme"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_squat",
+      "name": {
+        "en": "Squat",
+        "es": "Sentadilla",
+        "fr": "Squat",
+        "de": "Kniebeuge",
+        "et": "Kükk"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_hinge",
+      "name": {
+        "en": "Hinge",
+        "es": "Bisagra de cadera",
+        "fr": "Hinge",
+        "de": "Hüftbeuge",
+        "et": "Puusa painutus"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_lunge",
+      "name": {
+        "en": "Lunge",
+        "es": "Zancada",
+        "fr": "Fente",
+        "de": "Ausfallschritt",
+        "et": "Väljaaste"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_carry",
+      "name": {
+        "en": "Carry",
+        "es": "Paseo de granjero",
+        "fr": "Porté",
+        "de": "Tragen",
+        "et": "Kandmine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_compound",
+      "name": {
+        "en": "Compound",
+        "es": "Poliarticular",
+        "fr": "Polyarticulaire",
+        "de": "Mehrgelenkig",
+        "et": "Kompleks"
+      },
+      "category_group": "group_mechanic"
+    },
+    {
+      "id": "tag_isolation",
+      "name": {
+        "en": "Isolation",
+        "es": "Aislamiento",
+        "fr": "Isolation",
+        "de": "Isolation",
+        "et": "Isolatsioon"
+      },
+      "category_group": "group_mechanic"
+    },
+    {
+      "id": "tag_bilateral",
+      "name": {
+        "en": "Bilateral",
+        "es": "Bilateral",
+        "fr": "Bilatéral",
+        "de": "Bilateral",
+        "et": "Bilateraalne"
+      },
+      "category_group": "group_laterality"
+    },
+    {
+      "id": "tag_unilateral",
+      "name": {
+        "en": "Unilateral",
+        "es": "Unilateral",
+        "fr": "Unilatéral",
+        "de": "Unilateral",
+        "et": "Unilateraalne"
+      },
+      "category_group": "group_laterality"
+    },
+    {
+      "id": "tag_push",
+      "name": {
+        "en": "Push",
+        "es": "Empuje",
+        "fr": "Poussée",
+        "de": "Drücken",
+        "et": "Surumine"
+      },
+      "category_group": "group_force_type"
+    },
+    {
+      "id": "tag_pull",
+      "name": {
+        "en": "Pull",
+        "es": "Tracción",
+        "fr": "Tirage",
+        "de": "Ziehen",
+        "et": "Tõmme"
+      },
+      "category_group": "group_force_type"
+    },
+    {
+      "id": "tag_dynamic_carry",
+      "name": {
+        "en": "Dynamic Carry",
+        "es": "Transporte dinámico",
+        "fr": "Porté dynamique",
+        "de": "Dynamisches Tragen",
+        "et": "Dünaamiline kandmine"
+      },
+      "category_group": "group_force_type"
+    },
+    {
+      "id": "tag_hold",
+      "name": {
+        "en": "Hold",
+        "es": "Isometría",
+        "fr": "Maintien",
+        "de": "Halten",
+        "et": "Hoidmine"
+      },
+      "category_group": "group_force_type"
+    },
+    {
+      "id": "tag_powerlifting",
+      "name": {
+        "en": "Powerlifting",
+        "es": "Powerlifting",
+        "fr": "Powerlifting",
+        "de": "Powerlifting",
+        "et": "Jõutõstmine"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_bodybuilding",
+      "name": {
+        "en": "Bodybuilding",
+        "es": "Culturismo",
+        "fr": "Culturisme",
+        "de": "Bodybuilding",
+        "et": "Kulturism"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_calisthenics",
+      "name": {
+        "en": "Calisthenics",
+        "es": "Calistenia",
+        "fr": "Calisthénie",
+        "de": "Calisthenics",
+        "et": "Kalisteenika"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_olympic_weightlifting",
+      "name": {
+        "en": "Olympic Weightlifting",
+        "es": "Halterofilia",
+        "fr": "Haltérophilie",
+        "de": "Gewichtheben",
+        "et": "Olümpiatõstmine"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_athletics",
+      "name": {
+        "en": "Athletics",
+        "es": "Atletismo",
+        "fr": "Athlétisme",
+        "de": "Leichtathletik",
+        "et": "Kergejõustik"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_mobility",
+      "name": {
+        "en": "Mobility",
+        "es": "Movilidad",
+        "fr": "Mobilité",
+        "de": "Mobilität",
+        "et": "Mobiilsus"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_resistance_band",
+      "name": {
+        "en": "Resistance Band",
+        "es": "Banda de resistencia",
+        "fr": "Bande de résistance",
+        "de": "Widerstandsband",
+        "et": "Kummilint"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_kettlebell",
+      "name": {
+        "en": "Kettlebell",
+        "es": "Pesa rusa",
+        "fr": "Kettlebell",
+        "de": "Kettlebell",
+        "et": "Sangpomm"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_suspension_trainer",
+      "name": {
+        "en": "Suspension Trainer / Rings",
+        "es": "Entrenador de suspensión / anillas",
+        "fr": "Sangles de suspension / anneaux",
+        "de": "Schlingentrainer / Ringe",
+        "et": "Ripptrenažöör / rõngad"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_medicine_ball",
+      "name": {
+        "en": "Medicine Ball",
+        "es": "Balón medicinal",
+        "fr": "Ballon médicinal",
+        "de": "Medizinball",
+        "et": "Meditsiinipall"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_smith_machine",
+      "name": {
+        "en": "Smith Machine",
+        "es": "Máquina Smith",
+        "fr": "Machine Smith",
+        "de": "Smith-Maschine",
+        "et": "Smithi masin"
+      },
+      "category_group": "group_equipment"
+    },
+    {
+      "id": "tag_forearms",
+      "name": {
+        "en": "Forearms",
+        "es": "Antebrazos",
+        "fr": "Avant-bras",
+        "de": "Unterarme",
+        "et": "Küünarvarred"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_adductors",
+      "name": {
+        "en": "Adductors",
+        "es": "Aductores",
+        "fr": "Adducteurs",
+        "de": "Adduktoren",
+        "et": "Lähendajad"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_abductors",
+      "name": {
+        "en": "Abductors",
+        "es": "Abductores",
+        "fr": "Abducteurs",
+        "de": "Abduktoren",
+        "et": "Eemaldajad"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_rotation",
+      "name": {
+        "en": "Rotation",
+        "es": "Rotación",
+        "fr": "Rotation",
+        "de": "Rotation",
+        "et": "Pööramine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_anti_rotation",
+      "name": {
+        "en": "Anti-Rotation",
+        "es": "Antirrotación",
+        "fr": "Anti-rotation",
+        "de": "Anti-Rotation",
+        "et": "Pööramisvastane liikumine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_locomotion",
+      "name": {
+        "en": "Locomotion",
+        "es": "Locomoción",
+        "fr": "Locomotion",
+        "de": "Fortbewegung",
+        "et": "Liikumine"
+      },
+      "category_group": "group_movement_pattern"
+    },
+    {
+      "id": "tag_cardio",
+      "name": {
+        "en": "Cardio",
+        "es": "Cardio",
+        "fr": "Cardio",
+        "de": "Cardio",
+        "et": "Kardiotreening"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_plyometrics",
+      "name": {
+        "en": "Plyometrics",
+        "es": "Pliometría",
+        "fr": "Pliométrie",
+        "de": "Plyometrie",
+        "et": "Plüomeetria"
+      },
+      "category_group": "group_discipline"
+    },
+    {
+      "id": "tag_flexibility",
+      "name": {
+        "en": "Flexibility",
+        "es": "Flexibilidad",
+        "fr": "Souplesse",
+        "de": "Beweglichkeit",
+        "et": "Painduvus"
+      },
+      "category_group": "group_discipline"
     }
   ],
   "exercises": [
     {
-      "id": "ex_sample_bench",
+      "id": "ex_barbell_bench_press",
       "name": {
-        "en": "Barbell Bench Press",
-        "et": "Lamades surumine kangiga"
+        "en": "Bench Press",
+        "et": "Lamades surumine",
+        "es": "Press de banca",
+        "fr": "Développé couché",
+        "de": "Bankdrücken"
       },
       "description": {
-        "en": "Lie flat on the bench, unrack the bar...",
-        "et": "Lama pingil, võta kang hoidjalt..."
+        "en": "Bench Press exercise.",
+        "et": "Lamades surumine harjutus.",
+        "es": "Ejercicio de Press de banca.",
+        "fr": "Exercice de Développé couché.",
+        "de": "Bankdrücken-Übung."
       },
-      "tags": ["tag_chest"],
-      "variants": ["wide_grip", "close_grip"],
-      "variantNameMaps": {
-        "wide_grip": {
-          "en": "Wide Grip",
-          "et": "Lai haare"
+      "tags": [
+        "tag_barbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_powerlifting",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
         }
+      }
+    },
+    {
+      "id": "ex_incline_barbell_bench_press",
+      "name": {
+        "en": "Incline Bench Press",
+        "et": "Kaldpingil surumine",
+        "es": "Press de banca inclinado",
+        "fr": "Développé incliné",
+        "de": "Schrägbankdrücken"
       },
-      "photos": [],
-      "videos": [],
-      "useWeight": true,
-      "useReps": true,
-      "useTime": false,
-      "useDistance": false
+      "description": {
+        "en": "Incline Bench Press exercise.",
+        "et": "Kaldpingil surumine harjutus.",
+        "es": "Ejercicio de Press de banca inclinado.",
+        "fr": "Exercice de Développé incliné.",
+        "de": "Schrägbankdrücken-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_decline_barbell_bench_press",
+      "name": {
+        "en": "Decline Bench Press",
+        "et": "Negatiivse kaldega surumine",
+        "es": "Press de banca declinado",
+        "fr": "Développé décliné",
+        "de": "Negativbankdrücken"
+      },
+      "description": {
+        "en": "Decline Bench Press exercise.",
+        "et": "Negatiivse kaldega surumine harjutus.",
+        "es": "Ejercicio de Press de banca declinado.",
+        "fr": "Exercice de Développé décliné.",
+        "de": "Negativbankdrücken-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_bench_press",
+      "name": {
+        "en": "Dumbbell Bench Press",
+        "et": "Hantlitega lamades surumine",
+        "es": "Press de banca con mancuernas",
+        "fr": "Développé couché avec haltères",
+        "de": "Kurzhantel-Bankdrücken"
+      },
+      "description": {
+        "en": "Dumbbell Bench Press exercise.",
+        "et": "Hantlitega lamades surumine harjutus.",
+        "es": "Ejercicio de Press de banca con mancuernas.",
+        "fr": "Exercice de Développé couché avec haltères.",
+        "de": "Kurzhantel-Bankdrücken-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_incline_dumbbell_press",
+      "name": {
+        "en": "Incline Dumbbell Press",
+        "et": "Kaldpingil hantlitega surumine",
+        "es": "Press inclinado con mancuernas",
+        "fr": "Développé incliné avec haltères",
+        "de": "Schrägbankdrücken mit Kurzhanteln"
+      },
+      "description": {
+        "en": "Incline Dumbbell Press exercise.",
+        "et": "Kaldpingil hantlitega surumine harjutus.",
+        "es": "Ejercicio de Press inclinado con mancuernas.",
+        "fr": "Exercice de Développé incliné avec haltères.",
+        "de": "Schrägbankdrücken mit Kurzhanteln-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_push_up",
+      "name": {
+        "en": "Push-Up",
+        "et": "Kätekõverdus",
+        "es": "Flexión",
+        "fr": "Pompe",
+        "de": "Liegestütz"
+      },
+      "description": {
+        "en": "Push-Up exercise.",
+        "et": "Kätekõverdus harjutus.",
+        "es": "Ejercicio de Flexión.",
+        "fr": "Exercice de Pompe.",
+        "de": "Liegestütz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dip",
+      "name": {
+        "en": "Dip",
+        "et": "Toeng",
+        "es": "Fondo en paralelas",
+        "fr": "Dips",
+        "de": "Barrenstütz"
+      },
+      "description": {
+        "en": "Dip exercise.",
+        "et": "Toeng harjutus.",
+        "es": "Ejercicio de Fondo en paralelas.",
+        "fr": "Exercice de Dips.",
+        "de": "Barrenstütz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_chest",
+        "tag_triceps",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_chest_fly",
+      "name": {
+        "en": "Cable Chest Fly",
+        "et": "Ristivedu plokil",
+        "es": "Aperturas de pecho en polea",
+        "fr": "Écarté à la poulie",
+        "de": "Kabelzug-Flys"
+      },
+      "description": {
+        "en": "Cable Chest Fly exercise.",
+        "et": "Ristivedu plokil harjutus.",
+        "es": "Ejercicio de Aperturas de pecho en polea.",
+        "fr": "Exercice de Écarté à la poulie.",
+        "de": "Kabelzug-Flys-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_chest_fly",
+      "name": {
+        "en": "Dumbbell Chest Fly",
+        "et": "Hantlitega lendamine",
+        "es": "Aperturas con mancuernas",
+        "fr": "Écarté avec haltères",
+        "de": "Kurzhantel-Flys"
+      },
+      "description": {
+        "en": "Dumbbell Chest Fly exercise.",
+        "et": "Hantlitega lendamine harjutus.",
+        "es": "Ejercicio de Aperturas con mancuernas.",
+        "fr": "Exercice de Écarté avec haltères.",
+        "de": "Kurzhantel-Flys-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_machine_chest_press",
+      "name": {
+        "en": "Machine Chest Press",
+        "et": "Rinnalt surumine masinal",
+        "es": "Press de pecho en máquina",
+        "fr": "Presse pectorale",
+        "de": "Brustpresse"
+      },
+      "description": {
+        "en": "Machine Chest Press exercise.",
+        "et": "Rinnalt surumine masinal harjutus.",
+        "es": "Ejercicio de Press de pecho en máquina.",
+        "fr": "Exercice de Presse pectorale.",
+        "de": "Brustpresse-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_pec_deck",
+      "name": {
+        "en": "Pec Deck",
+        "et": "Rinnalihase lendamine masinal",
+        "es": "Contractora de pecho",
+        "fr": "Pec deck",
+        "de": "Butterfly-Maschine"
+      },
+      "description": {
+        "en": "Pec Deck exercise.",
+        "et": "Rinnalihase lendamine masinal harjutus.",
+        "es": "Ejercicio de Contractora de pecho.",
+        "fr": "Exercice de Pec deck.",
+        "de": "Butterfly-Maschine-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_crossover",
+      "name": {
+        "en": "Cable Crossover",
+        "et": "Plokkide ristivedu",
+        "es": "Cruce de poleas",
+        "fr": "Vis-à-vis à la poulie",
+        "de": "Kabelzug-Crossover"
+      },
+      "description": {
+        "en": "Cable Crossover exercise.",
+        "et": "Plokkide ristivedu harjutus.",
+        "es": "Ejercicio de Cruce de poleas.",
+        "fr": "Exercice de Vis-à-vis à la poulie.",
+        "de": "Kabelzug-Crossover-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_chest",
+        "tag_horizontal_push",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_pull_up",
+      "name": {
+        "en": "Pull-Up",
+        "et": "Lõuatõmme",
+        "es": "Dominada",
+        "fr": "Traction",
+        "de": "Klimmzug"
+      },
+      "description": {
+        "en": "Pull-Up exercise.",
+        "et": "Lõuatõmme harjutus.",
+        "es": "Ejercicio de Dominada.",
+        "fr": "Exercice de Traction.",
+        "de": "Klimmzug-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_back",
+        "tag_biceps",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_chin_up",
+      "name": {
+        "en": "Chin-Up",
+        "et": "Althaardega lõuatõmme",
+        "es": "Dominada supina",
+        "fr": "Traction supination",
+        "de": "Klimmzug im Untergriff"
+      },
+      "description": {
+        "en": "Chin-Up exercise.",
+        "et": "Althaardega lõuatõmme harjutus.",
+        "es": "Ejercicio de Dominada supina.",
+        "fr": "Exercice de Traction supination.",
+        "de": "Klimmzug im Untergriff-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_back",
+        "tag_biceps",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_lat_pulldown",
+      "name": {
+        "en": "Lat Pulldown",
+        "et": "Ülalt ploki allatõmme",
+        "es": "Jalón al pecho",
+        "fr": "Tirage vertical",
+        "de": "Latzug"
+      },
+      "description": {
+        "en": "Lat Pulldown exercise.",
+        "et": "Ülalt ploki allatõmme harjutus.",
+        "es": "Ejercicio de Jalón al pecho.",
+        "fr": "Exercice de Tirage vertical.",
+        "de": "Latzug-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_back",
+        "tag_biceps",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_bent_over_row",
+      "name": {
+        "en": "Bent-Over Barbell Row",
+        "et": "Kummargil kangiga sõudmine",
+        "es": "Remo con barra inclinado",
+        "fr": "Rowing barre buste penché",
+        "de": "Vorgebeugtes Langhantelrudern"
+      },
+      "description": {
+        "en": "Bent-Over Barbell Row exercise.",
+        "et": "Kummargil kangiga sõudmine harjutus.",
+        "es": "Ejercicio de Remo con barra inclinado.",
+        "fr": "Exercice de Rowing barre buste penché.",
+        "de": "Vorgebeugtes Langhantelrudern-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_row",
+      "name": {
+        "en": "Dumbbell Row",
+        "et": "Hantliga sõudmine",
+        "es": "Remo con mancuerna",
+        "fr": "Rowing avec haltère",
+        "de": "Kurzhantelrudern"
+      },
+      "description": {
+        "en": "Dumbbell Row exercise.",
+        "et": "Hantliga sõudmine harjutus.",
+        "es": "Ejercicio de Remo con mancuerna.",
+        "fr": "Exercice de Rowing avec haltère.",
+        "de": "Kurzhantelrudern-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_seated_cable_row",
+      "name": {
+        "en": "Seated Cable Row",
+        "et": "Istudes plokil sõudmine",
+        "es": "Remo sentado en polea",
+        "fr": "Rowing assis à la poulie",
+        "de": "Kabelrudern sitzend"
+      },
+      "description": {
+        "en": "Seated Cable Row exercise.",
+        "et": "Istudes plokil sõudmine harjutus.",
+        "es": "Ejercicio de Remo sentado en polea.",
+        "fr": "Exercice de Rowing assis à la poulie.",
+        "de": "Kabelrudern sitzend-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_chest_supported_row",
+      "name": {
+        "en": "Chest-Supported Row",
+        "et": "Rinnatoega sõudmine",
+        "es": "Remo con pecho apoyado",
+        "fr": "Rowing avec poitrine appuyée",
+        "de": "Brustgestütztes Rudern"
+      },
+      "description": {
+        "en": "Chest-Supported Row exercise.",
+        "et": "Rinnatoega sõudmine harjutus.",
+        "es": "Ejercicio de Remo con pecho apoyado.",
+        "fr": "Exercice de Rowing avec poitrine appuyée.",
+        "de": "Brustgestütztes Rudern-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_inverted_row",
+      "name": {
+        "en": "Inverted Row",
+        "et": "Kehatõmme",
+        "es": "Remo invertido",
+        "fr": "Rowing inversé",
+        "de": "Umgekehrtes Rudern"
+      },
+      "description": {
+        "en": "Inverted Row exercise.",
+        "et": "Kehatõmme harjutus.",
+        "es": "Ejercicio de Remo invertido.",
+        "fr": "Exercice de Rowing inversé.",
+        "de": "Umgekehrtes Rudern-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_straight_arm_pulldown",
+      "name": {
+        "en": "Straight-Arm Pulldown",
+        "et": "Sirgete kätega ploki allatõmme",
+        "es": "Jalón con brazos rectos",
+        "fr": "Tirage bras tendus",
+        "de": "Pullover am Kabelzug mit gestreckten Armen"
+      },
+      "description": {
+        "en": "Straight-Arm Pulldown exercise.",
+        "et": "Sirgete kätega ploki allatõmme harjutus.",
+        "es": "Ejercicio de Jalón con brazos rectos.",
+        "fr": "Exercice de Tirage bras tendus.",
+        "de": "Pullover am Kabelzug mit gestreckten Armen-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_back",
+        "tag_vertical_pull",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_machine_high_row",
+      "name": {
+        "en": "Machine High Row",
+        "et": "Kõrgelt sõudmine masinal",
+        "es": "Remo alto en máquina",
+        "fr": "Rowing haut à la machine",
+        "de": "High Row an der Maschine"
+      },
+      "description": {
+        "en": "Machine High Row exercise.",
+        "et": "Kõrgelt sõudmine masinal harjutus.",
+        "es": "Ejercicio de Remo alto en máquina.",
+        "fr": "Exercice de Rowing haut à la machine.",
+        "de": "High Row an der Maschine-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_back",
+        "tag_biceps",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_shrug",
+      "name": {
+        "en": "Barbell Shrug",
+        "et": "Kangiga õlakehitus",
+        "es": "Encogimiento con barra",
+        "fr": "Haussement d'épaules à la barre",
+        "de": "Langhantel-Shrugs"
+      },
+      "description": {
+        "en": "Barbell Shrug exercise.",
+        "et": "Kangiga õlakehitus harjutus.",
+        "es": "Ejercicio de Encogimiento con barra.",
+        "fr": "Exercice de Haussement d'épaules à la barre.",
+        "de": "Langhantel-Shrugs-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_back",
+        "tag_shoulders",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_back_extension",
+      "name": {
+        "en": "Back Extension",
+        "et": "Seljasirutus",
+        "es": "Extensión de espalda",
+        "fr": "Extension du dos",
+        "de": "Rückenstrecken"
+      },
+      "description": {
+        "en": "Back Extension exercise.",
+        "et": "Seljasirutus harjutus.",
+        "es": "Ejercicio de Extensión de espalda.",
+        "fr": "Exercice de Extension du dos.",
+        "de": "Rückenstrecken-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_back",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_overhead_press",
+      "name": {
+        "en": "Overhead Press",
+        "et": "Õlapress kangiga",
+        "es": "Press militar",
+        "fr": "Développé militaire",
+        "de": "Schulterdrücken"
+      },
+      "description": {
+        "en": "Overhead Press exercise.",
+        "et": "Õlapress kangiga harjutus.",
+        "es": "Ejercicio de Press militar.",
+        "fr": "Exercice de Développé militaire.",
+        "de": "Schulterdrücken-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_shoulders",
+        "tag_vertical_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_powerlifting",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_shoulder_press",
+      "name": {
+        "en": "Dumbbell Shoulder Press",
+        "et": "Hantlitega õlapress",
+        "es": "Press de hombros con mancuernas",
+        "fr": "Développé épaules avec haltères",
+        "de": "Kurzhantel-Schulterdrücken"
+      },
+      "description": {
+        "en": "Dumbbell Shoulder Press exercise.",
+        "et": "Hantlitega õlapress harjutus.",
+        "es": "Ejercicio de Press de hombros con mancuernas.",
+        "fr": "Exercice de Développé épaules avec haltères.",
+        "de": "Kurzhantel-Schulterdrücken-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_shoulders",
+        "tag_vertical_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_machine_shoulder_press",
+      "name": {
+        "en": "Machine Shoulder Press",
+        "et": "Õlapress masinal",
+        "es": "Press de hombros en máquina",
+        "fr": "Presse épaules à la machine",
+        "de": "Schulterpresse"
+      },
+      "description": {
+        "en": "Machine Shoulder Press exercise.",
+        "et": "Õlapress masinal harjutus.",
+        "es": "Ejercicio de Press de hombros en máquina.",
+        "fr": "Exercice de Presse épaules à la machine.",
+        "de": "Schulterpresse-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_shoulders",
+        "tag_vertical_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_lateral_raise_dumbbell",
+      "name": {
+        "en": "Dumbbell Lateral Raise",
+        "et": "Hantlitega küljetõste",
+        "es": "Elevación lateral con mancuernas",
+        "fr": "Élévation latérale avec haltères",
+        "de": "Seitheben mit Kurzhanteln"
+      },
+      "description": {
+        "en": "Dumbbell Lateral Raise exercise.",
+        "et": "Hantlitega küljetõste harjutus.",
+        "es": "Ejercicio de Elevación lateral con mancuernas.",
+        "fr": "Exercice de Élévation latérale avec haltères.",
+        "de": "Seitheben mit Kurzhanteln-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_shoulders",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_lateral_raise",
+      "name": {
+        "en": "Cable Lateral Raise",
+        "et": "Küljetõste plokil",
+        "es": "Elevación lateral en polea",
+        "fr": "Élévation latérale à la poulie",
+        "de": "Seitheben am Kabelzug"
+      },
+      "description": {
+        "en": "Cable Lateral Raise exercise.",
+        "et": "Küljetõste plokil harjutus.",
+        "es": "Ejercicio de Elevación lateral en polea.",
+        "fr": "Exercice de Élévation latérale à la poulie.",
+        "de": "Seitheben am Kabelzug-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_shoulders",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_front_raise",
+      "name": {
+        "en": "Front Raise",
+        "et": "Eesttõste",
+        "es": "Elevación frontal",
+        "fr": "Élévation frontale",
+        "de": "Frontheben"
+      },
+      "description": {
+        "en": "Front Raise exercise.",
+        "et": "Eesttõste harjutus.",
+        "es": "Ejercicio de Elevación frontal.",
+        "fr": "Exercice de Élévation frontale.",
+        "de": "Frontheben-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_shoulders",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_reverse_pec_deck",
+      "name": {
+        "en": "Reverse Pec Deck",
+        "et": "Tagurpidi pec deck",
+        "es": "Contractora inversa",
+        "fr": "Pec deck inversé",
+        "de": "Reverse Butterfly"
+      },
+      "description": {
+        "en": "Reverse Pec Deck exercise.",
+        "et": "Tagurpidi pec deck harjutus.",
+        "es": "Ejercicio de Contractora inversa.",
+        "fr": "Exercice de Pec deck inversé.",
+        "de": "Reverse Butterfly-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_shoulders",
+        "tag_back",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_face_pull",
+      "name": {
+        "en": "Face Pull",
+        "et": "Näotõmme",
+        "es": "Tirón a la cara",
+        "fr": "Face pull",
+        "de": "Face Pull"
+      },
+      "description": {
+        "en": "Face Pull exercise.",
+        "et": "Näotõmme harjutus.",
+        "es": "Ejercicio de Tirón a la cara.",
+        "fr": "Exercice de Face pull.",
+        "de": "Face Pull-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_shoulders",
+        "tag_back",
+        "tag_horizontal_pull",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_upright_row",
+      "name": {
+        "en": "Upright Row",
+        "et": "Püstine tõmme",
+        "es": "Remo al mentón",
+        "fr": "Tirage menton",
+        "de": "Aufrechtes Rudern"
+      },
+      "description": {
+        "en": "Upright Row exercise.",
+        "et": "Püstine tõmme harjutus.",
+        "es": "Ejercicio de Remo al mentón.",
+        "fr": "Exercice de Tirage menton.",
+        "de": "Aufrechtes Rudern-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_shoulders",
+        "tag_back",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_pike_push_up",
+      "name": {
+        "en": "Pike Push-Up",
+        "et": "Haugkätekõverdus",
+        "es": "Flexión en pica",
+        "fr": "Pompe en piqué",
+        "de": "Pike-Liegestütz"
+      },
+      "description": {
+        "en": "Pike Push-Up exercise.",
+        "et": "Haugkätekõverdus harjutus.",
+        "es": "Ejercicio de Flexión en pica.",
+        "fr": "Exercice de Pompe en piqué.",
+        "de": "Pike-Liegestütz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_shoulders",
+        "tag_triceps",
+        "tag_vertical_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_curl",
+      "name": {
+        "en": "Barbell Curl",
+        "et": "Kangiga biitsepstõste",
+        "es": "Curl con barra",
+        "fr": "Curl à la barre",
+        "de": "Langhantelcurl"
+      },
+      "description": {
+        "en": "Barbell Curl exercise.",
+        "et": "Kangiga biitsepstõste harjutus.",
+        "es": "Ejercicio de Curl con barra.",
+        "fr": "Exercice de Curl à la barre.",
+        "de": "Langhantelcurl-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_curl",
+      "name": {
+        "en": "Dumbbell Curl",
+        "et": "Hantlitega biitsepstõste",
+        "es": "Curl con mancuernas",
+        "fr": "Curl avec haltères",
+        "de": "Kurzhantelcurl"
+      },
+      "description": {
+        "en": "Dumbbell Curl exercise.",
+        "et": "Hantlitega biitsepstõste harjutus.",
+        "es": "Ejercicio de Curl con mancuernas.",
+        "fr": "Exercice de Curl avec haltères.",
+        "de": "Kurzhantelcurl-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hammer_curl",
+      "name": {
+        "en": "Hammer Curl",
+        "et": "Haamertõste",
+        "es": "Curl martillo",
+        "fr": "Curl marteau",
+        "de": "Hammercurl"
+      },
+      "description": {
+        "en": "Hammer Curl exercise.",
+        "et": "Haamertõste harjutus.",
+        "es": "Ejercicio de Curl martillo.",
+        "fr": "Exercice de Curl marteau.",
+        "de": "Hammercurl-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_preacher_curl",
+      "name": {
+        "en": "Preacher Curl",
+        "et": "Toenguga biitsepstõste",
+        "es": "Curl predicador",
+        "fr": "Curl pupitre",
+        "de": "Scott-Curl"
+      },
+      "description": {
+        "en": "Preacher Curl exercise.",
+        "et": "Toenguga biitsepstõste harjutus.",
+        "es": "Ejercicio de Curl predicador.",
+        "fr": "Exercice de Curl pupitre.",
+        "de": "Scott-Curl-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_curl",
+      "name": {
+        "en": "Cable Curl",
+        "et": "Biitsepstõste plokil",
+        "es": "Curl en polea",
+        "fr": "Curl à la poulie",
+        "de": "Kabelcurl"
+      },
+      "description": {
+        "en": "Cable Curl exercise.",
+        "et": "Biitsepstõste plokil harjutus.",
+        "es": "Ejercicio de Curl en polea.",
+        "fr": "Exercice de Curl à la poulie.",
+        "de": "Kabelcurl-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_concentration_curl",
+      "name": {
+        "en": "Concentration Curl",
+        "et": "Kontsentreeritud biitsepstõste",
+        "es": "Curl de concentración",
+        "fr": "Curl concentré",
+        "de": "Konzentrationscurl"
+      },
+      "description": {
+        "en": "Concentration Curl exercise.",
+        "et": "Kontsentreeritud biitsepstõste harjutus.",
+        "es": "Ejercicio de Curl de concentración.",
+        "fr": "Exercice de Curl concentré.",
+        "de": "Konzentrationscurl-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_biceps",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_triceps_pushdown",
+      "name": {
+        "en": "Triceps Pushdown",
+        "et": "Triitsepsi allasurumine plokil",
+        "es": "Extensión de tríceps en polea",
+        "fr": "Extension triceps à la poulie",
+        "de": "Trizepsdrücken am Kabelzug"
+      },
+      "description": {
+        "en": "Triceps Pushdown exercise.",
+        "et": "Triitsepsi allasurumine plokil harjutus.",
+        "es": "Ejercicio de Extensión de tríceps en polea.",
+        "fr": "Exercice de Extension triceps à la poulie.",
+        "de": "Trizepsdrücken am Kabelzug-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_triceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_overhead_triceps_extension",
+      "name": {
+        "en": "Overhead Triceps Extension",
+        "et": "Triitsepsi sirutus üle pea",
+        "es": "Extensión de tríceps por encima de la cabeza",
+        "fr": "Extension triceps au-dessus de la tête",
+        "de": "Überkopf-Trizepsstrecken"
+      },
+      "description": {
+        "en": "Overhead Triceps Extension exercise.",
+        "et": "Triitsepsi sirutus üle pea harjutus.",
+        "es": "Ejercicio de Extensión de tríceps por encima de la cabeza.",
+        "fr": "Exercice de Extension triceps au-dessus de la tête.",
+        "de": "Überkopf-Trizepsstrecken-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_triceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_skull_crusher",
+      "name": {
+        "en": "Lying Triceps Extension",
+        "et": "Lamades triitsepsi sirutus",
+        "es": "Extensión de tríceps tumbado",
+        "fr": "Extension triceps allongé",
+        "de": "Liegendes Trizepsstrecken"
+      },
+      "description": {
+        "en": "Lying Triceps Extension exercise.",
+        "et": "Lamades triitsepsi sirutus harjutus.",
+        "es": "Ejercicio de Extensión de tríceps tumbado.",
+        "fr": "Exercice de Extension triceps allongé.",
+        "de": "Liegendes Trizepsstrecken-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_triceps",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_close_grip_bench_press",
+      "name": {
+        "en": "Close-Grip Bench Press",
+        "et": "Kitsa haardega lamades surumine",
+        "es": "Press de banca con agarre cerrado",
+        "fr": "Développé couché prise serrée",
+        "de": "Bankdrücken mit engem Griff"
+      },
+      "description": {
+        "en": "Close-Grip Bench Press exercise.",
+        "et": "Kitsa haardega lamades surumine harjutus.",
+        "es": "Ejercicio de Press de banca con agarre cerrado.",
+        "fr": "Exercice de Développé couché prise serrée.",
+        "de": "Bankdrücken mit engem Griff-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_chest",
+        "tag_triceps",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_wrist_curl",
+      "name": {
+        "en": "Wrist Curl",
+        "et": "Randmekõverdus",
+        "es": "Curl de muñeca",
+        "fr": "Flexion des poignets",
+        "de": "Handgelenkcurls"
+      },
+      "description": {
+        "en": "Wrist Curl exercise.",
+        "et": "Randmekõverdus harjutus.",
+        "es": "Ejercicio de Curl de muñeca.",
+        "fr": "Exercice de Flexion des poignets.",
+        "de": "Handgelenkcurls-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding",
+        "tag_forearms"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_reverse_wrist_curl",
+      "name": {
+        "en": "Reverse Wrist Curl",
+        "et": "Randmesirutus",
+        "es": "Curl inverso de muñeca",
+        "fr": "Extension des poignets",
+        "de": "Reverse Handgelenkcurls"
+      },
+      "description": {
+        "en": "Reverse Wrist Curl exercise.",
+        "et": "Randmesirutus harjutus.",
+        "es": "Ejercicio de Curl inverso de muñeca.",
+        "fr": "Exercice de Extension des poignets.",
+        "de": "Reverse Handgelenkcurls-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding",
+        "tag_forearms"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_back_squat",
+      "name": {
+        "en": "Barbell Back Squat",
+        "et": "Kangiga tagakükk",
+        "es": "Sentadilla trasera con barra",
+        "fr": "Squat arrière à la barre",
+        "de": "Langhantel-Kniebeuge"
+      },
+      "description": {
+        "en": "Barbell Back Squat exercise.",
+        "et": "Kangiga tagakükk harjutus.",
+        "es": "Ejercicio de Sentadilla trasera con barra.",
+        "fr": "Exercice de Squat arrière à la barre.",
+        "de": "Langhantel-Kniebeuge-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_powerlifting",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_front_squat",
+      "name": {
+        "en": "Front Squat",
+        "et": "Eeskükk",
+        "es": "Sentadilla frontal",
+        "fr": "Squat avant",
+        "de": "Frontkniebeuge"
+      },
+      "description": {
+        "en": "Front Squat exercise.",
+        "et": "Eeskükk harjutus.",
+        "es": "Ejercicio de Sentadilla frontal.",
+        "fr": "Exercice de Squat avant.",
+        "de": "Frontkniebeuge-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_olympic_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_goblet_squat",
+      "name": {
+        "en": "Goblet Squat",
+        "et": "Karikakükk",
+        "es": "Sentadilla goblet",
+        "fr": "Squat goblet",
+        "de": "Goblet-Kniebeuge"
+      },
+      "description": {
+        "en": "Goblet Squat exercise.",
+        "et": "Karikakükk harjutus.",
+        "es": "Ejercicio de Sentadilla goblet.",
+        "fr": "Exercice de Squat goblet.",
+        "de": "Goblet-Kniebeuge-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_leg_press",
+      "name": {
+        "en": "Leg Press",
+        "et": "Jalapress",
+        "es": "Prensa de piernas",
+        "fr": "Presse à cuisses",
+        "de": "Beinpresse"
+      },
+      "description": {
+        "en": "Leg Press exercise.",
+        "et": "Jalapress harjutus.",
+        "es": "Ejercicio de Prensa de piernas.",
+        "fr": "Exercice de Presse à cuisses.",
+        "de": "Beinpresse-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hack_squat",
+      "name": {
+        "en": "Hack Squat",
+        "et": "Hack-kükk",
+        "es": "Sentadilla hack",
+        "fr": "Hack squat",
+        "de": "Hackenschmidt-Kniebeuge"
+      },
+      "description": {
+        "en": "Hack Squat exercise.",
+        "et": "Hack-kükk harjutus.",
+        "es": "Ejercicio de Sentadilla hack.",
+        "fr": "Exercice de Hack squat.",
+        "de": "Hackenschmidt-Kniebeuge-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_leg_extension",
+      "name": {
+        "en": "Leg Extension",
+        "et": "Jalasirutus",
+        "es": "Extensión de piernas",
+        "fr": "Extension des jambes",
+        "de": "Beinstrecken"
+      },
+      "description": {
+        "en": "Leg Extension exercise.",
+        "et": "Jalasirutus harjutus.",
+        "es": "Ejercicio de Extensión de piernas.",
+        "fr": "Exercice de Extension des jambes.",
+        "de": "Beinstrecken-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_bulgarian_split_squat",
+      "name": {
+        "en": "Bulgarian Split Squat",
+        "et": "Bulgaaria väljaastekükk",
+        "es": "Sentadilla búlgara",
+        "fr": "Squat bulgare",
+        "de": "Bulgarian Split Squat"
+      },
+      "description": {
+        "en": "Bulgarian Split Squat exercise.",
+        "et": "Bulgaaria väljaastekükk harjutus.",
+        "es": "Ejercicio de Sentadilla búlgara.",
+        "fr": "Exercice de Squat bulgare.",
+        "de": "Bulgarian Split Squat-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_lunge",
+      "name": {
+        "en": "Forward Lunge",
+        "et": "Etteaste",
+        "es": "Zancada hacia delante",
+        "fr": "Fente avant",
+        "de": "Ausfallschritt nach vorn"
+      },
+      "description": {
+        "en": "Forward Lunge exercise.",
+        "et": "Etteaste harjutus.",
+        "es": "Ejercicio de Zancada hacia delante.",
+        "fr": "Exercice de Fente avant.",
+        "de": "Ausfallschritt nach vorn-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_reverse_lunge",
+      "name": {
+        "en": "Reverse Lunge",
+        "et": "Tagasiastuv väljaaste",
+        "es": "Zancada hacia atrás",
+        "fr": "Fente arrière",
+        "de": "Rückwärts-Ausfallschritt"
+      },
+      "description": {
+        "en": "Reverse Lunge exercise.",
+        "et": "Tagasiastuv väljaaste harjutus.",
+        "es": "Ejercicio de Zancada hacia atrás.",
+        "fr": "Exercice de Fente arrière.",
+        "de": "Rückwärts-Ausfallschritt-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_step_up",
+      "name": {
+        "en": "Step-Up",
+        "et": "Pingile astumine",
+        "es": "Subida al cajón",
+        "fr": "Montée sur banc",
+        "de": "Step-up"
+      },
+      "description": {
+        "en": "Step-Up exercise.",
+        "et": "Pingile astumine harjutus.",
+        "es": "Ejercicio de Subida al cajón.",
+        "fr": "Exercice de Montée sur banc.",
+        "de": "Step-up-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_deadlift",
+      "name": {
+        "en": "Conventional Deadlift",
+        "et": "Jõutõmme",
+        "es": "Peso muerto convencional",
+        "fr": "Soulevé de terre conventionnel",
+        "de": "Kreuzheben"
+      },
+      "description": {
+        "en": "Conventional Deadlift exercise.",
+        "et": "Jõutõmme harjutus.",
+        "es": "Ejercicio de Peso muerto convencional.",
+        "fr": "Exercice de Soulevé de terre conventionnel.",
+        "de": "Kreuzheben-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_back",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_powerlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_romanian_deadlift",
+      "name": {
+        "en": "Romanian Deadlift",
+        "et": "Rumeenia jõutõmme",
+        "es": "Peso muerto rumano",
+        "fr": "Soulevé de terre roumain",
+        "de": "Rumänisches Kreuzheben"
+      },
+      "description": {
+        "en": "Romanian Deadlift exercise.",
+        "et": "Rumeenia jõutõmme harjutus.",
+        "es": "Ejercicio de Peso muerto rumano.",
+        "fr": "Exercice de Soulevé de terre roumain.",
+        "de": "Rumänisches Kreuzheben-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_back",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dumbbell_romanian_deadlift",
+      "name": {
+        "en": "Dumbbell Romanian Deadlift",
+        "et": "Rumeenia jõutõmme hantlitega",
+        "es": "Peso muerto rumano con mancuernas",
+        "fr": "Soulevé de terre roumain avec haltères",
+        "de": "Rumänisches Kreuzheben mit Kurzhanteln"
+      },
+      "description": {
+        "en": "Dumbbell Romanian Deadlift exercise.",
+        "et": "Rumeenia jõutõmme hantlitega harjutus.",
+        "es": "Ejercicio de Peso muerto rumano con mancuernas.",
+        "fr": "Exercice de Soulevé de terre roumain avec haltères.",
+        "de": "Rumänisches Kreuzheben mit Kurzhanteln-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_stiff_leg_deadlift",
+      "name": {
+        "en": "Stiff-Leg Deadlift",
+        "et": "Sirgete jalgadega jõutõmme",
+        "es": "Peso muerto con piernas rígidas",
+        "fr": "Soulevé de terre jambes tendues",
+        "de": "Gestrecktes Kreuzheben"
+      },
+      "description": {
+        "en": "Stiff-Leg Deadlift exercise.",
+        "et": "Sirgete jalgadega jõutõmme harjutus.",
+        "es": "Ejercicio de Peso muerto con piernas rígidas.",
+        "fr": "Exercice de Soulevé de terre jambes tendues.",
+        "de": "Gestrecktes Kreuzheben-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hip_thrust",
+      "name": {
+        "en": "Barbell Hip Thrust",
+        "et": "Puusatõste kangiga",
+        "es": "Empuje de cadera con barra",
+        "fr": "Hip thrust à la barre",
+        "de": "Langhantel-Hip-Thrust"
+      },
+      "description": {
+        "en": "Barbell Hip Thrust exercise.",
+        "et": "Puusatõste kangiga harjutus.",
+        "es": "Ejercicio de Empuje de cadera con barra.",
+        "fr": "Exercice de Hip thrust à la barre.",
+        "de": "Langhantel-Hip-Thrust-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_glute_bridge",
+      "name": {
+        "en": "Glute Bridge",
+        "et": "Tuharasild",
+        "es": "Puente de glúteos",
+        "fr": "Pont fessier",
+        "de": "Glute Bridge"
+      },
+      "description": {
+        "en": "Glute Bridge exercise.",
+        "et": "Tuharasild harjutus.",
+        "es": "Ejercicio de Puente de glúteos.",
+        "fr": "Exercice de Pont fessier.",
+        "de": "Glute Bridge-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_glutes",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_lying_leg_curl",
+      "name": {
+        "en": "Lying Leg Curl",
+        "et": "Lamades jalakõverdus",
+        "es": "Curl femoral tumbado",
+        "fr": "Leg curl allongé",
+        "de": "Beinbeugen liegend"
+      },
+      "description": {
+        "en": "Lying Leg Curl exercise.",
+        "et": "Lamades jalakõverdus harjutus.",
+        "es": "Ejercicio de Curl femoral tumbado.",
+        "fr": "Exercice de Leg curl allongé.",
+        "de": "Beinbeugen liegend-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_hamstrings",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_seated_leg_curl",
+      "name": {
+        "en": "Seated Leg Curl",
+        "et": "Istudes jalakõverdus",
+        "es": "Curl femoral sentado",
+        "fr": "Leg curl assis",
+        "de": "Beinbeugen sitzend"
+      },
+      "description": {
+        "en": "Seated Leg Curl exercise.",
+        "et": "Istudes jalakõverdus harjutus.",
+        "es": "Ejercicio de Curl femoral sentado.",
+        "fr": "Exercice de Leg curl assis.",
+        "de": "Beinbeugen sitzend-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_hamstrings",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_standing_leg_curl",
+      "name": {
+        "en": "Standing Leg Curl",
+        "et": "Seistes jalakõverdus",
+        "es": "Curl femoral de pie",
+        "fr": "Leg curl debout",
+        "de": "Beinbeugen stehend"
+      },
+      "description": {
+        "en": "Standing Leg Curl exercise.",
+        "et": "Seistes jalakõverdus harjutus.",
+        "es": "Ejercicio de Curl femoral de pie.",
+        "fr": "Exercice de Leg curl debout.",
+        "de": "Beinbeugen stehend-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_hamstrings",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_pull_through",
+      "name": {
+        "en": "Cable Pull-Through",
+        "et": "Puusatõmme plokil",
+        "es": "Pull-through en polea",
+        "fr": "Pull-through à la poulie",
+        "de": "Cable Pull-Through"
+      },
+      "description": {
+        "en": "Cable Pull-Through exercise.",
+        "et": "Puusatõmme plokil harjutus.",
+        "es": "Ejercicio de Pull-through en polea.",
+        "fr": "Exercice de Pull-through à la poulie.",
+        "de": "Cable Pull-Through-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_glutes",
+        "tag_hamstrings",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_good_morning",
+      "name": {
+        "en": "Good Morning",
+        "et": "Kummardus kangiga",
+        "es": "Buenos días con barra",
+        "fr": "Good morning à la barre",
+        "de": "Good Mornings"
+      },
+      "description": {
+        "en": "Good Morning exercise.",
+        "et": "Kummardus kangiga harjutus.",
+        "es": "Ejercicio de Buenos días con barra.",
+        "fr": "Exercice de Good morning à la barre.",
+        "de": "Good Mornings-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_back",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_calf_raise_standing",
+      "name": {
+        "en": "Standing Calf Raise",
+        "et": "Seistes sääretõste",
+        "es": "Elevación de gemelos de pie",
+        "fr": "Extension des mollets debout",
+        "de": "Wadenheben stehend"
+      },
+      "description": {
+        "en": "Standing Calf Raise exercise.",
+        "et": "Seistes sääretõste harjutus.",
+        "es": "Ejercicio de Elevación de gemelos de pie.",
+        "fr": "Exercice de Extension des mollets debout.",
+        "de": "Wadenheben stehend-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_calves",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_calf_raise_seated",
+      "name": {
+        "en": "Seated Calf Raise",
+        "et": "Istudes sääretõste",
+        "es": "Elevación de gemelos sentado",
+        "fr": "Extension des mollets assis",
+        "de": "Wadenheben sitzend"
+      },
+      "description": {
+        "en": "Seated Calf Raise exercise.",
+        "et": "Istudes sääretõste harjutus.",
+        "es": "Ejercicio de Elevación de gemelos sentado.",
+        "fr": "Exercice de Extension des mollets assis.",
+        "de": "Wadenheben sitzend-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_calves",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_push",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_plank",
+      "name": {
+        "en": "Plank",
+        "et": "Plank",
+        "es": "Plancha",
+        "fr": "Gainage planche",
+        "de": "Unterarmstütz"
+      },
+      "description": {
+        "en": "Plank exercise.",
+        "et": "Plank harjutus.",
+        "es": "Ejercicio de Plancha.",
+        "fr": "Exercice de Gainage planche.",
+        "de": "Unterarmstütz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_hold",
+        "tag_bilateral",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_side_plank",
+      "name": {
+        "en": "Side Plank",
+        "et": "Külgplank",
+        "es": "Plancha lateral",
+        "fr": "Gainage latéral",
+        "de": "Seitstütz"
+      },
+      "description": {
+        "en": "Side Plank exercise.",
+        "et": "Külgplank harjutus.",
+        "es": "Ejercicio de Plancha lateral.",
+        "fr": "Exercice de Gainage latéral.",
+        "de": "Seitstütz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_hold",
+        "tag_unilateral",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hanging_leg_raise",
+      "name": {
+        "en": "Hanging Leg Raise",
+        "et": "Rippes rippes jalgade tõste",
+        "es": "Elevación de piernas colgado",
+        "fr": "Relevé de jambes suspendu",
+        "de": "Hängendes Beinheben"
+      },
+      "description": {
+        "en": "Hanging Leg Raise exercise.",
+        "et": "Rippes rippes jalgade tõste harjutus.",
+        "es": "Ejercicio de Elevación de piernas colgado.",
+        "fr": "Exercice de Relevé de jambes suspendu.",
+        "de": "Hängendes Beinheben-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hanging_knee_raise",
+      "name": {
+        "en": "Hanging Knee Raise",
+        "et": "Rippes põlvetõste",
+        "es": "Elevación de rodillas colgado",
+        "fr": "Relevé de genoux suspendu",
+        "de": "Hängendes Knieheben"
+      },
+      "description": {
+        "en": "Hanging Knee Raise exercise.",
+        "et": "Rippes põlvetõste harjutus.",
+        "es": "Ejercicio de Elevación de rodillas colgado.",
+        "fr": "Exercice de Relevé de genoux suspendu.",
+        "de": "Hängendes Knieheben-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cable_crunch",
+      "name": {
+        "en": "Cable Crunch",
+        "et": "Kõhulihaste kõverdus plokil",
+        "es": "Crunch en polea",
+        "fr": "Crunch à la poulie",
+        "de": "Cable Crunch"
+      },
+      "description": {
+        "en": "Cable Crunch exercise.",
+        "et": "Kõhulihaste kõverdus plokil harjutus.",
+        "es": "Ejercicio de Crunch en polea.",
+        "fr": "Exercice de Crunch à la poulie.",
+        "de": "Cable Crunch-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_core",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_crunch",
+      "name": {
+        "en": "Crunch",
+        "et": "Kõhulihaste kõverdus",
+        "es": "Crunch abdominal",
+        "fr": "Crunch abdominal",
+        "de": "Crunch"
+      },
+      "description": {
+        "en": "Crunch exercise.",
+        "et": "Kõhulihaste kõverdus harjutus.",
+        "es": "Ejercicio de Crunch abdominal.",
+        "fr": "Exercice de Crunch abdominal.",
+        "de": "Crunch-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_isolation",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_reverse_crunch",
+      "name": {
+        "en": "Reverse Crunch",
+        "et": "Tagurpidi kõhulihaste kõverdus",
+        "es": "Crunch inverso",
+        "fr": "Crunch inversé",
+        "de": "Reverse Crunch"
+      },
+      "description": {
+        "en": "Reverse Crunch exercise.",
+        "et": "Tagurpidi kõhulihaste kõverdus harjutus.",
+        "es": "Ejercicio de Crunch inverso.",
+        "fr": "Exercice de Crunch inversé.",
+        "de": "Reverse Crunch-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_isolation",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_dead_bug",
+      "name": {
+        "en": "Dead Bug",
+        "et": "Dead Bug",
+        "es": "Dead bug",
+        "fr": "Dead bug",
+        "de": "Dead Bug"
+      },
+      "description": {
+        "en": "Dead Bug exercise.",
+        "et": "Dead Bug harjutus.",
+        "es": "Ejercicio de Dead bug.",
+        "fr": "Exercice de Dead bug.",
+        "de": "Dead Bug-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_compound",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_bird_dog",
+      "name": {
+        "en": "Bird Dog",
+        "et": "Linnukoer",
+        "es": "Bird dog",
+        "fr": "Bird dog",
+        "de": "Bird Dog"
+      },
+      "description": {
+        "en": "Bird Dog exercise.",
+        "et": "Linnukoer harjutus.",
+        "es": "Ejercicio de Bird dog.",
+        "fr": "Exercice de Bird dog.",
+        "de": "Bird Dog-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_back",
+        "tag_compound",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_ab_wheel_rollout",
+      "name": {
+        "en": "Ab Wheel Rollout",
+        "et": "Kõhurattaga rullimine",
+        "es": "Rueda abdominal",
+        "fr": "Déroulé à la roue abdominale",
+        "de": "Ab-Roller"
+      },
+      "description": {
+        "en": "Ab Wheel Rollout exercise.",
+        "et": "Kõhurattaga rullimine harjutus.",
+        "es": "Ejercicio de Rueda abdominal.",
+        "fr": "Exercice de Déroulé à la roue abdominale.",
+        "de": "Ab-Roller-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_russian_twist",
+      "name": {
+        "en": "Russian Twist",
+        "et": "Vene pööre",
+        "es": "Giro ruso",
+        "fr": "Rotation russe",
+        "de": "Russian Twist"
+      },
+      "description": {
+        "en": "Russian Twist exercise.",
+        "et": "Vene pööre harjutus.",
+        "es": "Ejercicio de Giro ruso.",
+        "fr": "Exercice de Rotation russe.",
+        "de": "Russian Twist-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_rotation"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_pallof_press",
+      "name": {
+        "en": "Pallof Press",
+        "et": "Pallofi surumine",
+        "es": "Press Pallof",
+        "fr": "Pallof press",
+        "de": "Pallof Press"
+      },
+      "description": {
+        "en": "Pallof Press exercise.",
+        "et": "Pallofi surumine harjutus.",
+        "es": "Ejercicio de Press Pallof.",
+        "fr": "Exercice de Pallof press.",
+        "de": "Pallof Press-Übung."
+      },
+      "tags": [
+        "tag_cable",
+        "tag_core",
+        "tag_hold",
+        "tag_unilateral",
+        "tag_anti_rotation"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_farmer_carry",
+      "name": {
+        "en": "Farmer's Carry",
+        "et": "Taluniku kõnd",
+        "es": "Paseo del granjero",
+        "fr": "Marche du fermier",
+        "de": "Farmer's Walk"
+      },
+      "description": {
+        "en": "Farmer's Carry exercise.",
+        "et": "Taluniku kõnd harjutus.",
+        "es": "Ejercicio de Paseo del granjero.",
+        "fr": "Exercice de Marche du fermier.",
+        "de": "Farmer's Walk-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_back",
+        "tag_core",
+        "tag_carry",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_dynamic_carry",
+        "tag_bodybuilding"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_suitcase_carry",
+      "name": {
+        "en": "Suitcase Carry",
+        "et": "Kohvri kandmine",
+        "es": "Paseo con una mancuerna",
+        "fr": "Marche avec valise",
+        "de": "Suitcase Carry"
+      },
+      "description": {
+        "en": "Suitcase Carry exercise.",
+        "et": "Kohvri kandmine harjutus.",
+        "es": "Ejercicio de Paseo con una mancuerna.",
+        "fr": "Exercice de Marche avec valise.",
+        "de": "Suitcase Carry-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_core",
+        "tag_carry",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_dynamic_carry"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_overhead_carry",
+      "name": {
+        "en": "Overhead Carry",
+        "et": "Raskuse kandmine pea kohal",
+        "es": "Paseo por encima de la cabeza",
+        "fr": "Marche au-dessus de la tête",
+        "de": "Überkopf-Tragen"
+      },
+      "description": {
+        "en": "Overhead Carry exercise.",
+        "et": "Raskuse kandmine pea kohal harjutus.",
+        "es": "Ejercicio de Paseo por encima de la cabeza.",
+        "fr": "Exercice de Marche au-dessus de la tête.",
+        "de": "Überkopf-Tragen-Übung."
+      },
+      "tags": [
+        "tag_dumbbell",
+        "tag_shoulders",
+        "tag_core",
+        "tag_carry",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_dynamic_carry"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_clean",
+      "name": {
+        "en": "Power Clean",
+        "et": "Jõutõmme rinnale",
+        "es": "Cargada de potencia",
+        "fr": "Épaulé de puissance",
+        "de": "Power Clean"
+      },
+      "description": {
+        "en": "Power Clean exercise.",
+        "et": "Jõutõmme rinnale harjutus.",
+        "es": "Ejercicio de Cargada de potencia.",
+        "fr": "Exercice de Épaulé de puissance.",
+        "de": "Power Clean-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_back",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_olympic_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_clean_and_jerk",
+      "name": {
+        "en": "Clean and Jerk",
+        "et": "Tõukamine",
+        "es": "Dos tiempos",
+        "fr": "Épaulé-jeté",
+        "de": "Stoßen"
+      },
+      "description": {
+        "en": "Clean and Jerk exercise.",
+        "et": "Tõukamine harjutus.",
+        "es": "Ejercicio de Dos tiempos.",
+        "fr": "Exercice de Épaulé-jeté.",
+        "de": "Stoßen-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_shoulders",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_olympic_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_barbell_snatch",
+      "name": {
+        "en": "Snatch",
+        "et": "Rebimine",
+        "es": "Arrancada",
+        "fr": "Arraché",
+        "de": "Reißen"
+      },
+      "description": {
+        "en": "Snatch exercise.",
+        "et": "Rebimine harjutus.",
+        "es": "Ejercicio de Arrancada.",
+        "fr": "Exercice de Arraché.",
+        "de": "Reißen-Übung."
+      },
+      "tags": [
+        "tag_barbell",
+        "tag_quads",
+        "tag_glutes",
+        "tag_back",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_pull",
+        "tag_olympic_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_kettlebell_swing",
+      "name": {
+        "en": "Kettlebell Swing",
+        "et": "Sangpommi hoog",
+        "es": "Balanceo con pesa rusa",
+        "fr": "Swing avec kettlebell",
+        "de": "Kettlebell Swing"
+      },
+      "description": {
+        "en": "Kettlebell Swing exercise.",
+        "et": "Sangpommi hoog harjutus.",
+        "es": "Ejercicio de Balanceo con pesa rusa.",
+        "fr": "Exercice de Swing avec kettlebell.",
+        "de": "Kettlebell Swing-Übung."
+      },
+      "tags": [
+        "tag_kettlebell",
+        "tag_glutes",
+        "tag_hamstrings",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_dynamic_carry",
+        "tag_athletics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_bodyweight_squat",
+      "name": {
+        "en": "Bodyweight Squat",
+        "et": "Keharaskusega kükk",
+        "es": "Sentadilla con peso corporal",
+        "fr": "Squat au poids du corps",
+        "de": "Kniebeuge mit Körpergewicht"
+      },
+      "description": {
+        "en": "Bodyweight Squat exercise.",
+        "et": "Keharaskusega kükk harjutus.",
+        "es": "Ejercicio de Sentadilla con peso corporal.",
+        "fr": "Exercice de Squat au poids du corps.",
+        "de": "Kniebeuge mit Körpergewicht-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_push",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_pistol_squat",
+      "name": {
+        "en": "Pistol Squat",
+        "et": "Püstolikükk",
+        "es": "Sentadilla pistol",
+        "fr": "Pistol squat",
+        "de": "Pistol Squat"
+      },
+      "description": {
+        "en": "Pistol Squat exercise.",
+        "et": "Püstolikükk harjutus.",
+        "es": "Ejercicio de Sentadilla pistol.",
+        "fr": "Exercice de Pistol squat.",
+        "de": "Pistol Squat-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_push",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_wall_sit",
+      "name": {
+        "en": "Wall Sit",
+        "et": "Seinaiste",
+        "es": "Sentadilla isométrica en pared",
+        "fr": "Chaise contre le mur",
+        "de": "Wandsitz"
+      },
+      "description": {
+        "en": "Wall Sit exercise.",
+        "et": "Seinaiste harjutus.",
+        "es": "Ejercicio de Sentadilla isométrica en pared.",
+        "fr": "Exercice de Chaise contre le mur.",
+        "de": "Wandsitz-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_hold",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_handstand_hold",
+      "name": {
+        "en": "Handstand Hold",
+        "et": "Kätelseis",
+        "es": "Equilibrio de manos",
+        "fr": "Équilibre sur les mains",
+        "de": "Handstand halten"
+      },
+      "description": {
+        "en": "Handstand Hold exercise.",
+        "et": "Kätelseis harjutus.",
+        "es": "Ejercicio de Equilibrio de manos.",
+        "fr": "Exercice de Équilibre sur les mains.",
+        "de": "Handstand halten-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_shoulders",
+        "tag_core",
+        "tag_hold",
+        "tag_bilateral",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hollow_body_hold",
+      "name": {
+        "en": "Hollow Body Hold",
+        "et": "Hollow-keha hoie",
+        "es": "Posición hollow",
+        "fr": "Hollow hold",
+        "de": "Hollow Body Hold"
+      },
+      "description": {
+        "en": "Hollow Body Hold exercise.",
+        "et": "Hollow-keha hoie harjutus.",
+        "es": "Ejercicio de Posición hollow.",
+        "fr": "Exercice de Hollow hold.",
+        "de": "Hollow Body Hold-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_hold",
+        "tag_bilateral",
+        "tag_calisthenics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cat_cow",
+      "name": {
+        "en": "Cat-Cow",
+        "et": "Kass-lehm",
+        "es": "Gato-vaca",
+        "fr": "Chat-vache",
+        "de": "Katze-Kuh"
+      },
+      "description": {
+        "en": "Cat-Cow exercise.",
+        "et": "Kass-lehm harjutus.",
+        "es": "Ejercicio de Gato-vaca.",
+        "fr": "Exercice de Chat-vache.",
+        "de": "Katze-Kuh-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_back",
+        "tag_core",
+        "tag_mobility"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_worlds_greatest_stretch",
+      "name": {
+        "en": "World's Greatest Stretch",
+        "et": "Maailma parim venitus",
+        "es": "Estiramiento más completo",
+        "fr": "Étirement le plus complet",
+        "de": "World's Greatest Stretch"
+      },
+      "description": {
+        "en": "World's Greatest Stretch exercise.",
+        "et": "Maailma parim venitus harjutus.",
+        "es": "Ejercicio de Estiramiento más completo.",
+        "fr": "Exercice de Étirement le plus complet.",
+        "de": "World's Greatest Stretch-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_mobility",
+        "tag_flexibility"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hip_flexor_stretch",
+      "name": {
+        "en": "Kneeling Hip Flexor Stretch",
+        "et": "Põlvitades puusapainutaja venitus",
+        "es": "Estiramiento de flexores de cadera",
+        "fr": "Étirement des fléchisseurs de hanche",
+        "de": "Hüftbeuger-Dehnung im Kniestand"
+      },
+      "description": {
+        "en": "Kneeling Hip Flexor Stretch exercise.",
+        "et": "Põlvitades puusapainutaja venitus harjutus.",
+        "es": "Ejercicio de Estiramiento de flexores de cadera.",
+        "fr": "Exercice de Étirement des fléchisseurs de hanche.",
+        "de": "Hüftbeuger-Dehnung im Kniestand-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_glutes",
+        "tag_mobility",
+        "tag_flexibility"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_hamstring_stretch",
+      "name": {
+        "en": "Hamstring Stretch",
+        "et": "Reie tagakülje venitus",
+        "es": "Estiramiento de isquiotibiales",
+        "fr": "Étirement des ischio-jambiers",
+        "de": "Dehnung der Oberschenkelrückseite"
+      },
+      "description": {
+        "en": "Hamstring Stretch exercise.",
+        "et": "Reie tagakülje venitus harjutus.",
+        "es": "Ejercicio de Estiramiento de isquiotibiales.",
+        "fr": "Exercice de Étirement des ischio-jambiers.",
+        "de": "Dehnung der Oberschenkelrückseite-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_hamstrings",
+        "tag_mobility",
+        "tag_flexibility"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_deep_squat_hold",
+      "name": {
+        "en": "Deep Squat Hold",
+        "et": "Sügava küki hoie",
+        "es": "Sentadilla profunda sostenida",
+        "fr": "Maintien en squat profond",
+        "de": "Tiefe Kniebeuge halten"
+      },
+      "description": {
+        "en": "Deep Squat Hold exercise.",
+        "et": "Sügava küki hoie harjutus.",
+        "es": "Ejercicio de Sentadilla profunda sostenida.",
+        "fr": "Exercice de Maintien en squat profond.",
+        "de": "Tiefe Kniebeuge halten-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_hold",
+        "tag_mobility"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_running",
+      "name": {
+        "en": "Running",
+        "et": "Jooksmine",
+        "es": "Correr",
+        "fr": "Course à pied",
+        "de": "Laufen"
+      },
+      "description": {
+        "en": "Running exercise.",
+        "et": "Jooksmine harjutus.",
+        "es": "Ejercicio de Correr.",
+        "fr": "Exercice de Course à pied.",
+        "de": "Laufen-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_walking",
+      "name": {
+        "en": "Walking",
+        "et": "Kõndimine",
+        "es": "Caminar",
+        "fr": "Marche",
+        "de": "Gehen"
+      },
+      "description": {
+        "en": "Walking exercise.",
+        "et": "Kõndimine harjutus.",
+        "es": "Ejercicio de Caminar.",
+        "fr": "Exercice de Marche.",
+        "de": "Gehen-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_cycling",
+      "name": {
+        "en": "Cycling",
+        "et": "Jalgrattasõit",
+        "es": "Ciclismo",
+        "fr": "Cyclisme",
+        "de": "Radfahren"
+      },
+      "description": {
+        "en": "Cycling exercise.",
+        "et": "Jalgrattasõit harjutus.",
+        "es": "Ejercicio de Ciclismo.",
+        "fr": "Exercice de Cyclisme.",
+        "de": "Radfahren-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_stationary_bike",
+      "name": {
+        "en": "Stationary Bike",
+        "et": "Velotrenažöör",
+        "es": "Bicicleta estática",
+        "fr": "Vélo d'appartement",
+        "de": "Ergometer"
+      },
+      "description": {
+        "en": "Stationary Bike exercise.",
+        "et": "Velotrenažöör harjutus.",
+        "es": "Ejercicio de Bicicleta estática.",
+        "fr": "Exercice de Vélo d'appartement.",
+        "de": "Ergometer-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_rowing_machine",
+      "name": {
+        "en": "Rowing Machine",
+        "et": "Sõudeergomeeter",
+        "es": "Máquina de remo",
+        "fr": "Rameur",
+        "de": "Ruderergometer"
+      },
+      "description": {
+        "en": "Rowing Machine exercise.",
+        "et": "Sõudeergomeeter harjutus.",
+        "es": "Ejercicio de Máquina de remo.",
+        "fr": "Exercice de Rameur.",
+        "de": "Ruderergometer-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_back",
+        "tag_quads",
+        "tag_hamstrings",
+        "tag_athletics",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_treadmill_walk",
+      "name": {
+        "en": "Treadmill Walking",
+        "et": "Kõndimine jooksulindil",
+        "es": "Caminar en cinta",
+        "fr": "Marche sur tapis",
+        "de": "Laufbandgehen"
+      },
+      "description": {
+        "en": "Treadmill Walking exercise.",
+        "et": "Kõndimine jooksulindil harjutus.",
+        "es": "Ejercicio de Caminar en cinta.",
+        "fr": "Exercice de Marche sur tapis.",
+        "de": "Laufbandgehen-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_treadmill_run",
+      "name": {
+        "en": "Treadmill Running",
+        "et": "Jooksmine jooksulindil",
+        "es": "Correr en cinta",
+        "fr": "Course sur tapis",
+        "de": "Laufbandlaufen"
+      },
+      "description": {
+        "en": "Treadmill Running exercise.",
+        "et": "Jooksmine jooksulindil harjutus.",
+        "es": "Ejercicio de Correr en cinta.",
+        "fr": "Exercice de Course sur tapis.",
+        "de": "Laufbandlaufen-Übung."
+      },
+      "tags": [
+        "tag_machine",
+        "tag_quads",
+        "tag_athletics",
+        "tag_locomotion",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_jumping_rope",
+      "name": {
+        "en": "Jump Rope",
+        "et": "Hüppenööriga hüppamine",
+        "es": "Saltar a la comba",
+        "fr": "Corde à sauter",
+        "de": "Seilspringen"
+      },
+      "description": {
+        "en": "Jump Rope exercise.",
+        "et": "Hüppenööriga hüppamine harjutus.",
+        "es": "Ejercicio de Saltar a la comba.",
+        "fr": "Exercice de Corde à sauter.",
+        "de": "Seilspringen-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_calves",
+        "tag_athletics",
+        "tag_cardio"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_burpee",
+      "name": {
+        "en": "Burpee",
+        "et": "Burpee",
+        "es": "Burpee",
+        "fr": "Burpee",
+        "de": "Burpee"
+      },
+      "description": {
+        "en": "Burpee exercise.",
+        "et": "Burpee harjutus.",
+        "es": "Ejercicio de Burpee.",
+        "fr": "Exercice de Burpee.",
+        "de": "Burpee-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_chest",
+        "tag_quads",
+        "tag_core",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_athletics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_mountain_climber",
+      "name": {
+        "en": "Mountain Climber",
+        "et": "Mägironija",
+        "es": "Escalador",
+        "fr": "Mountain climber",
+        "de": "Mountain Climbers"
+      },
+      "description": {
+        "en": "Mountain Climber exercise.",
+        "et": "Mägironija harjutus.",
+        "es": "Ejercicio de Escalador.",
+        "fr": "Exercice de Mountain climber.",
+        "de": "Mountain Climbers-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_core",
+        "tag_quads",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_athletics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_box_jump",
+      "name": {
+        "en": "Box Jump",
+        "et": "Kastihüpe",
+        "es": "Salto al cajón",
+        "fr": "Saut sur box",
+        "de": "Box Jump"
+      },
+      "description": {
+        "en": "Box Jump exercise.",
+        "et": "Kastihüpe harjutus.",
+        "es": "Ejercicio de Salto al cajón.",
+        "fr": "Exercice de Saut sur box.",
+        "de": "Box Jump-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_athletics",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "ex_sprint",
+      "name": {
+        "en": "Sprint",
+        "et": "Sprint",
+        "es": "Esprint",
+        "fr": "Sprint",
+        "de": "Sprint"
+      },
+      "description": {
+        "en": "Sprint exercise.",
+        "et": "Sprint harjutus.",
+        "es": "Ejercicio de Esprint.",
+        "fr": "Exercice de Sprint.",
+        "de": "Sprint-Übung."
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_quads",
+        "tag_glutes",
+        "tag_athletics",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      }
     }
   ],
   "routines": [
     {
-      "id": "routine_sample_upper",
+      "id": "routine_full_body_beginner",
       "name": {
-        "en": "Sample Upper Body Routine",
-        "et": "Näidis ülakeha kava"
+        "en": "Beginner Full Body",
+        "et": "Algaja kogu keha kava",
+        "es": "Cuerpo completo para principiantes",
+        "fr": "Corps complet débutant",
+        "de": "Ganzkörpertraining für Anfänger"
       },
-      "description": "Strength & Hypertrophy",
+      "description": {
+        "en": "A simple full-body routine built around fundamental movement patterns.",
+        "et": "Lihtne kogu keha kava, mis põhineb põhilistel liikumismustritel.",
+        "es": "Una rutina sencilla de cuerpo completo basada en patrones de movimiento fundamentales.",
+        "fr": "Une routine simple pour tout le corps, fondée sur les schémas de mouvement fondamentaux.",
+        "de": "Ein einfacher Ganzkörperplan, der auf grundlegenden Bewegungsmustern basiert."
+      },
+      "category": "Strength",
+      "tags": [
+        "Beginner",
+        "Full Body",
+        "Strength"
+      ],
       "splits": [
         {
-          "id": "split_chest_day",
+          "id": "split_full_body_a",
           "name": {
-            "en": "Chest & Legs Split",
-            "et": "Rinna ja jalgade split"
+            "en": "Full Body A",
+            "et": "Kogu keha A",
+            "es": "Cuerpo completo A",
+            "fr": "Corps complet A",
+            "de": "Ganzkörper A"
           },
-          "exerciseIds": ["ex_sample_bench"],
-          "exerciseComments": ["Focus on form"],
-          "exerciseEquipments": ["wide_grip"],
-          "exerciseTargetSets": [3]
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_back_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_seated_cable_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_romanian_deadlift",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_plank",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        },
+        {
+          "id": "split_full_body_b",
+          "name": {
+            "en": "Full Body B",
+            "et": "Kogu keha B",
+            "es": "Cuerpo completo B",
+            "fr": "Corps complet B",
+            "de": "Ganzkörper B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_goblet_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_overhead_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lat_pulldown",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_hip_thrust",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_dead_bug",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
         }
       ],
-      "createdAt": 1700000000000,
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
       "orderIndex": 0
+    },
+    {
+      "id": "routine_full_body_3day",
+      "name": {
+        "en": "Full Body Strength – 3 Days",
+        "et": "Kogu keha jõukava – 3 päeva",
+        "es": "Fuerza de cuerpo completo – 3 días",
+        "fr": "Force corps complet – 3 jours",
+        "de": "Ganzkörper-Krafttraining – 3 Tage"
+      },
+      "description": {
+        "en": "Three alternating full-body sessions covering squat, hinge, push and pull patterns.",
+        "et": "Kolm vahelduvat kogu keha treeningut, mis katavad küki, puusapainutuse, surumise ja tõmbamise.",
+        "es": "Tres sesiones alternas de cuerpo completo que abarcan los patrones de sentadilla, bisagra de cadera, empuje y tracción.",
+        "fr": "Trois séances alternées pour tout le corps couvrant les mouvements de squat, de charnière de hanche, de poussée et de tirage.",
+        "de": "Drei abwechselnde Ganzkörpereinheiten mit Kniebeuge-, Hüftbeuge-, Druck- und Zugbewegungen."
+      },
+      "category": "Strength",
+      "tags": [
+        "Full Body",
+        "Strength",
+        "Intermediate"
+      ],
+      "splits": [
+        {
+          "id": "split_fb3_a",
+          "name": {
+            "en": "Workout A",
+            "et": "Treening A",
+            "es": "Entrenamiento A",
+            "fr": "Séance A",
+            "de": "Training A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_back_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_bent_over_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_calf_raise_standing",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_cable_crunch",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_fb3_b",
+          "name": {
+            "en": "Workout B",
+            "et": "Treening B",
+            "es": "Entrenamiento B",
+            "fr": "Séance B",
+            "de": "Training B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_overhead_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_pull_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_bulgarian_split_squat",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_side_plank",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_fb3_c",
+          "name": {
+            "en": "Workout C",
+            "et": "Treening C",
+            "es": "Entrenamiento C",
+            "fr": "Séance C",
+            "de": "Training C"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_front_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_incline_dumbbell_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_seated_cable_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lying_leg_curl",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_hanging_leg_raise",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 1
+    },
+    {
+      "id": "routine_upper_lower_4day",
+      "name": {
+        "en": "Upper / Lower – 4 Days",
+        "et": "Ülakeha / alakeha – 4 päeva",
+        "es": "Tren superior / inferior – 4 días",
+        "fr": "Haut / bas du corps – 4 jours",
+        "de": "Oberkörper / Unterkörper – 4 Tage"
+      },
+      "description": {
+        "en": "A four-day split with separate upper- and lower-body sessions.",
+        "et": "Neljapäevane jaotus eraldi üla- ja alakeha treeningutega.",
+        "es": "Una división de cuatro días con sesiones separadas para el tren superior y el tren inferior.",
+        "fr": "Un programme sur quatre jours avec des séances distinctes pour le haut et le bas du corps.",
+        "de": "Ein Vier-Tage-Split mit getrennten Trainingseinheiten für Ober- und Unterkörper."
+      },
+      "category": "Strength",
+      "tags": [
+        "Upper Lower",
+        "Strength",
+        "Intermediate"
+      ],
+      "splits": [
+        {
+          "id": "split_ul_upper_a",
+          "name": {
+            "en": "Upper A",
+            "et": "Ülakeha A",
+            "es": "Tren superior A",
+            "fr": "Haut du corps A",
+            "de": "Oberkörper A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_bent_over_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_overhead_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lat_pulldown",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_curl",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_triceps_pushdown",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_ul_lower_a",
+          "name": {
+            "en": "Lower A",
+            "et": "Alakeha A",
+            "es": "Tren inferior A",
+            "fr": "Bas du corps A",
+            "de": "Unterkörper A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_back_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_romanian_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_leg_extension",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_lying_leg_curl",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_calf_raise_standing",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        },
+        {
+          "id": "split_ul_upper_b",
+          "name": {
+            "en": "Upper B",
+            "et": "Ülakeha B",
+            "es": "Tren superior B",
+            "fr": "Haut du corps B",
+            "de": "Oberkörper B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_incline_dumbbell_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_pull_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_shoulder_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lateral_raise_dumbbell",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_hammer_curl",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_ul_lower_b",
+          "name": {
+            "en": "Lower B",
+            "et": "Alakeha B",
+            "es": "Tren inferior B",
+            "fr": "Bas du corps B",
+            "de": "Unterkörper B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_front_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_hip_thrust",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_bulgarian_split_squat",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_seated_leg_curl",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_calf_raise_seated",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 2
+    },
+    {
+      "id": "routine_push_pull_legs",
+      "name": {
+        "en": "Push / Pull / Legs – 6 Days",
+        "et": "Surumine / tõmme / jalad – 6 päeva",
+        "es": "Empuje / tirón / piernas – 6 días",
+        "fr": "Poussée / tirage / jambes – 6 jours",
+        "de": "Push / Pull / Beine – 6 Tage"
+      },
+      "description": {
+        "en": "A six-day bodybuilding split with separate push, pull and leg sessions repeated twice weekly.",
+        "et": "Kuuepäevane kulturismikava, kus surumise, tõmbe ja jalgade treeningud korduvad kaks korda nädalas.",
+        "es": "Una división de culturismo de seis días con sesiones separadas de empuje, tracción y piernas, repetidas dos veces por semana.",
+        "fr": "Un programme de musculation sur six jours avec des séances distinctes de poussée, de tirage et de jambes, répétées deux fois par semaine.",
+        "de": "Ein sechstägiger Bodybuilding-Split mit getrennten Druck-, Zug- und Beineinheiten, die zweimal pro Woche wiederholt werden."
+      },
+      "category": "Bodybuilding",
+      "tags": [
+        "Push Pull Legs",
+        "Bodybuilding",
+        "Advanced"
+      ],
+      "splits": [
+        {
+          "id": "split_ppl_push",
+          "name": {
+            "en": "Push",
+            "et": "Surumine",
+            "es": "Empuje",
+            "fr": "Poussée",
+            "de": "Drücken"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_incline_dumbbell_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_shoulder_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lateral_raise_dumbbell",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_triceps_pushdown",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_close_grip_bench_press",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_ppl_pull",
+          "name": {
+            "en": "Pull",
+            "et": "Tõmme",
+            "es": "Tracción",
+            "fr": "Tirage",
+            "de": "Ziehen"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_pull_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_bent_over_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_seated_cable_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_reverse_pec_deck",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_barbell_curl",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_hammer_curl",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_ppl_legs",
+          "name": {
+            "en": "Legs",
+            "et": "Jalad",
+            "es": "Piernas",
+            "fr": "Jambes",
+            "de": "Beine"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_back_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_romanian_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_leg_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lying_leg_curl",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_calf_raise_standing",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 3
+    },
+    {
+      "id": "routine_bodyweight_calisthenics",
+      "name": {
+        "en": "Bodyweight & Calisthenics",
+        "et": "Keharaskuse ja kalisteenika kava",
+        "es": "Peso corporal y calistenia",
+        "fr": "Poids du corps et callisthénie",
+        "de": "Körpergewicht & Calisthenics"
+      },
+      "description": {
+        "en": "A minimal-equipment routine built around fundamental calisthenics movements.",
+        "et": "Vähese varustusega kava, mis põhineb kalisteenika põhiliigutustel.",
+        "es": "Una rutina con poco equipamiento basada en movimientos fundamentales de calistenia.",
+        "fr": "Une routine nécessitant peu de matériel et fondée sur les mouvements fondamentaux de la callisthénie.",
+        "de": "Ein Trainingsplan mit wenig Ausrüstung, der auf grundlegenden Calisthenics-Bewegungen basiert."
+      },
+      "category": "Calisthenics",
+      "tags": [
+        "Bodyweight",
+        "Calisthenics",
+        "Full Body"
+      ],
+      "splits": [
+        {
+          "id": "split_cali_a",
+          "name": {
+            "en": "Session A",
+            "et": "Treening A",
+            "es": "Sesión A",
+            "fr": "Séance A",
+            "de": "Einheit A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_push_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_pull_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_bodyweight_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_inverted_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_plank",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        },
+        {
+          "id": "split_cali_b",
+          "name": {
+            "en": "Session B",
+            "et": "Treening B",
+            "es": "Sesión B",
+            "fr": "Séance B",
+            "de": "Einheit B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_dip",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_chin_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_pistol_squat",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_pike_push_up",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_hanging_leg_raise",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 4
+    },
+    {
+      "id": "routine_powerlifting",
+      "name": {
+        "en": "Powerlifting Basics",
+        "et": "Jõutõstmise põhikava",
+        "es": "Fundamentos de powerlifting",
+        "fr": "Bases de la force athlétique",
+        "de": "Powerlifting-Grundlagen"
+      },
+      "description": {
+        "en": "A strength-focused routine centered on the squat, bench press and deadlift.",
+        "et": "Jõule keskenduv kava, mille keskmes on kükk, lamades surumine ja jõutõmme.",
+        "es": "Una rutina centrada en la fuerza y basada en la sentadilla, el press de banca y el peso muerto.",
+        "fr": "Une routine axée sur la force et centrée sur le squat, le développé couché et le soulevé de terre.",
+        "de": "Ein kraftorientierter Trainingsplan mit Kniebeuge, Bankdrücken und Kreuzheben als Schwerpunkt."
+      },
+      "category": "Powerlifting",
+      "tags": [
+        "Powerlifting",
+        "Strength",
+        "Barbell"
+      ],
+      "splits": [
+        {
+          "id": "split_power_a",
+          "name": {
+            "en": "Squat & Bench",
+            "et": "Kükk ja surumine",
+            "es": "Sentadilla y press de banca",
+            "fr": "Squat et développé couché",
+            "de": "Kniebeuge & Bankdrücken"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_back_squat",
+              "variants": [],
+              "targetSets": 4
+            },
+            {
+              "exerciseId": "ex_barbell_bench_press",
+              "variants": [],
+              "targetSets": 4
+            },
+            {
+              "exerciseId": "ex_barbell_bent_over_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_triceps_pushdown",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_power_b",
+          "name": {
+            "en": "Deadlift & Press",
+            "et": "Jõutõmme ja õlapress",
+            "es": "Peso muerto y press",
+            "fr": "Soulevé de terre et développé",
+            "de": "Kreuzheben & Drücken"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_barbell_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_overhead_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_incline_dumbbell_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_lat_pulldown",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        },
+        {
+          "id": "split_power_c",
+          "name": {
+            "en": "Volume Session",
+            "et": "Mahutreening",
+            "es": "Sesión de volumen",
+            "fr": "Séance de volume",
+            "de": "Volumeneinheit"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_front_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_close_grip_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_romanian_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_row",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 5
+    },
+    {
+      "id": "routine_dumbbell_home",
+      "name": {
+        "en": "Dumbbell Home Workout",
+        "et": "Hantlitega kodune treening",
+        "es": "Entrenamiento en casa con mancuernas",
+        "fr": "Entraînement à domicile avec haltères",
+        "de": "Kurzhanteltraining zu Hause"
+      },
+      "description": {
+        "en": "A practical full-body routine using dumbbells and bodyweight exercises.",
+        "et": "Praktiline kogu keha kava hantlite ja keharaskusega harjutustega.",
+        "es": "Una rutina práctica de cuerpo completo que utiliza mancuernas y ejercicios con el peso corporal.",
+        "fr": "Une routine pratique pour tout le corps utilisant des haltères et des exercices au poids du corps.",
+        "de": "Ein praktischer Ganzkörperplan mit Kurzhanteln und Körpergewichtsübungen."
+      },
+      "category": "Strength",
+      "tags": [
+        "Home Workout",
+        "Dumbbell",
+        "Full Body"
+      ],
+      "splits": [
+        {
+          "id": "split_db_home_a",
+          "name": {
+            "en": "Workout A",
+            "et": "Treening A",
+            "es": "Entrenamiento A",
+            "fr": "Séance A",
+            "de": "Training A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_goblet_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_bench_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_row",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_romanian_deadlift",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_curl",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_db_home_b",
+          "name": {
+            "en": "Workout B",
+            "et": "Treening B",
+            "es": "Entrenamiento B",
+            "fr": "Séance B",
+            "de": "Training B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_bulgarian_split_squat",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_shoulder_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_dumbbell_chest_fly",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_hammer_curl",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_overhead_triceps_extension",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 6
+    },
+    {
+      "id": "routine_mobility_general",
+      "name": {
+        "en": "General Mobility",
+        "et": "Üldine liikuvus",
+        "es": "Movilidad general",
+        "fr": "Mobilité générale",
+        "de": "Allgemeine Mobilität"
+      },
+      "description": {
+        "en": "A short mobility routine covering the hips, hamstrings, spine and squat position.",
+        "et": "Lühike liikuvuskava puusadele, reie tagaküljele, selgroole ja kükkasendile.",
+        "es": "Una rutina breve de movilidad que trabaja las caderas, los isquiotibiales, la columna vertebral y la posición de sentadilla.",
+        "fr": "Une courte routine de mobilité ciblant les hanches, les ischio-jambiers, la colonne vertébrale et la position de squat.",
+        "de": "Eine kurze Mobilitätsroutine für Hüften, hintere Oberschenkelmuskulatur, Wirbelsäule und Kniebeugenposition."
+      },
+      "category": "Mobility",
+      "tags": [
+        "Mobility",
+        "Recovery",
+        "Beginner"
+      ],
+      "splits": [
+        {
+          "id": "split_mobility_flow",
+          "name": {
+            "en": "Mobility Flow",
+            "et": "Liikuvusring",
+            "es": "Secuencia de movilidad",
+            "fr": "Enchaînement de mobilité",
+            "de": "Mobilitätsablauf"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_cat_cow",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_worlds_greatest_stretch",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_hip_flexor_stretch",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_hamstring_stretch",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_deep_squat_hold",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 7
+    },
+    {
+      "id": "routine_core",
+      "name": {
+        "en": "Core Training",
+        "et": "Keretreening",
+        "es": "Entrenamiento del core",
+        "fr": "Renforcement du tronc",
+        "de": "Rumpftraining"
+      },
+      "description": {
+        "en": "A focused core routine combining trunk flexion, anti-extension, anti-rotation and static holds.",
+        "et": "Keretreening, mis ühendab keretüve painutamise, sirutuse ja pööramise vastase töö ning staatilised hoidmised.",
+        "es": "Una rutina específica para el core que combina flexión del tronco, resistencia a la extensión y a la rotación, y ejercicios isométricos.",
+        "fr": "Une routine ciblant les muscles du tronc et combinant flexion du tronc, résistance à l’extension et à la rotation, ainsi que des maintiens statiques.",
+        "de": "Ein gezieltes Rumpftraining, das Rumpfbeugung, Widerstand gegen Streckung und Rotation sowie statische Halteübungen kombiniert."
+      },
+      "category": "Strength",
+      "tags": [
+        "Core",
+        "Bodyweight",
+        "Strength"
+      ],
+      "splits": [
+        {
+          "id": "split_core_a",
+          "name": {
+            "en": "Core A",
+            "et": "Keretreening A",
+            "es": "Core A",
+            "fr": "Tronc A",
+            "de": "Rumpf A"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_cable_crunch",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_hanging_leg_raise",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_side_plank",
+              "variants": [],
+              "targetSets": 2
+            },
+            {
+              "exerciseId": "ex_dead_bug",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        },
+        {
+          "id": "split_core_b",
+          "name": {
+            "en": "Core B",
+            "et": "Keretreening B",
+            "es": "Core B",
+            "fr": "Tronc B",
+            "de": "Rumpf B"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_ab_wheel_rollout",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_pallof_press",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_reverse_crunch",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_bird_dog",
+              "variants": [],
+              "targetSets": 2
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 8
+    },
+    {
+      "id": "routine_conditioning",
+      "name": {
+        "en": "Conditioning & Cardio",
+        "et": "Konditsioon ja kardio",
+        "es": "Acondicionamiento y cardio",
+        "fr": "Conditionnement et cardio",
+        "de": "Kondition & Cardio"
+      },
+      "description": {
+        "en": "A flexible conditioning template combining steady-state cardio and short work intervals.",
+        "et": "Paindlik konditsioonikava, mis ühendab rahuliku kestvustreeningu ja lühikesed tööintervallid.",
+        "es": "Una plantilla flexible de acondicionamiento físico que combina cardio continuo a ritmo constante con intervalos cortos de esfuerzo.",
+        "fr": "Un programme de conditionnement physique flexible combinant du cardio à rythme régulier et de courts intervalles d’effort.",
+        "de": "Ein flexibler Konditionsplan, der gleichmäßiges Ausdauertraining mit kurzen Belastungsintervallen kombiniert."
+      },
+      "category": "Conditioning",
+      "tags": [
+        "Cardio",
+        "Conditioning",
+        "Athletics"
+      ],
+      "splits": [
+        {
+          "id": "split_conditioning_a",
+          "name": {
+            "en": "Steady State",
+            "et": "Ühtlane koormus",
+            "es": "Ritmo constante",
+            "fr": "Rythme régulier",
+            "de": "Gleichmäßiges Tempo"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_running",
+              "variants": [],
+              "targetSets": 1
+            },
+            {
+              "exerciseId": "ex_cycling",
+              "variants": [],
+              "targetSets": 1
+            },
+            {
+              "exerciseId": "ex_walking",
+              "variants": [],
+              "targetSets": 1
+            }
+          ]
+        },
+        {
+          "id": "split_conditioning_b",
+          "name": {
+            "en": "Intervals & Skills",
+            "et": "Intervallid ja oskused",
+            "es": "Intervalos y técnica",
+            "fr": "Intervalles et technique",
+            "de": "Intervalle & Technik"
+          },
+          "exercises": [
+            {
+              "exerciseId": "ex_rowing_machine",
+              "variants": [],
+              "targetSets": 1
+            },
+            {
+              "exerciseId": "ex_jumping_rope",
+              "variants": [],
+              "targetSets": 1
+            },
+            {
+              "exerciseId": "ex_burpee",
+              "variants": [],
+              "targetSets": 3
+            },
+            {
+              "exerciseId": "ex_mountain_climber",
+              "variants": [],
+              "targetSets": 3
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-16T12:00:00.000Z",
+      "updatedAt": "2026-12-16T12:00:00.000Z",
+      "orderIndex": 9
     }
   ],
   "workouts": []
