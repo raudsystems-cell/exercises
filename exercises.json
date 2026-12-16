@@ -9521,10 +9521,10 @@
       "id": "ex_running",
       "name": {
         "en": "Running",
-        "et": "Jooks vabas õhus",
-        "es": "Carrera continua al aire libre",
-        "fr": "Course à pied en extérieur",
-        "de": "Laufen im Freien"
+        "et": "Jooksmine",
+        "es": "Carrera",
+        "fr": "Course à pied",
+        "de": "Laufen"
       },
       "description": {
         "en": "Setup: Maintain tall upright posture with shoulders relaxed and steady breathing cadence.\nExecution: Execute rhythmic movement pattern maintaining target pace and aerobic effort.\nForm Cues:\n• Land smoothly without pounding joints.\n• Breathe rhythmically throughout.",
@@ -9534,7 +9534,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9569,9 +9568,9 @@
       "name": {
         "en": "Walking",
         "et": "Kõndimine",
-        "es": "Caminata continua",
-        "fr": "Marche continue",
-        "de": "Zügiges Gehen"
+        "es": "Caminata",
+        "fr": "Marche",
+        "de": "Gehen"
       },
       "description": {
         "en": "Setup: Maintain tall upright posture with shoulders relaxed and steady breathing cadence.\nExecution: Execute rhythmic movement pattern maintaining target pace and aerobic effort.\nForm Cues:\n• Land smoothly without pounding joints.\n• Breathe rhythmically throughout.",
@@ -9581,7 +9580,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9614,11 +9612,11 @@
     {
       "id": "ex_outdoor_cycling",
       "name": {
-        "en": "Outdoor Cycling",
-        "et": "Rattasõit vabas õhus",
-        "es": "Ciclismo en carretera o montaña",
-        "fr": "Cyclisme en extérieur",
-        "de": "Radfahren im Freien"
+        "en": "Cycling",
+        "et": "Jalgrattasõit",
+        "es": "Ciclismo",
+        "fr": "Cyclisme",
+        "de": "Radfahren"
       },
       "description": {
         "en": "Setup: Maintain tall upright posture with shoulders relaxed and steady breathing cadence.\nExecution: Execute rhythmic movement pattern maintaining target pace and aerobic effort.\nForm Cues:\n• Land smoothly without pounding joints.\n• Breathe rhythmically throughout.",
@@ -9628,7 +9626,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9722,7 +9719,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9769,7 +9765,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9816,7 +9811,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion"
@@ -9863,7 +9857,6 @@
         "de": "Setup: Aufrechte, entspannte Haltung, gleichmäßige Atmung.\nAusführung: Rhythmischer Bewegungsablauf mit konstantem Tempo.\nTipps:\n• Gelenkschonend auftreten.\n• Im Rhythmus atmen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_bodybuilding",
         "tag_cardio",
@@ -9965,7 +9958,6 @@
         "de": "Setup: Nimm eine stabile Haltung für Elliptical Trainer ein.\nAusführung: Führe die Bewegung kontrolliert über den vollen Bewegungsumfang aus.\nTipps:\n• Rumpfspannung halten.\n• Fokus auf den Muskel legen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_bodybuilding",
         "tag_cardio",
@@ -10014,7 +10006,6 @@
         "de": "Setup: Schulterbreiter Stand mit aufrechtem Brustkorb und fester Rumpfspannung.\nAusführung: Beuge Hüfte und Knie unter die Parallele und drücke dich kräftig hoch.\nTipps:\n• Brust stolz und Rücken neutral halten.\n• Knie zeigen in Richtung der Fußspitzen."
       },
       "tags": [
-        "tag_athletics",
         "tag_bilateral",
         "tag_cardio",
         "tag_locomotion",
