@@ -1,9 +1,9 @@
 {
-  "packName": "Official FitnessLog Complete Master Pack v10",
-  "packId": "pack_official_complete_master_v7",
-  "version": 9,
+  "packName": "Raud - Fitness Complete Master Pack v10",
+  "packId": "pack_raud_fitness_complete_master_v10",
+  "version": 7,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-16T18:00:00.000Z",
+  "exportedAt": "2026-12-16T12:00:00.000Z",
   "categories": [
     {
       "id": "group_equipment",
@@ -949,7 +949,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -999,7 +999,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -1294,7 +1294,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -1344,7 +1344,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -1645,7 +1645,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -1843,7 +1843,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -2334,7 +2334,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -3309,7 +3309,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -3705,7 +3705,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4076,13 +4076,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -4091,7 +4091,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4123,13 +4123,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -4138,7 +4138,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4171,13 +4171,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -4186,7 +4186,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4219,13 +4219,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -4234,7 +4234,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4328,7 +4328,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4374,7 +4374,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4420,7 +4420,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4467,7 +4467,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4514,7 +4514,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -4561,7 +4561,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5008,7 +5008,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5058,7 +5058,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5089,13 +5089,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5104,7 +5104,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5137,13 +5137,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5152,7 +5152,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5184,13 +5184,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5199,7 +5199,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5245,7 +5245,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5277,13 +5277,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5292,7 +5292,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5323,13 +5323,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5338,7 +5338,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5369,13 +5369,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5384,7 +5384,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5416,13 +5416,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5431,7 +5431,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5477,7 +5477,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5523,7 +5523,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5805,7 +5805,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5854,7 +5854,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5902,7 +5902,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5952,7 +5952,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     },
@@ -5999,7 +5999,7 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": true
         }
       }
     }
