@@ -81,17 +81,6 @@
         "et": "Distsipliin"
       },
       "orderIndex": 6
-    },
-    {
-      "id": "group_general",
-      "name": {
-        "en": "General",
-        "es": "General",
-        "fr": "Général",
-        "de": "Allgemein",
-        "et": "Üldine"
-      },
-      "orderIndex": 7
     }
   ],
   "tags": [
@@ -322,7 +311,7 @@
         "es": "Bisagra de cadera",
         "fr": "Hinge",
         "de": "Hüftbeuge",
-        "et": "Puusa painutus"
+        "et": "Puusapainutus"
       },
       "category_group": "group_movement_pattern"
     },
@@ -418,8 +407,8 @@
       "id": "tag_dynamic_carry",
       "name": {
         "en": "Dynamic Carry",
-        "es": "Transporte dinámico",
-        "fr": "Porté dynamique",
+        "es": "Paseo cargado",
+        "fr": "Marche chargée",
         "de": "Dynamisches Tragen",
         "et": "Dünaamiline kandmine"
       },
@@ -608,7 +597,7 @@
         "es": "Antirrotación",
         "fr": "Anti-rotation",
         "de": "Anti-Rotation",
-        "et": "Pööramisvastane liikumine"
+        "et": "Antirotatsioon"
       },
       "category_group": "group_movement_pattern"
     },
@@ -619,7 +608,7 @@
         "es": "Locomoción",
         "fr": "Locomotion",
         "de": "Fortbewegung",
-        "et": "Liikumine"
+        "et": "Liikumine / Kõnd"
       },
       "category_group": "group_movement_pattern"
     },
@@ -662,7 +651,7 @@
       "id": "ex_barbell_bench_press",
       "name": {
         "en": "Bench Press",
-        "et": "Lamades surumine",
+        "et": "Lamades surumine kangiga",
         "es": "Press de banca",
         "fr": "Développé couché",
         "de": "Bankdrücken"
@@ -713,7 +702,7 @@
       "id": "ex_incline_barbell_bench_press",
       "name": {
         "en": "Incline Bench Press",
-        "et": "Kaldpingil surumine",
+        "et": "Kaldpingil surumine kangiga",
         "es": "Press de banca inclinado",
         "fr": "Développé incliné",
         "de": "Schrägbankdrücken"
@@ -763,7 +752,7 @@
       "id": "ex_decline_barbell_bench_press",
       "name": {
         "en": "Decline Bench Press",
-        "et": "Negatiivse kaldega surumine",
+        "et": "Negatiivse kaldega surumine kangiga",
         "es": "Press de banca declinado",
         "fr": "Développé décliné",
         "de": "Negativbankdrücken"
@@ -813,14 +802,14 @@
       "id": "ex_dumbbell_bench_press",
       "name": {
         "en": "Dumbbell Bench Press",
-        "et": "Hantlitega lamades surumine",
+        "et": "Lamades surumine hantlitega",
         "es": "Press de banca con mancuernas",
         "fr": "Développé couché avec haltères",
         "de": "Kurzhantel-Bankdrücken"
       },
       "description": {
         "en": "Lie flat holding dumbbells over chest. Lower dumbbells alongside chest until feeling a comfortable stretch, then press together at peak contraction.",
-        "et": "Lama selili pingil, hantlid rinnalkohal. Lase hantlid küünarnukid 45° nurga all alla kuni rinna venituseni, seejärel suru ülale kokku.",
+        "et": "Lama selili pingil, hantlid rinna kohal. Lase hantlid küünarnukid 45° nurga all alla kuni rinna venituseni, seejärel suru ülale kokku.",
         "es": "Acuéstate con mancuernas sobre el pecho. Baja con codos a 45 grados hasta sentir estiramiento y presiona arriba.",
         "fr": "Allongez-vous avec haltères au-dessus de la poitrine. Descendez coudes à 45 degrés puis poussez en haut.",
         "de": "Flach legen mit Kurzhanteln über der Brust. Kontrolliert absenken und oben zusammenführen."
@@ -863,7 +852,7 @@
       "id": "ex_incline_dumbbell_press",
       "name": {
         "en": "Incline Dumbbell Press",
-        "et": "Kaldpingil hantlitega surumine",
+        "et": "Kaldpingil surumine hantlitega",
         "es": "Press inclinado con mancuernas",
         "fr": "Développé incliné avec haltères",
         "de": "Schrägbankdrücken mit Kurzhanteln"
@@ -920,7 +909,7 @@
       },
       "description": {
         "en": "Place hands shoulder-width apart in rigid plank position. Lower chest until elbows bend to 90 degrees, keeping core tight, then push forcefully back to top lockout.",
-        "et": "Aseta käed õlgade laiused, hoia keha sirgena nagu plank. Lase rindkere maapinna lähedale ja suru läbi peopesade keha uuesti sirgetele kätele.",
+        "et": "Aseta käed õlgadelaiuses, hoia keha sirgena nagu plank. Lase rindkere maapinna lähedale ja suru läbi peopesade keha uuesti sirgetele kätele.",
         "es": "Manos al ancho de hombros en plancha rígida. Baja el pecho hasta doblar codos a 90 grados y empuja con fuerza para subir.",
         "fr": "Mains largeur des épaules en gainage. Descendez le buste jusqu'à 90 degrés puis poussez fort pour revenir en haut.",
         "de": "Hände schulterbreit im Liegestütz. Brust absenken bis 90 Grad im Ellbogen und wieder kräftig hochdrücken."
@@ -963,7 +952,7 @@
       "id": "ex_dip",
       "name": {
         "en": "Dip",
-        "et": "Toeng",
+        "et": "Rööbaspuudel surumine",
         "es": "Fondo en paralelas",
         "fr": "Dips",
         "de": "Barrenstütz"
@@ -1064,7 +1053,7 @@
       "id": "ex_dumbbell_chest_fly",
       "name": {
         "en": "Dumbbell Chest Fly",
-        "et": "Hantlitega lendamine",
+        "et": "Lendamine hantlitega lamades",
         "es": "Aperturas con mancuernas",
         "fr": "Écarté avec haltères",
         "de": "Kurzhantel-Flys"
@@ -1114,14 +1103,14 @@
       "id": "ex_machine_chest_press",
       "name": {
         "en": "Machine Chest Press",
-        "et": "Rinnalt surumine masinal",
+        "et": "Surumine rinnalihaste masinal",
         "es": "Press de pecho en máquina",
         "fr": "Presse pectorale",
         "de": "Brustpresse"
       },
       "description": {
         "en": "Adjust seat height so handles align with mid-chest. Sit back against pad, press handles forward until arms extend, and control the return.",
-        "et": "Seadista iste nii, et käepidemed on rinna kõrgusel. Istu selg vastu padja, suru käepidemed ette sirgetele kätele ja lase kontrollitult tagasi.",
+        "et": "Seadista iste nii, et käepidemed on rinna kõrgusel. Istu selg vastu patja, suru käepidemed ette sirgetele kätele ja lase kontrollitult tagasi.",
         "es": "Ajusta el asiento al pecho. Empuja los agarres hacia adelante hasta extender brazos y regresa con control.",
         "fr": "Réglez la hauteur du siège. Poussez les poignées vers l'avant jusqu'à extension complète des bras.",
         "de": "Sitzhöhe einstellen. Griffe nach vorne drücken bis die Arme gestreckt sind und kontrolliert zurückführen."
@@ -1164,14 +1153,14 @@
       "id": "ex_pec_deck",
       "name": {
         "en": "Pec Deck",
-        "et": "Rinnalihase lendamine masinal",
+        "et": "Rinnalihase lendamine trenažööril",
         "es": "Contractora de pecho",
         "fr": "Pec deck",
         "de": "Butterfly-Maschine"
       },
       "description": {
         "en": "Sit on machine with back flush against pad. Place forearms/hands on pads at chest level, squeeze elbows and hands together in front of chest, and control stretch back.",
-        "et": "Istu masinal, selg vastu padja. Vii käed ette kokku, pigistades rinnalihaseid tippkontraktsioonis, ning lase aeglaselt tagasi venitusse.",
+        "et": "Istu masinal, selg vastu patja. Vii käed ette kokku, pigistades rinnalihaseid tippkontraktsioonis, ning lase aeglaselt tagasi venitusse.",
         "es": "Siéntate en la máquina. Junta los brazos al frente apretando el pecho y controla el movimiento de retorno.",
         "fr": "Asseyez-vous sur le pec deck. Écrasez les poignées l'une contre l'autre devant la poitrine.",
         "de": "An die Butterfly-Maschine setzen. Arme vor der Brust zusammenführen und die Brust fest anspannen."
@@ -1214,7 +1203,7 @@
       "id": "ex_cable_crossover",
       "name": {
         "en": "Cable Crossover",
-        "et": "Plokkide ristivedu",
+        "et": "Plokkide ristivedu ülalt alla",
         "es": "Cruce de poleas",
         "fr": "Vis-à-vis à la poulie",
         "de": "Kabelzug-Crossover"
@@ -1264,7 +1253,7 @@
       "id": "ex_pull_up",
       "name": {
         "en": "Pull-Up",
-        "et": "Lõuatõmme",
+        "et": "Lõuatõmme pealthaardega",
         "es": "Dominada",
         "fr": "Traction",
         "de": "Klimmzug"
@@ -1315,14 +1304,14 @@
       "id": "ex_chin_up",
       "name": {
         "en": "Chin-Up",
-        "et": "Althaardega lõuatõmme",
+        "et": "Lõuatõmme althaardega",
         "es": "Dominada supina",
         "fr": "Traction supination",
         "de": "Klimmzug im Untergriff"
       },
       "description": {
         "en": "Hang from overhead bar with underhand shoulder-width grip. Drive elbows down and back to pull chest to bar, emphasizing biceps and lats, then lower under control.",
-        "et": "Võta kangist althaardega õlgade laiused. Tõmba küünarnukid alla ja taha, viies rinna vastu kangi, ning lase aeglaselt alla sirutusse.",
+        "et": "Võta kangist althaardega õlgadelaiuses. Tõmba küünarnukid alla ja taha, viies rinna vastu kangi, ning lase aeglaselt alla sirutusse.",
         "es": "Cuélgate de la barra con agarre supino al ancho de hombros. Tira con los codos hacia abajo hasta pasar la barbilla.",
         "fr": "Suspendez-vous en supination. Tirez les coudes vers le bas pour monter le menton au-dessus de la barre.",
         "de": "Untergriff an der Stange. Ziehe die Ellbogen nach unten bis das Kinn über der Stange ist."
@@ -1417,7 +1406,7 @@
       "id": "ex_barbell_bent_over_row",
       "name": {
         "en": "Bent-Over Barbell Row",
-        "et": "Kummargil kangiga sõudmine",
+        "et": "Kangi tõmme ettekallutatult",
         "es": "Remo con barra inclinado",
         "fr": "Rowing barre buste penché",
         "de": "Vorgebeugtes Langhantelrudern"
@@ -1469,14 +1458,14 @@
       "id": "ex_dumbbell_row",
       "name": {
         "en": "Dumbbell Row",
-        "et": "Hantliga sõudmine",
+        "et": "Ühe käega hantli tõmme",
         "es": "Remo con mancuerna",
         "fr": "Rowing avec haltère",
         "de": "Kurzhantelrudern"
       },
       "description": {
         "en": "Support knee and hand on flat bench. Hold dumbbell in free hand, pull elbow straight up toward hip while keeping torso stationary, squeeze upper back, and lower to stretch.",
-        "et": "Toeta üks põlv ja käsi pingile. Hoidke hantlit teises käes, tõmba küünarnukk otse üles puusa poole ja lase pikalt venitusse alla.",
+        "et": "Toeta üks põlv ja käsi pingile. Hoia hantlit teises käes, tõmba küünarnukk otse üles puusa poole ja lase pikalt venitusse alla.",
         "es": "Apoya rodilla y mano en el banco. Eleva el codo hacia la cadera tirando la mancuerna sin rotar el torso.",
         "fr": "Main et genou sur le banc. Tirez l'haltère vers la hanche en gardant le dos droit.",
         "de": "Knie und Hand auf die Bank stützen. Kurzhantel zur Hüfte ziehen ohne den Oberkörper zu verdrehen."
@@ -1520,7 +1509,7 @@
       "id": "ex_seated_cable_row",
       "name": {
         "en": "Seated Cable Row",
-        "et": "Istudes plokil sõudmine",
+        "et": "Eest ploki tõmme vastu kõhtu",
         "es": "Remo sentado en polea",
         "fr": "Rowing assis à la poulie",
         "de": "Kabelrudern sitzend"
@@ -1571,7 +1560,7 @@
       "id": "ex_chest_supported_row",
       "name": {
         "en": "Chest-Supported Row",
-        "et": "Rinnatoega sõudmine",
+        "et": "Kaldpingil kõhuli hantlite tõmme",
         "es": "Remo con pecho apoyado",
         "fr": "Rowing avec poitrine appuyée",
         "de": "Brustgestütztes Rudern"
@@ -1622,7 +1611,7 @@
       "id": "ex_inverted_row",
       "name": {
         "en": "Inverted Row",
-        "et": "Kehatõmme",
+        "et": "Kere tõmme kangi all",
         "es": "Remo invertido",
         "fr": "Rowing inversé",
         "de": "Umgekehrtes Rudern"
@@ -1682,7 +1671,7 @@
         "en": "Grip high cable straight bar with elbows soft. Pull bar downward in a wide arc toward upper thighs using lats, squeeze at bottom, and control the arch back up.",
         "et": "Võta ülaltploki sirgest kangist kergelt kõverdatud kätega. Tõmba kang puusade poole alla, pigista lailihast ja lase kaares tagasi üles.",
         "es": "Sujeta la barra alta con brazos casi extendidos. Baja la barra en arco hacia los muslos usando los dorsales y regresa con control.",
-        "fr": "Bras presque tendus, tirez la barre en arc de cercle jusqu'aux cuisses en engagent les grands dorsaux.",
+        "fr": "Bras presque tendus, tirez la barre en arc de cercle jusqu'aux cuisses en engageant les grands dorsaux.",
         "de": "Vor dem hohen Kabelzug stehen. Stange mit fast gestreckten Armen in einem Bogen zu den Oberschenkeln ziehen."
       },
       "tags": [
@@ -1723,14 +1712,14 @@
       "id": "ex_machine_high_row",
       "name": {
         "en": "Machine High Row",
-        "et": "Kõrgelt sõudmine masinal",
+        "et": "Ülalt tõmme trenažööril",
         "es": "Remo alto en máquina",
         "fr": "Rowing haut à la machine",
         "de": "High Row an der Maschine"
       },
       "description": {
         "en": "Sit on machine with chest supported against pad. Reach up to grip handles, pull down and back toward chest, concentrating on upper lats and rhomboids, then return with control.",
-        "et": "Istu masinal rindkere vastu padja. Võta ülemistest käepidemetest kinni, tõmba diagonaalis alla rinnale ja lase kontrollitult tagasi.",
+        "et": "Istu masinal rindkere vastu patja. Võta ülemistest käepidemetest kinni, tõmba diagonaalis alla rinnale ja lase kontrollitult tagasi.",
         "es": "Apoya el pecho y tira de los agarres superiores hacia abajo y atrás en dirección al torso.",
         "fr": "Tirez les poignées hautes vers le bas et l'arrière en ouvrant la poitrine.",
         "de": "Oberere Griffe fassen und schräg nach unten zum Brustkorb ziehen."
@@ -1774,7 +1763,7 @@
       "id": "ex_shrug",
       "name": {
         "en": "Barbell Shrug",
-        "et": "Kangiga õlakehitus",
+        "et": "Õlatõsted kangiga",
         "es": "Encogimiento con barra",
         "fr": "Haussement d'épaules à la barre",
         "de": "Langhantel-Shrugs"
@@ -1824,7 +1813,7 @@
       "id": "ex_back_extension",
       "name": {
         "en": "Back Extension",
-        "et": "Seljasirutus",
+        "et": "Seljasirutus pingil",
         "es": "Extensión de espalda",
         "fr": "Extension du dos",
         "de": "Rückenstrecken"
@@ -1875,14 +1864,14 @@
       "id": "ex_overhead_press",
       "name": {
         "en": "Overhead Press",
-        "et": "Õlapress kangiga",
+        "et": "Pealt surumine kangiga",
         "es": "Press militar",
         "fr": "Développé militaire",
         "de": "Schulterdrücken"
       },
       "description": {
         "en": "Stand with barbell resting on collarbone. Brace core, squeeze glutes, and press bar strictly overhead in a straight line until arms lock out directly over shoulders.",
-        "et": "Seisa kang rangluul. Hoia kere ja tuharad pingul ning suru kang otse pea kohale sirgetele kätele.",
+        "et": "Seisa kang rangluudel. Hoia kere ja tuharad pingul ning suru kang otse pea kohale sirgetele kätele.",
         "es": "Sostén la barra en las clavículas. Aprieta glúteos y abdomen y presiona la barra verticalmente hasta extender brazos.",
         "fr": "Poussez la barre au-dessus de la tête depuis les clavicules jusqu'au verrouillage.",
         "de": "Stange auf dem Schlüsselbein ablegen. Strikt nach oben über den Kopf drücken."
@@ -1926,7 +1915,7 @@
       "id": "ex_dumbbell_shoulder_press",
       "name": {
         "en": "Dumbbell Shoulder Press",
-        "et": "Hantlitega õlapress",
+        "et": "Istudes õlapress hantlitega",
         "es": "Press de hombros con mancuernas",
         "fr": "Développé épaules avec haltères",
         "de": "Kurzhantel-Schulterdrücken"
@@ -2026,7 +2015,7 @@
       "id": "ex_lateral_raise_dumbbell",
       "name": {
         "en": "Dumbbell Lateral Raise",
-        "et": "Hantlitega küljetõste",
+        "et": "Õlalihase lendamine hantlitega",
         "es": "Elevación lateral con mancuernas",
         "fr": "Élévation latérale avec haltères",
         "de": "Seitheben mit Kurzhanteln"
@@ -2124,7 +2113,7 @@
       "id": "ex_front_raise",
       "name": {
         "en": "Front Raise",
-        "et": "Eesttõste",
+        "et": "Ette tõsted hantlitega",
         "es": "Elevación frontal",
         "fr": "Élévation frontale",
         "de": "Frontheben"
@@ -2173,7 +2162,7 @@
       "id": "ex_reverse_pec_deck",
       "name": {
         "en": "Reverse Pec Deck",
-        "et": "Tagurpidi pec deck",
+        "et": "Tagumise õlalihase lendamine trenažööril",
         "es": "Contractora inversa",
         "fr": "Pec deck inversé",
         "de": "Reverse Butterfly"
@@ -2223,7 +2212,7 @@
       "id": "ex_face_pull",
       "name": {
         "en": "Face Pull",
-        "et": "Näotõmme",
+        "et": "Ploki tõmme näole (Face Pull)",
         "es": "Tirón a la cara",
         "fr": "Face pull",
         "de": "Face Pull"
@@ -2231,7 +2220,7 @@
       "description": {
         "en": "Attach rope to high cable. Grip rope with thumbs pointing back, pull rope toward nose/forehead while flaring elbows high and out, squeeze rear delts and rotators.",
         "et": "Kinnita köis ülaltplokile. Tõmba köis näo/otsaesise suunas, viies küünarnukid kõrgele külgedele, ja pigista selja ülaosa.",
-        "es": "Tira de la cuerda hacia la cara separando los codos hacia arriba y atrás.",
+        "es": "Tira de la cuerda hacia la cara llevando los codos hacia arriba y atrás.",
         "fr": "Tirez la corde vers le visage en écartant les coudes vers le haut.",
         "de": "Seil zum Gesicht ziehen und die Ellbogen weit nach außen-oben führen."
       },
@@ -2274,7 +2263,7 @@
       "id": "ex_upright_row",
       "name": {
         "en": "Upright Row",
-        "et": "Püstine tõmme",
+        "et": "Püstine tõmme kangiga",
         "es": "Remo al mentón",
         "fr": "Tirage menton",
         "de": "Aufrechtes Rudern"
@@ -2325,7 +2314,7 @@
       "id": "ex_pike_push_up",
       "name": {
         "en": "Pike Push-Up",
-        "et": "Haugkätekõverdus",
+        "et": "Pike-kätekõverdus",
         "es": "Flexión en pica",
         "fr": "Pompe en piqué",
         "de": "Pike-Liegestütz"
@@ -2376,7 +2365,7 @@
       "id": "ex_barbell_curl",
       "name": {
         "en": "Barbell Curl",
-        "et": "Kangiga biitsepstõste",
+        "et": "Biitsepsitõste sirge kangiga",
         "es": "Curl con barra",
         "fr": "Curl à la barre",
         "de": "Langhantelcurl"
@@ -2425,7 +2414,7 @@
       "id": "ex_dumbbell_curl",
       "name": {
         "en": "Dumbbell Curl",
-        "et": "Hantlitega biitsepstõste",
+        "et": "Biitsepsitõste hantlitega",
         "es": "Curl con mancuernas",
         "fr": "Curl avec haltères",
         "de": "Kurzhantelcurl"
@@ -2474,7 +2463,7 @@
       "id": "ex_hammer_curl",
       "name": {
         "en": "Hammer Curl",
-        "et": "Haamertõste",
+        "et": "Hammer-tõste hantlitega",
         "es": "Curl martillo",
         "fr": "Curl marteau",
         "de": "Hammercurl"
@@ -2523,7 +2512,7 @@
       "id": "ex_preacher_curl",
       "name": {
         "en": "Preacher Curl",
-        "et": "Toenguga biitsepstõste",
+        "et": "Biitsepsitõste skotti-pingil",
         "es": "Curl predicador",
         "fr": "Curl pupitre",
         "de": "Scott-Curl"
@@ -2541,7 +2530,9 @@
         "tag_isolation",
         "tag_bilateral",
         "tag_pull",
-        "tag_bodybuilding"
+        "tag_bodybuilding",
+        "tag_barbell",
+        "tag_dumbbell"
       ],
       "variants": [],
       "variantNameMaps": {},
@@ -2572,7 +2563,7 @@
       "id": "ex_cable_curl",
       "name": {
         "en": "Cable Curl",
-        "et": "Biitsepstõste plokil",
+        "et": "Biitsepsitõste plokil",
         "es": "Curl en polea",
         "fr": "Curl à la poulie",
         "de": "Kabelcurl"
@@ -2621,14 +2612,14 @@
       "id": "ex_concentration_curl",
       "name": {
         "en": "Concentration Curl",
-        "et": "Kontsentreeritud biitsepstõste",
+        "et": "Kontsentreeritud biitsepsitõste",
         "es": "Curl de concentración",
         "fr": "Curl concentré",
         "de": "Konzentrationscurl"
       },
       "description": {
         "en": "Sit on bench, brace tricep against inner thigh. Curl dumbbell toward shoulder without moving elbow, squeeze bicep at peak, and lower smoothly.",
-        "et": "Istu pingil, toeta trütseps kergelt reie siseküljele. Kõverda hantel õla poole, pigista biitsepsit ja lase sujuvalt alla.",
+        "et": "Istu pingil, toeta triitseps kergelt reie siseküljele. Kõverda hantel õla poole, pigista biitsepsit ja lase sujuvalt alla.",
         "es": "Apoya el tríceps en el muslo interno y flexiona la mancuerna hacia el hombro.",
         "fr": "Coude calé contre la cuisse interne, fléchissez l'haltère vers l'épaule.",
         "de": "Ellbogen an die Oberschenkelinnenseite stützen und die Hantel hochcurlen."
@@ -2670,7 +2661,7 @@
       "id": "ex_triceps_pushdown",
       "name": {
         "en": "Triceps Pushdown",
-        "et": "Triitsepsi allasurumine plokil",
+        "et": "Triitsepsi sirutus alla plokil",
         "es": "Extensión de tríceps en polea",
         "fr": "Extension triceps à la poulie",
         "de": "Trizepsdrücken am Kabelzug"
@@ -2768,15 +2759,15 @@
       "id": "ex_skull_crusher",
       "name": {
         "en": "Lying Triceps Extension",
-        "et": "Lamades triitsepsi sirutus",
+        "et": "Lamades triitsepsi sirutus kangiga",
         "es": "Extensión de tríceps tumbado",
         "fr": "Extension triceps allongé",
         "de": "Liegendes Trizepsstrecken"
       },
       "description": {
         "en": "Lie flat on bench holding EZ bar over chest. Keeping upper arms stationary, lower bar toward forehead by bending elbows, then press back up to full extension.",
-        "et": "Lama selili pingil, kang rinna kohal. Hoidke õlavarred paigal, lase kang otsaesise suunas ja suru triitsepsi jõul sirgeks.",
-        "es": "Acuéstate en el banco, baja la barra hacia la frente dobla codos y extiende arriba.",
+        "et": "Lama selili pingil, kang rinna kohal. Hoia õlavarred paigal, lase kang otsaesise suunas ja suru triitsepsi jõul sirgeks.",
+        "es": "Acuéstate en el banco, baja la barra hacia la frente doblando los codos y extiende arriba.",
         "fr": "Allongé sur le banc, descendez la barre vers le front puis étendez les bras.",
         "de": "Flach legen und die Stange kontrolliert zur Stirn senken und strecken."
       },
@@ -2786,7 +2777,8 @@
         "tag_isolation",
         "tag_bilateral",
         "tag_push",
-        "tag_bodybuilding"
+        "tag_bodybuilding",
+        "tag_dumbbell"
       ],
       "variants": [],
       "variantNameMaps": {},
@@ -2881,6 +2873,7 @@
         "de": "Unterarme auflegen, Handflächen nach oben und die Handgelenke beugen."
       },
       "tags": [
+        "tag_barbell",
         "tag_dumbbell",
         "tag_isolation",
         "tag_bilateral",
@@ -2930,6 +2923,7 @@
         "de": "Unterarme auflegen, Handflächen nach unten und die Handgelenke strecken."
       },
       "tags": [
+        "tag_barbell",
         "tag_dumbbell",
         "tag_isolation",
         "tag_bilateral",
@@ -2966,7 +2960,7 @@
       "id": "ex_barbell_back_squat",
       "name": {
         "en": "Barbell Back Squat",
-        "et": "Kangiga tagakükk",
+        "et": "Kükk kangiga turjal",
         "es": "Sentadilla trasera con barra",
         "fr": "Squat arrière à la barre",
         "de": "Langhantel-Kniebeuge"
@@ -3018,7 +3012,7 @@
       "id": "ex_front_squat",
       "name": {
         "en": "Front Squat",
-        "et": "Eeskükk",
+        "et": "Kükk kangiga esirinnakult",
         "es": "Sentadilla frontal",
         "fr": "Squat avant",
         "de": "Frontkniebeuge"
@@ -3069,7 +3063,7 @@
       "id": "ex_goblet_squat",
       "name": {
         "en": "Goblet Squat",
-        "et": "Karikakükk",
+        "et": "Kükk hantliga rinnakult",
         "es": "Sentadilla goblet",
         "fr": "Squat goblet",
         "de": "Goblet-Kniebeuge"
@@ -3119,7 +3113,7 @@
       "id": "ex_leg_press",
       "name": {
         "en": "Leg Press",
-        "et": "Jalapress",
+        "et": "Jalapress masinal",
         "es": "Prensa de piernas",
         "fr": "Presse à cuisses",
         "de": "Beinpresse"
@@ -3170,7 +3164,7 @@
       "id": "ex_hack_squat",
       "name": {
         "en": "Hack Squat",
-        "et": "Hack-kükk",
+        "et": "Kükk Hack-masinal",
         "es": "Sentadilla hack",
         "fr": "Hack squat",
         "de": "Hackenschmidt-Kniebeuge"
@@ -3179,7 +3173,7 @@
         "en": "Position shoulders against pads on hack squat machine. Lower sled until thighs drop parallel to footplate, then drive upward through heels to extend legs.",
         "et": "Aseta õlad padja vastu masinal. Lase kelk alla kuni reied on jalatoega paralleelsed, ning suru läbi kandade üles.",
         "es": "Apoya la espalda en la máquina Hack. Baja hasta la paralela y empuja con los talones.",
-        "fr": "Épaules calees sur la machine Hack. Descendez à la parallèle et repoussez.",
+        "fr": "Épaules calées sur la machine Hack. Descendez à la parallèle et repoussez.",
         "de": "Schultern an die Polster der Hackenschmidt-Maschine legen. Tief beugen und hochdrücken."
       },
       "tags": [
@@ -3221,7 +3215,7 @@
       "id": "ex_leg_extension",
       "name": {
         "en": "Leg Extension",
-        "et": "Jalasirutus",
+        "et": "Reie esiosa sirutamine masinal",
         "es": "Extensión de piernas",
         "fr": "Extension des jambes",
         "de": "Beinstrecken"
@@ -3270,7 +3264,7 @@
       "id": "ex_bulgarian_split_squat",
       "name": {
         "en": "Bulgarian Split Squat",
-        "et": "Bulgaaria väljaastekükk",
+        "et": "Bulgaaria käärkükk",
         "es": "Sentadilla búlgara",
         "fr": "Squat bulgare",
         "de": "Bulgarian Split Squat"
@@ -3321,7 +3315,7 @@
       "id": "ex_lunge",
       "name": {
         "en": "Forward Lunge",
-        "et": "Etteaste",
+        "et": "Väljaaste ette",
         "es": "Zancada hacia delante",
         "fr": "Fente avant",
         "de": "Ausfallschritt nach vorn"
@@ -3371,7 +3365,7 @@
       "id": "ex_reverse_lunge",
       "name": {
         "en": "Reverse Lunge",
-        "et": "Tagasiastuv väljaaste",
+        "et": "Tagurpidi väljaaste",
         "es": "Zancada hacia atrás",
         "fr": "Fente arrière",
         "de": "Rückwärts-Ausfallschritt"
@@ -3421,7 +3415,7 @@
       "id": "ex_step_up",
       "name": {
         "en": "Step-Up",
-        "et": "Pingile astumine",
+        "et": "Astumised kõrgendikule",
         "es": "Subida al cajón",
         "fr": "Montée sur banc",
         "de": "Step-up"
@@ -3431,7 +3425,7 @@
         "et": "Seisa pingi ees. Aseta jalg pingile, suru läbi kanna keha üles sirgeks ja lase kontrollitult alla tagasi.",
         "es": "Apoya el pie completo en el banco y empuja con el talón para subir el cuerpo.",
         "fr": "Posez le pied sur la marche et poussez sur le talon pour monter.",
-        "de": "Fuss auf die Box stellen und über die Ferse hochsteigen."
+        "de": "Fuß auf die Box stellen und über die Ferse hochsteigen."
       },
       "tags": [
         "tag_dumbbell",
@@ -3471,7 +3465,7 @@
       "id": "ex_barbell_deadlift",
       "name": {
         "en": "Conventional Deadlift",
-        "et": "Jõutõmme",
+        "et": "Jõutõmme kangiga",
         "es": "Peso muerto convencional",
         "fr": "Soulevé de terre conventionnel",
         "de": "Kreuzheben"
@@ -3523,7 +3517,7 @@
       "id": "ex_romanian_deadlift",
       "name": {
         "en": "Romanian Deadlift",
-        "et": "Rumeenia jõutõmme",
+        "et": "Rumeenia jõutõmme kangiga",
         "es": "Peso muerto rumano",
         "fr": "Soulevé de terre roumain",
         "de": "Rumänisches Kreuzheben"
@@ -3676,14 +3670,14 @@
       "id": "ex_hip_thrust",
       "name": {
         "en": "Barbell Hip Thrust",
-        "et": "Puusatõste kangiga",
+        "et": "Puusasirutus kangiga pingil (Hip Thrust)",
         "es": "Empuje de cadera con barra",
         "fr": "Hip thrust à la barre",
         "de": "Langhantel-Hip-Thrust"
       },
       "description": {
         "en": "Rest upper back against bench, place padded barbell across hip crease with feet flat. Drive through heels to extend hips upward until thighs and torso align, squeeze glutes hard at top, and lower under steady control.",
-        "et": "Toeta ülaselg pingile, asetage raskus puusavoldile, jalad maas. Suru läbi kandade puusad üles sirgeks jooneks reite ja kerega, pigista tuharalihaseid ülal ja lase kontrollitult alla.",
+        "et": "Toeta ülaselg pingile, aseta raskus puusavoldile, jalad maas. Suru läbi kandade puusad üles sirgeks jooneks reite ja kerega, pigista tuharalihaseid ülal ja lase kontrollitult alla.",
         "es": "Apoya la espalda en el banco y coloca el peso en la cadera. Empuja con los talones y eleva la cadera alineando muslos y torso, aprieta glúteos arriba y baja con control.",
         "fr": "Haut du dos appuyé sur le banc, poids sur le pli de hanche. Poussez sur les talons et montez le bassin jusqu'à l'alignement en contractant les fessiers.",
         "de": "Oberer Rücken an Bank, Gewicht auf die Hüfte legen. Über die Fersen drücken und die Hüfte komplett strecken, Gesäß oben fest anspannen."
@@ -3726,7 +3720,7 @@
       "id": "ex_glute_bridge",
       "name": {
         "en": "Glute Bridge",
-        "et": "Tuharasild",
+        "et": "Tuharasild matil",
         "es": "Puente de glúteos",
         "fr": "Pont fessier",
         "de": "Glute Bridge"
@@ -3736,7 +3730,7 @@
         "et": "Lama selili põrandal põlved kõverdatud. Suru puusad läbi kandade üles sirgeks, pigista tuharaid ja lase sujuvalt tagasi maapinnale.",
         "es": "Acuéstate bocarriba con rodillas dobladas. Eleva la cadera empujando con talones, aprieta glúteos arriba y baja.",
         "fr": "Allongé sur le dos genoux fléchis. Montez le bassin en poussant sur les talons et contractez les fessiers.",
-        "de": "Rückenlage mit angewinkelten Beinen. Hüfte nach oben drücke und Gesäß oben fest anspannen."
+        "de": "Rückenlage mit angewinkelten Beinen. Hüfte nach oben drücken und Gesäß oben fest anspannen."
       },
       "tags": [
         "tag_bodyweight",
@@ -3775,7 +3769,7 @@
       "id": "ex_lying_leg_curl",
       "name": {
         "en": "Lying Leg Curl",
-        "et": "Lamades jalakõverdus",
+        "et": "Kõhuli jalgade kõverdamine masinal",
         "es": "Curl femoral tumbado",
         "fr": "Leg curl allongé",
         "de": "Beinbeugen liegend"
@@ -3785,7 +3779,7 @@
         "et": "Lama kõhuli masinal, rull sääre alaosal. Kõverda jalad üles tuharate poole, pigista tagareit ja lase kontrollitult tagasi.",
         "es": "Acuéstate boca abajo y flexiona las piernas hacia los glúteos apretando el isquiotibial.",
         "fr": "Allongé à plat ventre, fléchissez les jambes vers les fessiers.",
-        "de": "Bauchlings auf die Maschine legen und die Beine zum Gesäß curlen."
+        "de": "Bäuchlings auf die Maschine legen und die Beine zum Gesäß curlen."
       },
       "tags": [
         "tag_machine",
@@ -3824,7 +3818,7 @@
       "id": "ex_seated_leg_curl",
       "name": {
         "en": "Seated Leg Curl",
-        "et": "Istudes jalakõverdus",
+        "et": "Istudes jalgade kõverdamine masinal",
         "es": "Curl femoral sentado",
         "fr": "Leg curl assis",
         "de": "Beinbeugen sitzend"
@@ -3873,7 +3867,7 @@
       "id": "ex_standing_leg_curl",
       "name": {
         "en": "Standing Leg Curl",
-        "et": "Seistes jalakõverdus",
+        "et": "Seistes jala kõverdamine masinal",
         "es": "Curl femoral de pie",
         "fr": "Leg curl debout",
         "de": "Beinbeugen stehend"
@@ -3922,7 +3916,7 @@
       "id": "ex_cable_pull_through",
       "name": {
         "en": "Cable Pull-Through",
-        "et": "Puusatõmme plokil",
+        "et": "Puusasirutus plokil jalge vahelt",
         "es": "Pull-through en polea",
         "fr": "Pull-through à la poulie",
         "de": "Cable Pull-Through"
@@ -3972,7 +3966,7 @@
       "id": "ex_good_morning",
       "name": {
         "en": "Good Morning",
-        "et": "Kummardus kangiga",
+        "et": "Kummardused kangiga turjal",
         "es": "Buenos días con barra",
         "fr": "Good morning à la barre",
         "de": "Good Mornings"
@@ -3981,7 +3975,7 @@
         "en": "Rest light barbell across traps. Hinge hips backward while keeping knees slightly bent and spine flat, lower torso near parallel, and drive hips forward.",
         "et": "Aseta kerge kang turjale. Lükka puusad taha, hoides selg täiesti sirge, lase kere paralleeli lähedale ja siruta puusad ette.",
         "es": "Barra en trapecios, lleva la cadera atrás manteniendo la espalda totalmente plana y sube.",
-        "fr": "Barre sur les épaules, penchez le buste en arrière-hanche dos droit.",
+        "fr": "Barre sur les épaules, penchez le buste en poussant les hanches vers l'arrière, dos droit.",
         "de": "Langhantel im Nacken. Hüfte nach hinten schieben bei geradem Rücken."
       },
       "tags": [
@@ -4023,7 +4017,7 @@
       "id": "ex_calf_raise_standing",
       "name": {
         "en": "Standing Calf Raise",
-        "et": "Seistes sääretõste",
+        "et": "Seistes päkale tõusud",
         "es": "Elevación de gemelos de pie",
         "fr": "Extension des mollets debout",
         "de": "Wadenheben stehend"
@@ -4072,14 +4066,14 @@
       "id": "ex_calf_raise_seated",
       "name": {
         "en": "Seated Calf Raise",
-        "et": "Istudes sääretõste",
+        "et": "Istudes päkale tõusud",
         "es": "Elevación de gemelos sentado",
         "fr": "Extension des mollets assis",
         "de": "Wadenheben sitzend"
       },
       "description": {
         "en": "Sit in machine with pad across lower thighs. Lower heels down for calf stretch, then press through toes to raise weight, emphasizing soleus muscle.",
-        "et": "Istu masinal padi reitel. Lase kannad alla venitusse ja suru pöidadega raskus üles, treenides lesta-lihast.",
+        "et": "Istu masinal padi reitel. Lase kannad alla venitusse ja suru pöidadega raskus üles, treenides lestalihast.",
         "es": "Siéntate con la almohadilla en los muslos. Baja talones y eleva sobre las puntas.",
         "fr": "Assis avec le boudin sur les cuisses. Descendez les talons et montez sur les pointes.",
         "de": "Sitzend die Fersen absenken und über die Ballen hochdrücken."
@@ -4217,7 +4211,7 @@
       "id": "ex_hanging_leg_raise",
       "name": {
         "en": "Hanging Leg Raise",
-        "et": "Rippes rippes jalgade tõste",
+        "et": "Rippes jalgade tõsted",
         "es": "Elevación de piernas colgado",
         "fr": "Relevé de jambes suspendu",
         "de": "Hängendes Beinheben"
@@ -4245,10 +4239,10 @@
           "enabled": false
         },
         "reps": {
-          "enabled": false
+          "enabled": true
         },
         "time": {
-          "enabled": true
+          "enabled": false
         },
         "distance": {
           "enabled": false
@@ -4266,7 +4260,7 @@
       "id": "ex_hanging_knee_raise",
       "name": {
         "en": "Hanging Knee Raise",
-        "et": "Rippes põlvetõste",
+        "et": "Rippes põlvede tõsted",
         "es": "Elevación de rodillas colgado",
         "fr": "Relevé de genoux suspendu",
         "de": "Hängendes Knieheben"
@@ -4294,10 +4288,10 @@
           "enabled": false
         },
         "reps": {
-          "enabled": false
+          "enabled": true
         },
         "time": {
-          "enabled": true
+          "enabled": false
         },
         "distance": {
           "enabled": false
@@ -4315,14 +4309,14 @@
       "id": "ex_cable_crunch",
       "name": {
         "en": "Cable Crunch",
-        "et": "Kõhulihaste kõverdus plokil",
+        "et": "Kõhulihaste tõmme põlvitades plokil",
         "es": "Crunch en polea",
         "fr": "Crunch à la poulie",
         "de": "Cable Crunch"
       },
       "description": {
         "en": "Kneel facing cable machine holding rope attachment beside ears. Crunch torso downward bringing elbows toward knees, contract abs hard, and control return.",
-        "et": "Põlvita ploki ees köis kõrvade juures. Flexi rindkere alla põlvede poole, pigista kõhulihaseid ja lase tagasi.",
+        "et": "Põlvita ploki ees köis kõrvade juures. Kõverda rindkere alla põlvede poole, pigista kõhulihaseid ja lase tagasi.",
         "es": "De rodillas frente a la polea alta con la cuerda al lado de la cabeza. Flexiona el torso hacia abajo.",
         "fr": "À genoux face au câble, enroulez le buste vers le bas en contractant les abdos.",
         "de": "Kniend am Kabelzug das Seil neben den Ohren halten und den Oberkörper nach unten einrollen."
@@ -4364,7 +4358,7 @@
       "id": "ex_crunch",
       "name": {
         "en": "Crunch",
-        "et": "Kõhulihaste kõverdus",
+        "et": "Kõhulihaste tõsted matil",
         "es": "Crunch abdominal",
         "fr": "Crunch abdominal",
         "de": "Crunch"
@@ -4411,7 +4405,7 @@
       "id": "ex_reverse_crunch",
       "name": {
         "en": "Reverse Crunch",
-        "et": "Tagurpidi kõhulihaste kõverdus",
+        "et": "Alakõhu tõsted matil",
         "es": "Crunch inverso",
         "fr": "Crunch inversé",
         "de": "Reverse Crunch"
@@ -4458,7 +4452,7 @@
       "id": "ex_dead_bug",
       "name": {
         "en": "Dead Bug",
-        "et": "Dead Bug",
+        "et": "Dead Bug stabiilsusharjutus",
         "es": "Dead bug",
         "fr": "Dead bug",
         "de": "Dead Bug"
@@ -4505,7 +4499,7 @@
       "id": "ex_bird_dog",
       "name": {
         "en": "Bird Dog",
-        "et": "Linnukoer",
+        "et": "Bird Dog stabiilsusharjutus",
         "es": "Bird dog",
         "fr": "Bird dog",
         "de": "Bird Dog"
@@ -4553,7 +4547,7 @@
       "id": "ex_ab_wheel_rollout",
       "name": {
         "en": "Ab Wheel Rollout",
-        "et": "Kõhurattaga rullimine",
+        "et": "Kangi/Rulliga rullimine kõhulihastele",
         "es": "Rueda abdominal",
         "fr": "Déroulé à la roue abdominale",
         "de": "Ab-Roller"
@@ -4601,7 +4595,7 @@
       "id": "ex_russian_twist",
       "name": {
         "en": "Russian Twist",
-        "et": "Vene pööre",
+        "et": "Vene pööre raskusega matil",
         "es": "Giro ruso",
         "fr": "Rotation russe",
         "de": "Russian Twist"
@@ -4649,14 +4643,14 @@
       "id": "ex_pallof_press",
       "name": {
         "en": "Pallof Press",
-        "et": "Pallofi surumine",
+        "et": "Pallofi surumine plokil",
         "es": "Press Pallof",
         "fr": "Pallof press",
         "de": "Pallof Press"
       },
       "description": {
         "en": "Stand perpendicular to cable pulley holding handle at chest. Press handle straight out in front of chest resisting rotational pull, hold, and return.",
-        "et": "Seisa plokiga külg ees, käepide rinna ees. Suru käepide otseselt ette sirgetele kätele hoides keha pöördumatu, ning lase tagasi.",
+        "et": "Seisa plokiga külg ees, käepide rinna ees. Suru käepide otseselt ette sirgetele kätele hoides keha stabiilsena, ning lase tagasi.",
         "es": "De lado a la polea, presiona el agarre al frente resistiendo la rotación del torso.",
         "fr": "De profil au câble, poussez la poignée devant vous en résistant à la rotation.",
         "de": "Seitlich zum Kabelzug stehen und den Griff nach vorne drücken ohne zu verdrehen."
@@ -4697,7 +4691,7 @@
       "id": "ex_farmer_carry",
       "name": {
         "en": "Farmer's Carry",
-        "et": "Taluniku kõnd",
+        "et": "Raskuste kandmine (Farmer's Walk)",
         "es": "Paseo del granjero",
         "fr": "Marche du fermier",
         "de": "Farmer's Walk"
@@ -4748,7 +4742,7 @@
       "id": "ex_suitcase_carry",
       "name": {
         "en": "Suitcase Carry",
-        "et": "Kohvri kandmine",
+        "et": "Kohvri kandmine ühes käes",
         "es": "Paseo con una mancuerna",
         "fr": "Marche avec valise",
         "de": "Suitcase Carry"
@@ -4815,8 +4809,8 @@
         "tag_core",
         "tag_carry",
         "tag_compound",
-        "tag_unilateral",
-        "tag_dynamic_carry"
+        "tag_dynamic_carry",
+        "tag_bilateral"
       ],
       "variants": [],
       "variantNameMaps": {},
@@ -4847,7 +4841,7 @@
       "id": "ex_barbell_clean",
       "name": {
         "en": "Power Clean",
-        "et": "Jõutõmme rinnale",
+        "et": "Jõurinnalevõtt kangiga",
         "es": "Cargada de potencia",
         "fr": "Épaulé de puissance",
         "de": "Power Clean"
@@ -4899,7 +4893,7 @@
       "id": "ex_barbell_clean_and_jerk",
       "name": {
         "en": "Clean and Jerk",
-        "et": "Tõukamine",
+        "et": "Rinnalevõtt ja tõukamine",
         "es": "Dos tiempos",
         "fr": "Épaulé-jeté",
         "de": "Stoßen"
@@ -4951,7 +4945,7 @@
       "id": "ex_barbell_snatch",
       "name": {
         "en": "Snatch",
-        "et": "Rebimine",
+        "et": "Rebimine kangiga",
         "es": "Arrancada",
         "fr": "Arraché",
         "de": "Reißen"
@@ -5003,7 +4997,7 @@
       "id": "ex_kettlebell_swing",
       "name": {
         "en": "Kettlebell Swing",
-        "et": "Sangpommi hoog",
+        "et": "Sangpommi hoogsurumine (Swing)",
         "es": "Balanceo con pesa rusa",
         "fr": "Swing avec kettlebell",
         "de": "Kettlebell Swing"
@@ -5054,7 +5048,7 @@
       "id": "ex_bodyweight_squat",
       "name": {
         "en": "Bodyweight Squat",
-        "et": "Keharaskusega kükk",
+        "et": "Kükk keharaskusega",
         "es": "Sentadilla con peso corporal",
         "fr": "Squat au poids du corps",
         "de": "Kniebeuge mit Körpergewicht"
@@ -5105,7 +5099,7 @@
       "id": "ex_pistol_squat",
       "name": {
         "en": "Pistol Squat",
-        "et": "Püstolikükk",
+        "et": "Kükk ühel jalal",
         "es": "Sentadilla pistol",
         "fr": "Pistol squat",
         "de": "Pistol Squat"
@@ -5203,7 +5197,7 @@
       "id": "ex_handstand_hold",
       "name": {
         "en": "Handstand Hold",
-        "et": "Kätelseis",
+        "et": "Kätelseis vastu seina",
         "es": "Equilibrio de manos",
         "fr": "Équilibre sur les mains",
         "de": "Handstand halten"
@@ -5252,7 +5246,7 @@
       "id": "ex_hollow_body_hold",
       "name": {
         "en": "Hollow Body Hold",
-        "et": "Hollow-keha hoie",
+        "et": "Hollow-body kehahoid",
         "es": "Posición hollow",
         "fr": "Hollow hold",
         "de": "Hollow Body Hold"
@@ -5300,7 +5294,7 @@
       "id": "ex_cat_cow",
       "name": {
         "en": "Cat-Cow",
-        "et": "Kass-lehm",
+        "et": "Kassi-lehma venitus",
         "es": "Gato-vaca",
         "fr": "Chat-vache",
         "de": "Katze-Kuh"
@@ -5323,13 +5317,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5354,7 +5348,7 @@
       },
       "description": {
         "en": "Step into deep runner lunge, place inside hand on floor, rotate opposite arm upward toward ceiling, stretch hips and thoracic spine, and alternate.",
-        "et": "Astu pikk väljaaste, aseta käsi maapinnale ja pööra teine käsi lae poole, venitas puusi ja selga.",
+        "et": "Astu pikk väljaaste, aseta käsi maapinnale ja pööra teine käsi lae poole, venitades puusi ja selga.",
         "es": "Paso largo en zancada, apoya mano en suelo y rota el brazo opuesto al techo.",
         "fr": "Fente profonde, posez la main au sol et pivotez le bras opposé vers le ciel.",
         "de": "Tiefer Ausfallschritt, Hand am Boden platzieren und den anderen Arm nach oben aufdrehen."
@@ -5402,7 +5396,7 @@
       },
       "description": {
         "en": "Kneel on rear knee with front leg at 90 degrees. Tuck pelvis posteriorly, shift hips slightly forward, and hold stretch in front of hip.",
-        "et": "Põlvita ühele põlvele. Kumerda puus kergelt alla ja lükka puusad ettepoole, tunda venitus reie-puusa esiosal.",
+        "et": "Põlvita ühele põlvele. Kumerda puus kergelt alla ja lükka puusad ettepoole, tunda venitust reie ja puusa esiosal.",
         "es": "De rodillas, bascula la pelvis e inclina la cadera al frente sintiendo el estiramiento del psoas.",
         "fr": "À genoux, basculez le bassin vers l'avant pour étirer le psoas.",
         "de": "Kniend das Becken nach vorne schieben für die Hüftbeuger-Dehnung."
@@ -5442,7 +5436,7 @@
       "id": "ex_hamstring_stretch",
       "name": {
         "en": "Hamstring Stretch",
-        "et": "Reie tagakülje venitus",
+        "et": "Seistes tagareie venitus",
         "es": "Estiramiento de isquiotibiales",
         "fr": "Étirement des ischio-jambiers",
         "de": "Dehnung der Oberschenkelrückseite"
@@ -5489,7 +5483,7 @@
       "id": "ex_deep_squat_hold",
       "name": {
         "en": "Deep Squat Hold",
-        "et": "Sügava küki hoie",
+        "et": "Sügav kükk-hoid",
         "es": "Sentadilla profunda sostenida",
         "fr": "Maintien en squat profond",
         "de": "Tiefe Kniebeuge halten"
@@ -5537,14 +5531,14 @@
       "id": "ex_running",
       "name": {
         "en": "Running",
-        "et": "Jooksmine",
+        "et": "Jooks vabas õhus",
         "es": "Correr",
         "fr": "Course à pied",
         "de": "Laufen"
       },
       "description": {
         "en": "Maintain tall upright posture with relaxed shoulders. Land on mid-foot under center of gravity and push off with rhythmic stride and arm swing.",
-        "et": "Hoia sirge ja lõdvestunud rüht ning stabiilne hingamisrütm. Maandu labajala keskosa alla ja liigu rütmilise sammuga.",
+        "et": "Hoia sirge ja lõdvestunud rüht ning stabiilne hingamisrütm. Maandu labajala keskosale ja liigu rütmilise sammuga.",
         "es": "Postura erguida, apoya el medio del pie y mantén una zancada y respiración rítmicas.",
         "fr": "Posture droite, foulée fluide milieu du pied et respiration cadencée.",
         "de": "Aufrechte Haltung, Mittelfußaufsatz und rhythmischer Schritt."
@@ -5631,7 +5625,7 @@
       "id": "ex_cycling",
       "name": {
         "en": "Cycling",
-        "et": "Jalgrattasõit",
+        "et": "Rattasõit vabas õhus",
         "es": "Ciclismo",
         "fr": "Cyclisme",
         "de": "Radfahren"
@@ -5727,14 +5721,14 @@
       "id": "ex_rowing_machine",
       "name": {
         "en": "Rowing Machine",
-        "et": "Sõudeergomeeter",
+        "et": "Sõudetrenažöör",
         "es": "Máquina de remo",
         "fr": "Rameur",
         "de": "Ruderergometer"
       },
       "description": {
         "en": "Sit on rower seat, strap feet into footplates. Drive legs back, lean back slightly, pull handle to chest, and return legs first.",
-        "et": "Istu sõude-trenažööril, jalad rihmadega kinni. Suru jalgadega taha, kaldu kergelt ja tõmba käepide rinnale.",
+        "et": "Istu sõudetrenažööril, jalad rihmadega kinni. Suru jalgadega taha, kaldu kergelt ja tõmba käepide rinnale.",
         "es": "Empuja con piernas, inclínate levemente y tira del agarre al pecho.",
         "fr": "Poussez sur les jambes, penchez le buste et tirez la poignée à la poitrine.",
         "de": "Abstoßen mit den Beinen, leicht zurücklehnen und den Griff zum Oberkörper ziehen."
@@ -5776,7 +5770,7 @@
       "id": "ex_treadmill_walk",
       "name": {
         "en": "Treadmill Walking",
-        "et": "Kõndimine jooksulindil",
+        "et": "Kõndimine jooksurajal",
         "es": "Caminar en cinta",
         "fr": "Marche sur tapis",
         "de": "Laufbandgehen"
@@ -5824,7 +5818,7 @@
       "id": "ex_treadmill_run",
       "name": {
         "en": "Treadmill Running",
-        "et": "Jooksmine jooksulindil",
+        "et": "Jooksmine jooksurajal",
         "es": "Correr en cinta",
         "fr": "Course sur tapis",
         "de": "Laufbandlaufen"
@@ -5919,7 +5913,7 @@
       "id": "ex_burpee",
       "name": {
         "en": "Burpee",
-        "et": "Burpee",
+        "et": "Burpee / Kätekõverdus hüppega",
         "es": "Burpee",
         "fr": "Burpee",
         "de": "Burpee"
@@ -5945,13 +5939,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
           "enabled": true
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -5969,7 +5963,7 @@
       "id": "ex_mountain_climber",
       "name": {
         "en": "Mountain Climber",
-        "et": "Mägironija",
+        "et": "Mägironija liikumine matil",
         "es": "Escalador",
         "fr": "Mountain climber",
         "de": "Mountain Climbers"
@@ -5994,13 +5988,13 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
           "enabled": true
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -6027,7 +6021,7 @@
         "en": "Stand facing plyo box. Swing arms back, dip knees, and jump explosively onto box landing softly in deep squat position on top.",
         "et": "Seisa kasti ees. Tee kätega hoogu ja hüppa plahvatuslikult kastile, maandudes sujuvalt kükki.",
         "es": "Frente al cajón, salta de forma explosiva aterrizando suave en sentadilla sobre el cajón.",
-        "fr": "Devant la box, sautez de façon explosive en réceptions souple au-dessus.",
+        "fr": "Devant la box, sautez de façon explosive en réception souple.",
         "de": "Vor der Kiste stehen und explosiv mit weicher Landung aufspringen."
       },
       "tags": [
@@ -6045,7 +6039,7 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
           "enabled": true
@@ -6076,7 +6070,7 @@
       },
       "description": {
         "en": "Sprint at full maximum effort with powerful knee drive, aggressive arm drive, and explosive foot strikes for short distance/duration.",
-        "et": "Jookse täieliku maksimaalse pingutusega võimsa põlvetõste ja käte töötamisega.",
+        "et": "Jookse täieliku maksimaalse pingutusega võimsa põlvetõste ja käte tööga.",
         "es": "Esprinta a máxima velocidad con potente zancada e impulso de brazos.",
         "fr": "Sprint à vitesse maximale avec poussée explosive et travail des bras.",
         "de": "Sprint mit maximaler Intensität und hohem Kniehub."
@@ -6093,16 +6087,16 @@
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
-          "enabled": true
+          "enabled": false
         },
         "time": {
-          "enabled": false
+          "enabled": true
         },
         "distance": {
-          "enabled": false
+          "enabled": true
         },
         "rir": {
           "enabled": true
@@ -7109,7 +7103,7 @@
       ],
       "createdAt": "2026-12-16T12:00:00.000Z",
       "updatedAt": "2026-12-16T12:00:00.000Z",
-      "orderIndex": 8
+      "orderIndex": 7
     }
   ],
   "workouts": []
