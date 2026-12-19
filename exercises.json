@@ -819,6 +819,821 @@
         }
       },
       "photos": []
+    },
+    {
+      "id": "user_1797715001001",
+      "name": {
+        "en": "Pull-Up",
+        "es": "Dominadas",
+        "fr": "Tractions",
+        "de": "Klimmzüge",
+        "et": "Lõuatõmbed"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_bodyweight",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hang from a bar with an overhand grip slightly wider than shoulder-width, pull your chest toward the bar, and lower yourself back down with control.",
+        "es": "Cuélgate de una barra con agarre prono ligeramente más ancho que los hombros, lleva el pecho hacia la barra y baja de forma controlada.",
+        "fr": "Suspendez-vous à une barre avec une prise en pronation légèrement plus large que les épaules, tirez la poitrine vers la barre et redescendez de manière contrôlée.",
+        "de": "Hänge dich mit einem etwas mehr als schulterbreiten Obergriff an eine Stange, ziehe die Brust zur Stange und senke dich kontrolliert wieder ab.",
+        "et": "Ripu kangil õlgadest veidi laiema pealthaardega, tõmba rind kangi poole ja langeta end kontrollitult tagasi alla."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001002",
+      "name": {
+        "en": "Ring Pull-Up",
+        "es": "Dominadas en anillas",
+        "fr": "Tractions aux anneaux",
+        "de": "Ring-Klimmzüge",
+        "et": "Lõuatõmbed rõngastel"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_rings",
+        "tag_bodyweight",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hang from gymnastic rings, pull yourself up while allowing your wrists to rotate naturally, and lower back to a full hang with control.",
+        "es": "Cuélgate de las anillas, tira hacia arriba permitiendo que las muñecas roten de forma natural y baja hasta extender los brazos con control.",
+        "fr": "Suspendez-vous aux anneaux, tirez vers le haut en laissant les poignets pivoter naturellement et redescendez jusqu'à la suspension complète avec contrôle.",
+        "de": "Hänge dich an Turnringe, ziehe dich hoch und lasse die Handgelenke dabei natürlich rotieren. Senke dich kontrolliert wieder in den vollen Hang ab.",
+        "et": "Ripu võimlemisrõngastel, tõmba end üles lastes randmetel loomulikult pöörduda ja langeta end kontrollitult tagasi rippu."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001003",
+      "name": {
+        "en": "Chin-Up",
+        "es": "Dominadas supinas",
+        "fr": "Tractions en supination",
+        "de": "Klimmzüge (Untergriff)",
+        "et": "Lõuatõmbed althaardega"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_bodyweight",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hang from a bar with a shoulder-width underhand grip, pull until your chin clears the bar to emphasize the lats and biceps, then lower with control.",
+        "es": "Cuélgate de una barra con agarre supino al ancho de los hombros, tira hasta que la barbilla supere la barra y baja con control.",
+        "fr": "Suspendez-vous à une barre en supination largeur d'épaules, tirez jusqu'à passer le menton au-dessus de la barre pour cibler les dorsaux et biceps, puis redescendez avec contrôle.",
+        "de": "Hänge dich im schulterbreiten Untergriff an die Stange, ziehe dich hoch bis das Kinn über der Stange ist, und senke dich kontrolliert ab.",
+        "et": "Ripu kangil õlgadelaiuse althaardega, tõmba end üles kuni lõug ulatub üle kangi ja langeta end kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001004",
+      "name": {
+        "en": "Lat Pulldown",
+        "es": "Jalón al pecho",
+        "fr": "Tirage vertical",
+        "de": "Latzug",
+        "et": "Ploki tõmbed ülevalt"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_cable",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit with your thighs secured under the pad, grip the bar wide, pull it down smoothly to your upper chest, and return with control.",
+        "es": "Siéntate con los muslos sujetos bajo la almohadilla, agarra la barra ancha, llévala hacia la parte superior del pecho y regresa con control.",
+        "fr": "Asseyez-vous les cuisses calées sous le boudin, saisissez la barre largement, tirez-la vers le haut de la poitrine et remontez de manière contrôlée.",
+        "de": "Setze dich mit fixierten Oberschenkeln unter das Polster, greife die Stange breit, ziehe sie kontrolliert zur oberen Brust und führe sie wieder hoch.",
+        "et": "Istu reied toe alla fikseeritult, haara kangist laia haardega, tõmba see sujuvalt rinna ülaosa suunas ja lase kontrollitult tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001005",
+      "name": {
+        "en": "Machine Lat Pulldown",
+        "es": "Jalón al pecho en máquina",
+        "fr": "Tirage vertical à la machine",
+        "de": "Latzug (Maschine)",
+        "et": "Ülatõmme masinal"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_machine",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit securely in the machine, grip the overhead handles, and pull them down along the guided path until your elbows reach your sides.",
+        "es": "Siéntate firme en la máquina, agarra las asas superiores y tira hacia abajo por el recorrido guiado hasta llevar los codos a los costados.",
+        "fr": "Asseyez-vous solidement dans la machine, saisissez les poignées hautes et tirez-les vers le bas le long de la trajectoire guidée jusqu'à amener les coudes près du buste.",
+        "de": "Setze dich fest in die Maschine, greife die oberen Griffe und ziehe sie auf der geführten Bahn nach unten, bis die Ellbogen seitlich am Körper sind.",
+        "et": "Istu kindlalt masinal, haara ülemistest käepidemetest ja tõmba need juhitud trajektooril alla, kuni küünarnukid jõuavad külgedele."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001006",
+      "name": {
+        "en": "Barbell Row",
+        "es": "Remo con barra",
+        "fr": "Rowing barre",
+        "de": "Langhantelrudern",
+        "et": "Tõmbed kangiga ettekallutatult"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_barbell",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hinge forward at the hips with a flat back, pull the barbell toward your lower chest or upper abs, squeeze your shoulder blades, and lower with control.",
+        "es": "Inclina el torso desde la cadera con la espalda recta, tira de la barra hacia el pecho bajo o abdomen alto, junta las escápulas y baja con control.",
+        "fr": "Penchez-vous en avant au niveau des hanches avec le dos plat, tirez la barre vers le bas de la poitrine ou le haut des abdos, serrez les omoplates et redescendez avec contrôle.",
+        "de": "Beuge dich mit geradem Rücken aus der Hüfte nach vorn, ziehe die Langhantel zur unteren Brust oder zum oberen Bauch, spanne den Rücken an und senke sie kontrolliert ab.",
+        "et": "Kalluta puusast ette sirge seljaga, tõmba kang rinna alaosa või ülakõhu suunas, suru abaluud kokku ja langeta kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001007",
+      "name": {
+        "en": "Dumbbell Row",
+        "es": "Remo con mancuerna",
+        "fr": "Rowing haltère",
+        "de": "Kurzhantelrudern",
+        "et": "Tõmbed hantliga ettekallutatult"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_dumbbell",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Support one hand and knee on a bench, pull the dumbbell toward your hip with your elbow close to your body, and lower back to a full stretch.",
+        "es": "Apoya una mano y una rodilla en un banco, tira de la mancuerna hacia la cadera con el codo pegado al cuerpo y baja hasta estirar por completo.",
+        "fr": "Appuyez une main et un genou sur un banc, tirez l'haltère vers la hanche coude près du corps et redescendez jusqu'à un étirement complet.",
+        "de": "Stütze eine Hand und ein Knie auf einer Bank ab, ziehe die Kurzhantel mit engem Ellbogen zur Hüfte und senke sie in die volle Dehnung ab.",
+        "et": "Toeta üks käsi ja põlv pingile, tõmba hantel puusa suunas hoides küünarnuki keha lähedal ning langeta tagasi täisvenitusse."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001008",
+      "name": {
+        "en": "Seated Cable Row",
+        "es": "Remo sentado en polea",
+        "fr": "Tirage horizontal à la poulie",
+        "de": "Sitzendes Kabelrudern",
+        "et": "Tõmbed istudes plokisüsteemil"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_cable",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit upright with feet braced against the platform, pull the handle toward your torso while driving your elbows back, and extend your arms with control.",
+        "es": "Siéntate erguido con los pies apoyados en la plataforma, tira del agarre hacia tu torso llevando los codos atrás y extiende los brazos con control.",
+        "fr": "Asseyez-vous droit les pieds calés sur la plateforme, tirez la poignée vers le buste en reculant les coudes, puis tendez les bras de manière contrôlée.",
+        "de": "Sitze aufrecht mit den Füßen auf der Plattform, ziehe den Griff zum Oberkörper indem du die Ellbogen nach hinten führst, und strecke die Arme kontrolliert.",
+        "et": "Istu sirgelt jalad platvormil, tõmba käepide kõhu suunas viies küünarnukid taha ja siruta käed kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001009",
+      "name": {
+        "en": "Machine Row",
+        "es": "Remo en máquina",
+        "fr": "Rowing à la machine",
+        "de": "Rudern (Maschine)",
+        "et": "Tõmbed masinal"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_machine",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Brace your chest against the pad, pull the handles smoothly back toward your ribs, pause briefly, and return with control.",
+        "es": "Apoya el pecho en el respaldo, tira de las asas suavemente hacia tus costillas, haz una breve pausa y vuelve con control.",
+        "fr": "Plaquez la poitrine contre le coussin, tirez les poignées vers vos côtes, marquez une courte pause et revenez avec contrôle.",
+        "de": "Drücke die Brust gegen das Polster, ziehe die Griffe gleichmäßig zu den Rippen, halte kurz inne und führe sie kontrolliert zurück.",
+        "et": "Toeta rind vastu patja, tõmba käepidemed sujuvalt roiete suunas, tee lühike paus ja lase kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001010",
+      "name": {
+        "en": "Inverted Row",
+        "es": "Remo invertido",
+        "fr": "Rowing inversé",
+        "de": "Umgekehrtes Rudern",
+        "et": "Keha tõsted horisontaalselt"
+      },
+      "tags": [
+        "tag_back",
+        "tag_biceps",
+        "tag_forearms",
+        "tag_bodyweight",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hang underneath a fixed bar or rings with your body in a straight line, pull your chest up to the handles, and lower yourself back down with control.",
+        "es": "Cuélgate debajo de una barra fija o anillas con el cuerpo recto, lleva el pecho hacia el agarre y baja de forma controlada.",
+        "fr": "Suspendez-vous sous une barre fixe ou des anneaux avec le corps bien aligné, tirez la poitrine vers les poignées et redescendez avec contrôle.",
+        "de": "Hänge dich mit geradem Körper unter eine feste Stange oder Ringe, ziehe die Brust zu den Griffen und senke dich kontrolliert ab.",
+        "et": "Ripu madala kangi või rõngaste all sirge kehaga, tõmba rind käepidemete suunas ja langeta end kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001011",
+      "name": {
+        "en": "Deadlift",
+        "es": "Peso muerto",
+        "fr": "Soulevé de terre",
+        "de": "Kreuzheben",
+        "et": "Jõutõmme"
+      },
+      "tags": [
+        "tag_back",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_forearms",
+        "tag_barbell",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand with feet under the barbell, hinge down to grip it with a flat back, drive through the floor to stand tall, and lower the bar back down with control.",
+        "es": "Colócate con los pies bajo la barra, inclínate con la espalda recta para agarrarla, empuja el suelo para erguirte y baja la barra con control.",
+        "fr": "Placez les pieds sous la barre, penchez-vous dos plat pour la saisir, poussez dans le sol pour vous redresser et reposez la barre avec contrôle.",
+        "de": "Stelle dich mit den Füßen unter die Langhantel, beuge dich mit geradem Rücken hinab, drücke dich aus den Beinen in den Stand und senke sie kontrolliert ab.",
+        "et": "Seisa jalad kangi all, painuta sirge seljaga kangi haarama, suru end põrandast üles sirgeks ja langeta kang kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001012",
+      "name": {
+        "en": "Dumbbell Deadlift",
+        "es": "Peso muerto con mancuernas",
+        "fr": "Soulevé de terre aux haltères",
+        "de": "Kurzhantel-Kreuzheben",
+        "et": "Jõutõmme hantlitega"
+      },
+      "tags": [
+        "tag_back",
+        "tag_hamstrings",
+        "tag_glutes",
+        "tag_forearms",
+        "tag_dumbbell",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hold dumbbells at your sides, hinge at the hips while keeping your spine neutral to lower them past your shins, then drive your hips forward to stand tall.",
+        "es": "Sujeta mancuernas a los lados, flexiona la cadera manteniendo la espalda neutra para bajarlas frente a las espinillas y extiende la cadera para erguirte.",
+        "fr": "Tenez des haltères le long du corps, fléchissez les hanches dos neutre pour les descendre près des tibias, puis poussez les hanches en avant pour vous redresser.",
+        "de": "Halte die Kurzhanteln seitlich, beuge dich mit gerader Wirbelsäule aus der Hüfte bis vor die Schienbeine und richte dich durch Hüftstreckung wieder auf.",
+        "et": "Hoia hantleid külgedel, painuta puusast neutraalse seljaga hantleid sääre lähedale alla ja suru puusad ette, et sirgeks tõusta."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001013",
+      "name": {
+        "en": "Back Extension",
+        "es": "Extensión de espalda",
+        "fr": "Extensions lombaires",
+        "de": "Rückenstrecker",
+        "et": "Seljasirutus"
+      },
+      "tags": [
+        "tag_back",
+        "tag_glutes",
+        "tag_hamstrings",
+        "tag_bodyweight",
+        "tag_hinge",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Position your hips against the pad of a hyperextension bench, lower your torso smoothly with a neutral spine, and extend back up until your body forms a straight line.",
+        "es": "Apoya la cadera en la almohadilla del banco de hiperextensiones, baja el torso con la espalda neutra y sube hasta formar una línea recta.",
+        "fr": "Placez les hanches contre le coussin du banc à lombaires, descendez le buste dos neutre et remontez jusqu'à former une ligne droite.",
+        "de": "Positioniere die Hüfte am Polster der Rückenstrecker-Bank, senke den Oberkörper mit geradem Rücken ab und richte dich bis in eine gerade Linie wieder auf.",
+        "et": "Toeta puusad seljasirutuspingi padjale, langeta ülakeha neutraalse seljaga alla ja tõuse tagasi sirge kehajooneni."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001014",
+      "name": {
+        "en": "Straight-Arm Pulldown",
+        "es": "Jalón con brazos rectos",
+        "fr": "Pull-over à la poulie haute",
+        "de": "Überzüge am Kabelzug",
+        "et": "Allatõmme sirgete kätega plokil"
+      },
+      "tags": [
+        "tag_back",
+        "tag_cable",
+        "tag_vertical_pull",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand facing a high cable pulley with arms nearly straight, sweep the bar or rope down in an arc toward your thighs, and return under control.",
+        "es": "Colócate frente a una polea alta con los brazos casi rectos, lleva la barra o cuerda en un arco hacia los muslos y regresa con control.",
+        "fr": "Placez-vous face à une poulie haute bras presque tendus, tirez la barre ou la corde en arc de cercle vers les cuisses et remontez avec contrôle.",
+        "de": "Stelle dich mit fast gestreckten Armen vor einen hohen Kabelzug, führe die Stange oder das Seil in einem Bogen zu den Oberschenkeln und kehre kontrolliert zurück.",
+        "et": "Seisa näoga kõrge ploki poole peaaegu sirgete kätega, too kang või köis kaarega reite suunas alla ja lase kontrollitult tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001015",
+      "name": {
+        "en": "Barbell Shrug",
+        "es": "Encogimientos con barra",
+        "fr": "Shrugs à la barre",
+        "de": "Langhantel-Shrugs",
+        "et": "Õlatõsted kangiga"
+      },
+      "tags": [
+        "tag_back",
+        "tag_shoulders",
+        "tag_barbell",
+        "tag_vertical_pull",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall holding a barbell in front of your thighs, elevate your shoulders straight up toward your ears, pause briefly, and lower with control.",
+        "es": "De pie sosteniendo una barra frente a los muslos, eleva los hombros rectos hacia las orejas, haz una breve pausa y baja con control.",
+        "fr": "Debout avec une barre devant les cuisses, levez les épaules droit vers les oreilles, marquez une pause et redescendez avec contrôle.",
+        "de": "Stehe aufrecht mit einer Langhantel vor den Oberschenkeln, ziehe die Schultern gerade nach oben zu den Ohren, halte kurz und senke sie kontrolliert ab.",
+        "et": "Seisa sirgelt hoides kangi reite ees, tõsta õlad otse üles kõrvade suunas, tee lühike paus ja langeta kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797715001016",
+      "name": {
+        "en": "Dumbbell Shrug",
+        "es": "Encogimientos con mancuernas",
+        "fr": "Shrugs aux haltères",
+        "de": "Kurzhantel-Shrugs",
+        "et": "Õlatõsted hantlitega"
+      },
+      "tags": [
+        "tag_back",
+        "tag_shoulders",
+        "tag_dumbbell",
+        "tag_vertical_pull",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hold a dumbbell in each hand at your sides, shrug your shoulders straight up toward your ears without rolling them, and lower smoothly.",
+        "es": "Sujeta una mancuerna en cada mano a los lados, encoge los hombros rectos hacia las orejas sin rotarlos y baja suavemente.",
+        "fr": "Tenez un haltère dans chaque main le long du corps, haussez les épaules droit vers les oreilles sans les rouler et redescendez doucement.",
+        "de": "Halte je eine Kurzhantel seitlich am Körper, ziehe die Schultern gerade zu den Ohren hoch ohne sie zu kreisen, und senke sie ruhig wieder ab.",
+        "et": "Hoia mõlemas käes hantlit külgedel, tõsta õlad otse üles kõrvade suunas ilma neid pööramata ja langeta sujuvalt tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false
+        }
+      },
+      "photos": []
     }
   ],
   "tags": [
