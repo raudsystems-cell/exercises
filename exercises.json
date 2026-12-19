@@ -17,7 +17,7 @@
       "tags": [
         "tag_chest",
         "tag_triceps",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_barbell",
         "tag_compound",
         "tag_bilateral",
@@ -68,7 +68,7 @@
       "tags": [
         "tag_chest",
         "tag_triceps",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_dumbbell",
         "tag_horizontal_push",
         "tag_compound",
@@ -119,7 +119,7 @@
       "tags": [
         "tag_chest",
         "tag_triceps",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_machine",
         "tag_horizontal_push",
         "tag_compound",
@@ -169,7 +169,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_barbell",
         "tag_horizontal_push",
@@ -221,7 +221,7 @@
       "tags": [
         "tag_chest",
         "tag_triceps",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_dumbbell",
         "tag_horizontal_push",
         "tag_compound",
@@ -271,7 +271,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_machine",
         "tag_horizontal_push",
@@ -322,7 +322,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_barbell",
         "tag_horizontal_push",
@@ -373,7 +373,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_dumbbell",
         "tag_horizontal_push",
@@ -424,7 +424,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_machine",
         "tag_horizontal_push",
@@ -475,7 +475,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_dumbbell",
         "tag_horizontal_push",
         "tag_isolation",
@@ -525,7 +525,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_cable",
         "tag_horizontal_push",
         "tag_isolation",
@@ -575,7 +575,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_machine",
         "tag_horizontal_push",
         "tag_isolation",
@@ -625,7 +625,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_bodyweight",
         "tag_horizontal_push",
@@ -676,7 +676,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_rings",
         "tag_bodyweight",
@@ -728,7 +728,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_bodyweight",
         "tag_vertical_push",
@@ -779,7 +779,7 @@
       },
       "tags": [
         "tag_chest",
-        "tag_shoulders",
+        "tag_front_delt",
         "tag_triceps",
         "tag_rings",
         "tag_bodyweight",
@@ -831,8 +831,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_bodyweight",
         "tag_vertical_pull",
         "tag_compound",
@@ -883,7 +881,6 @@
       "tags": [
         "tag_back",
         "tag_biceps",
-        "tag_forearms",
         "tag_rings",
         "tag_bodyweight",
         "tag_vertical_pull",
@@ -935,7 +932,6 @@
       "tags": [
         "tag_back",
         "tag_biceps",
-        "tag_forearms",
         "tag_bodyweight",
         "tag_vertical_pull",
         "tag_compound",
@@ -985,8 +981,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_cable",
         "tag_vertical_pull",
         "tag_compound",
@@ -1036,8 +1030,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_machine",
         "tag_vertical_pull",
         "tag_compound",
@@ -1087,8 +1079,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_barbell",
         "tag_horizontal_pull",
         "tag_compound",
@@ -1138,8 +1128,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_dumbbell",
         "tag_horizontal_pull",
         "tag_compound",
@@ -1189,8 +1177,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_cable",
         "tag_horizontal_pull",
         "tag_compound",
@@ -1240,8 +1226,6 @@
       },
       "tags": [
         "tag_back",
-        "tag_biceps",
-        "tag_forearms",
         "tag_machine",
         "tag_horizontal_pull",
         "tag_compound",
@@ -1546,7 +1530,7 @@
       },
       "tags": [
         "tag_back",
-        "tag_shoulders",
+        "tag_rear_delt",
         "tag_barbell",
         "tag_vertical_pull",
         "tag_isolation",
@@ -1596,7 +1580,7 @@
       },
       "tags": [
         "tag_back",
-        "tag_shoulders",
+        "tag_rear_delt",
         "tag_dumbbell",
         "tag_vertical_pull",
         "tag_isolation",
@@ -1682,13 +1666,35 @@
       "category_group": "group_muscles"
     },
     {
-      "id": "tag_shoulders",
+      "id": "tag_front_delt",
       "name": {
-        "en": "Shoulders",
-        "es": "Hombros",
-        "fr": "Épaules",
-        "de": "Schultern",
-        "et": "Õlad"
+        "en": "Front Delt",
+        "es": "Deltoides anterior",
+        "fr": "Deltoïde antérieur",
+        "de": "Vordere Schulter",
+        "et": "Õla esiosa"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_side_delt",
+      "name": {
+        "en": "Side Delt",
+        "es": "Deltoides lateral",
+        "fr": "Deltoïde latéral",
+        "de": "Seitliche Schulter",
+        "et": "Õla keskosa"
+      },
+      "category_group": "group_muscles"
+    },
+    {
+      "id": "tag_rear_delt",
+      "name": {
+        "en": "Rear Delt",
+        "es": "Deltoides posterior",
+        "fr": "Deltoïde postérieur",
+        "de": "Hintere Schulter",
+        "et": "Õla tagaosa"
       },
       "category_group": "group_muscles"
     },
