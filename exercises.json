@@ -1,7 +1,7 @@
 {
   "version": 7,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-20T00:54:37.896871",
+  "exportedAt": "2026-12-20T04:56:54.898554",
   "routines": [],
   "workouts": [],
   "exercises": [
@@ -51,7 +51,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 0.5
         }
       },
       "photos": []
@@ -102,7 +103,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -151,7 +153,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -202,7 +205,59 @@
           "enabled": false
         },
         "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001006",
+      "name": {
+        "en": "Bulgarian Split Squat",
+        "es": "Sentadilla búlgara",
+        "fr": "Fente bulgare",
+        "de": "Bulgarische Kniebeuge",
+        "et": "Bulgaaria käärkükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_dumbbell",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Elevate your rear foot on a bench behind you, lower your hips down until your front thigh is parallel to the floor, and drive up through the front leg.",
+        "es": "Apoya el pie trasero en un banco, baja la cadera hasta que el muslo delantero quede paralelo al suelo y empuja con la pierna delantera para subir.",
+        "fr": "Posez le pied arrière sur un banc derrière vous, descendez les hanches jusqu'à ce que la cuisse avant soit parallèle au sol et poussez sur la jambe avant.",
+        "de": "Lege den hinteren Fuß auf einer Bank ab, senke die Hüfte ab bis der vordere Oberschenkel parallel zum Boden ist und drücke dich über das vordere Bein hoch.",
+        "et": "Aseta tagumine jalg enda taha pingile, langeta puusad alla kuni eesmine reis on põrandaga paralleelselt ja suru end eesmise jalaga tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
           "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -252,7 +307,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -297,13 +353,14 @@
           "enabled": false
         },
         "distance": {
-          "enabled": false
+          "enabled": true
         },
         "rir": {
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -354,7 +411,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -405,7 +463,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -456,7 +515,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -507,7 +567,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -558,7 +619,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -609,7 +671,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -659,7 +722,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -710,7 +774,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -761,7 +826,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -810,7 +876,161 @@
           "enabled": false
         },
         "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001002",
+      "name": {
+        "en": "Front Squat",
+        "es": "Sentadilla frontal",
+        "fr": "Squat avant",
+        "de": "Frontkniebeuge",
+        "et": "Eeskükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_barbell",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Rack the barbell across the front of your shoulders with elbows high, keep your torso upright as you squat deep, and drive straight back up through your mid-foot.",
+        "es": "Apoya la barra sobre la parte delantera de los hombros con los codos altos, mantén el torso erguido al bajar profundo y empuja recto hacia arriba.",
+        "fr": "Posez la barre sur l'avant des épaules coudes hauts, gardez le buste bien droit lors de la descente et poussez verticalement pour remonter.",
+        "de": "Lege die Langhantel mit hohen Ellbogen auf der vorderen Schulter ab, halte den Oberkörper aufrecht und drücke dich aus dem Mittelfuß wieder nach oben.",
+        "et": "Aseta kang õlgade esiosale küünarnukid üleval, hoia ülakeha kükki laskudes sirgena ja suru end läbi jalatalla keskosa otse tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
           "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001003",
+      "name": {
+        "en": "Goblet Squat",
+        "es": "Sentadilla goblet",
+        "fr": "Squat goblet",
+        "de": "Goblet Squat",
+        "et": "Karikakükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_dumbbell",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hold a dumbbell vertically against your chest, keep your torso tall as you squat between your knees, and press back up to standing.",
+        "es": "Sujeta una mancuerna frente al pecho, mantén el torso erguido al bajar entre las rodillas y empuja para volver a subir.",
+        "fr": "Tenez un haltère contre la poitrine, gardez le buste droit en descendant entre les genoux et poussez pour remonter.",
+        "de": "Halte eine Kurzhantel vor der Brust, bleibe im Oberkörper aufrecht, beuge dich zwischen die Knie und drücke dich wieder hoch.",
+        "et": "Hoia hantlit rindkere vastas, hoia ülakeha sirgena laskudes põlvede vahele kükki ja suru end tagasi püsti."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001005",
+      "name": {
+        "en": "Hack Squat",
+        "es": "Sentadilla hack",
+        "fr": "Hack squat",
+        "de": "Hackenschmidt-Kniebeuge",
+        "et": "Hack-kükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_machine",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Keep your back and shoulders braced against the pads, lower the sled smoothly until your knees reach deep flexion, and drive back up through your quads.",
+        "es": "Mantén la espalda y los hombros pegados a las almohadillas, baja el carro con control hasta una flexión profunda y empuja hacia arriba con los cuádriceps.",
+        "fr": "Gardez le dos et les épaules plaqués contre les coussins, descendez le chariot avec contrôle jusqu'à une flexion profonde et poussez avec les quadriceps.",
+        "de": "Halte Rücken und Schultern fest an den Polstern, senke den Schlitten kontrolliert in eine tiefe Beugung ab und drücke dich über die Oberschenkel wieder hoch.",
+        "et": "Hoia selg ja õlad kindlalt vastu patju, langeta kelk kontrollitult sügavasse painutusse ja suru end nelipealihasega tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -861,7 +1081,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -912,7 +1133,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -963,7 +1185,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1015,7 +1238,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 0.75
         }
       },
       "photos": []
@@ -1066,7 +1290,159 @@
           "enabled": false
         },
         "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001010",
+      "name": {
+        "en": "Leg Extension",
+        "es": "Extensión de cuádriceps",
+        "fr": "Extension de jambes",
+        "de": "Beinstrecker",
+        "et": "Jalgade sirutamine"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_machine",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit with your knees aligned with the machine pivot, extend your legs smoothly until straight to contract the quads, pause briefly, and lower with control.",
+        "es": "Siéntate alineando las rodillas con el eje de la máquina, extiende las piernas con control para contraer los cuádriceps, haz una breve pausa y baja despacio.",
+        "fr": "Asseyez-vous les genoux alignés avec l'axe de la machine, tendez les jambes de manière fluide pour contracter les quadriceps, marquez une pause et redescendez avec contrôle.",
+        "de": "Sitze mit den Knien auf Höhe der Drehachse, strecke die Beine gleichmäßig aus um die Oberschenkel anzuspannen, halte kurz und senke kontrolliert ab.",
+        "et": "Istu põlved masina teljega kohakuti, siruta jalad sujuvalt sirgeks nelipealihase pingutamiseks, tee lühike paus ja langeta kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
           "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001004",
+      "name": {
+        "en": "Leg Press",
+        "es": "Prensa de piernas",
+        "fr": "Presse à cuisses",
+        "de": "Beinpresse",
+        "et": "Jalapress"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_machine",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit firmly against the backrest with feet shoulder-width on the sled, lower the platform under control without lifting your hips, and press back up without locking your knees hard.",
+        "es": "Siéntate firme contra el respaldo con los pies al ancho de los hombros, baja la plataforma con control sin despegar la cadera y empuja sin bloquear fuerte las rodillas.",
+        "fr": "Asseyez-vous bien calé contre le dossier, pieds largeur d'épaules sur le plateau, descendez avec contrôle sans décoller les hanches et poussez sans verrouiller brutalement les genoux.",
+        "de": "Sitze fest am Polster mit den Füßen schulterbreit auf der Platte, senke das Gewicht kontrolliert ab ohne das Gesäß abzuheben und drücke es ohne hartes Durchstrecken wieder hoch.",
+        "et": "Istu kindlalt vastu seljatuge jalad õlgade laiuselt platvormil, langeta raskus kontrollitult puusi tõstmata ja suru tagasi üles põlvi järsult lukustamata."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001008",
+      "name": {
+        "en": "Lunges",
+        "es": "Zancadas",
+        "fr": "Fentes",
+        "de": "Ausfallschritte",
+        "et": "Väljaasted"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_dumbbell",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Step forward or backward into a split stance, lower your back knee smoothly toward the floor, and push back to the starting position before switching sides.",
+        "es": "Da un paso adelante o atrás, baja la rodilla trasera suavemente hacia el suelo y empuja para volver a la posición inicial antes de cambiar de lado.",
+        "fr": "Faites un pas en avant ou en arrière, descendez le genou arrière vers le sol avec contrôle et poussez pour revenir à la position de départ avant de changer de jambe.",
+        "de": "Mache einen Schritt nach vorn oder hinten, senke das hintere Knie kontrolliert Richtung Boden ab und drücke dich in die Ausgangsposition zurück.",
+        "et": "Astu samm ette või taha, langeta tagumine põlv sujuvalt põranda suunas ja suru end enne poole vahetamist tagasi algasendisse."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1117,7 +1493,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1168,7 +1545,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1217,7 +1595,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1267,7 +1646,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1318,7 +1698,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1369,7 +1750,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1421,7 +1803,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1473,7 +1856,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1525,7 +1909,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": true,
+          "factor": 0.65
         }
       },
       "photos": []
@@ -1576,56 +1961,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797715001014",
-      "name": {
-        "en": "Straight-Arm Pulldown",
-        "es": "Jalón con brazos rectos",
-        "fr": "Pull-over à la poulie haute",
-        "de": "Überzüge am Kabelzug",
-        "et": "Allatõmme sirgete kätega plokil"
-      },
-      "tags": [
-        "tag_back",
-        "tag_cable",
-        "tag_vertical_pull",
-        "tag_isolation",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Stand facing a high cable pulley with arms nearly straight, sweep the bar or rope down in an arc toward your thighs, and return under control.",
-        "es": "Colócate frente a una polea alta con los brazos casi rectos, lleva la barra o cuerda en un arco hacia los muslos y regresa con control.",
-        "fr": "Placez-vous face à une poulie haute bras presque tendus, tirez la barre ou la corde en arc de cercle vers les cuisses et remontez avec contrôle.",
-        "de": "Stelle dich mit fast gestreckten Armen vor einen hohen Kabelzug, führe die Stange oder das Seil in einem Bogen zu den Oberschenkeln und kehre kontrolliert zurück.",
-        "et": "Seisa näoga kõrge ploki poole peaaegu sirgete kätega, too kang või köis kaarega reite suunas alla ja lase kontrollitult tagasi üles."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1675,357 +2012,8 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001002",
-      "name": {
-        "en": "Front Squat",
-        "es": "Sentadilla frontal",
-        "fr": "Squat avant",
-        "de": "Frontkniebeuge",
-        "et": "Eeskükk"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_barbell",
-        "tag_squat",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Rack the barbell across the front of your shoulders with elbows high, keep your torso upright as you squat deep, and drive straight back up through your mid-foot.",
-        "es": "Apoya la barra sobre la parte delantera de los hombros con los codos altos, mantén el torso erguido al bajar profundo y empuja recto hacia arriba.",
-        "fr": "Posez la barre sur l'avant des épaules coudes hauts, gardez le buste bien droit lors de la descente et poussez verticalement pour remonter.",
-        "de": "Lege die Langhantel mit hohen Ellbogen auf der vorderen Schulter ab, halte den Oberkörper aufrecht und drücke dich aus dem Mittelfuß wieder nach oben.",
-        "et": "Aseta kang õlgade esiosale küünarnukid üleval, hoia ülakeha kükki laskudes sirgena ja suru end läbi jalatalla keskosa otse tagasi üles."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001003",
-      "name": {
-        "en": "Goblet Squat",
-        "es": "Sentadilla goblet",
-        "fr": "Squat goblet",
-        "de": "Goblet Squat",
-        "et": "Karikakükk"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_dumbbell",
-        "tag_squat",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Hold a dumbbell vertically against your chest, keep your torso tall as you squat between your knees, and press back up to standing.",
-        "es": "Sujeta una mancuerna frente al pecho, mantén el torso erguido al bajar entre las rodillas y empuja para volver a subir.",
-        "fr": "Tenez un haltère contre la poitrine, gardez le buste droit en descendant entre les genoux et poussez pour remonter.",
-        "de": "Halte eine Kurzhantel vor der Brust, bleibe im Oberkörper aufrecht, beuge dich zwischen die Knie und drücke dich wieder hoch.",
-        "et": "Hoia hantlit rindkere vastas, hoia ülakeha sirgena laskudes põlvede vahele kükki ja suru end tagasi püsti."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001004",
-      "name": {
-        "en": "Leg Press",
-        "es": "Prensa de piernas",
-        "fr": "Presse à cuisses",
-        "de": "Beinpresse",
-        "et": "Jalapress"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_machine",
-        "tag_squat",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit firmly against the backrest with feet shoulder-width on the sled, lower the platform under control without lifting your hips, and press back up without locking your knees hard.",
-        "es": "Siéntate firme contra el respaldo con los pies al ancho de los hombros, baja la plataforma con control sin despegar la cadera y empuja sin bloquear fuerte las rodillas.",
-        "fr": "Asseyez-vous bien calé contre le dossier, pieds largeur d'épaules sur le plateau, descendez avec contrôle sans décoller les hanches et poussez sans verrouiller brutalement les genoux.",
-        "de": "Sitze fest am Polster mit den Füßen schulterbreit auf der Platte, senke das Gewicht kontrolliert ab ohne das Gesäß abzuheben und drücke es ohne hartes Durchstrecken wieder hoch.",
-        "et": "Istu kindlalt vastu seljatuge jalad õlgade laiuselt platvormil, langeta raskus kontrollitult puusi tõstmata ja suru tagasi üles põlvi järsult lukustamata."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001005",
-      "name": {
-        "en": "Hack Squat",
-        "es": "Sentadilla hack",
-        "fr": "Hack squat",
-        "de": "Hackenschmidt-Kniebeuge",
-        "et": "Hack-kükk"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_machine",
-        "tag_squat",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Keep your back and shoulders braced against the pads, lower the sled smoothly until your knees reach deep flexion, and drive back up through your quads.",
-        "es": "Mantén la espalda y los hombros pegados a las almohadillas, baja el carro con control hasta una flexión profunda y empuja hacia arriba con los cuádriceps.",
-        "fr": "Gardez le dos et les épaules plaqués contre les coussins, descendez le chariot avec contrôle jusqu'à une flexion profonde et poussez avec les quadriceps.",
-        "de": "Halte Rücken und Schultern fest an den Polstern, senke den Schlitten kontrolliert in eine tiefe Beugung ab und drücke dich über die Oberschenkel wieder hoch.",
-        "et": "Hoia selg ja õlad kindlalt vastu patju, langeta kelk kontrollitult sügavasse painutusse ja suru end nelipealihasega tagasi üles."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001006",
-      "name": {
-        "en": "Bulgarian Split Squat",
-        "es": "Sentadilla búlgara",
-        "fr": "Fente bulgare",
-        "de": "Bulgarische Kniebeuge",
-        "et": "Bulgaaria käärkükk"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_dumbbell",
-        "tag_lunge",
-        "tag_compound",
-        "tag_unilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Elevate your rear foot on a bench behind you, lower your hips down until your front thigh is parallel to the floor, and drive up through the front leg.",
-        "es": "Apoya el pie trasero en un banco, baja la cadera hasta que el muslo delantero quede paralelo al suelo y empuja con la pierna delantera para subir.",
-        "fr": "Posez le pied arrière sur un banc derrière vous, descendez les hanches jusqu'à ce que la cuisse avant soit parallèle au sol et poussez sur la jambe avant.",
-        "de": "Lege den hinteren Fuß auf einer Bank ab, senke die Hüfte ab bis der vordere Oberschenkel parallel zum Boden ist und drücke dich über das vordere Bein hoch.",
-        "et": "Aseta tagumine jalg enda taha pingile, langeta puusad alla kuni eesmine reis on põrandaga paralleelselt ja suru end eesmise jalaga tagasi üles."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001007",
-      "name": {
-        "en": "Walking Lunges",
-        "es": "Zancadas caminando",
-        "fr": "Fentes marchées",
-        "de": "Ausfallschritte im Gehen",
-        "et": "Väljaasted kõndides"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_dumbbell",
-        "tag_lunge",
-        "tag_compound",
-        "tag_unilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Step forward into a controlled lunge until both knees bend to about 90°, drive through the front foot to step straight into the next lunge, and alternate legs.",
-        "es": "Da un paso adelante en una zancada controlada hasta flexionar ambas rodillas unos 90°, empuja con el pie delantero para encadenar el siguiente paso y alterna piernas.",
-        "fr": "Faites un pas en avant en fente contrôlée jusqu'à environ 90° aux deux genoux, poussez sur la jambe avant pour enchaîner le pas suivant en alternant.",
-        "de": "Mache einen kontrollierten Ausfallschritt nach vorn bis etwa 90° in beiden Knien, drücke dich über den vorderen Fuß in den nächsten Schritt und wechsle die Seiten.",
-        "et": "Astu kontrollitud väljaaste ette kuni mõlemad põlved on umbes 90° nurga all, suru eesmise jalaga otse järgmisesse sammu ja vaheta jalgu."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001008",
-      "name": {
-        "en": "Lunges",
-        "es": "Zancadas",
-        "fr": "Fentes",
-        "de": "Ausfallschritte",
-        "et": "Väljaasted"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_dumbbell",
-        "tag_lunge",
-        "tag_compound",
-        "tag_unilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Step forward or backward into a split stance, lower your back knee smoothly toward the floor, and push back to the starting position before switching sides.",
-        "es": "Da un paso adelante o atrás, baja la rodilla trasera suavemente hacia el suelo y empuja para volver a la posición inicial antes de cambiar de lado.",
-        "fr": "Faites un pas en avant ou en arrière, descendez le genou arrière vers le sol avec contrôle et poussez pour revenir à la position de départ avant de changer de jambe.",
-        "de": "Mache einen Schritt nach vorn oder hinten, senke das hintere Knie kontrolliert Richtung Boden ab und drücke dich in die Ausgangsposition zurück.",
-        "et": "Astu samm ette või taha, langeta tagumine põlv sujuvalt põranda suunas ja suru end enne poole vahetamist tagasi algasendisse."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -2075,23 +2063,25 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": true
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
     },
     {
-      "id": "user_1797716001010",
+      "id": "user_1797715001014",
       "name": {
-        "en": "Leg Extension",
-        "es": "Extensión de cuádriceps",
-        "fr": "Extension de jambes",
-        "de": "Beinstrecker",
-        "et": "Jalgade sirutamine"
+        "en": "Straight-Arm Pulldown",
+        "es": "Jalón con brazos rectos",
+        "fr": "Pull-over à la poulie haute",
+        "de": "Überzüge am Kabelzug",
+        "et": "Allatõmme sirgete kätega plokil"
       },
       "tags": [
-        "tag_quads",
-        "tag_machine",
+        "tag_back",
+        "tag_cable",
+        "tag_vertical_pull",
         "tag_isolation",
         "tag_bilateral",
         "tag_weightlifting"
@@ -2099,11 +2089,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit with your knees aligned with the machine pivot, extend your legs smoothly until straight to contract the quads, pause briefly, and lower with control.",
-        "es": "Siéntate alineando las rodillas con el eje de la máquina, extiende las piernas con control para contraer los cuádriceps, haz una breve pausa y baja despacio.",
-        "fr": "Asseyez-vous les genoux alignés avec l'axe de la machine, tendez les jambes de manière fluide pour contracter les quadriceps, marquez une pause et redescendez avec contrôle.",
-        "de": "Sitze mit den Knien auf Höhe der Drehachse, strecke die Beine gleichmäßig aus um die Oberschenkel anzuspannen, halte kurz und senke kontrolliert ab.",
-        "et": "Istu põlved masina teljega kohakuti, siruta jalad sujuvalt sirgeks nelipealihase pingutamiseks, tee lühike paus ja langeta kontrollitult tagasi."
+        "en": "Stand facing a high cable pulley with arms nearly straight, sweep the bar or rope down in an arc toward your thighs, and return under control.",
+        "es": "Colócate frente a una polea alta con los brazos casi rectos, lleva la barra o cuerda en un arco hacia los muslos y regresa con control.",
+        "fr": "Placez-vous face à une poulie haute bras presque tendus, tirez la barre ou la corde en arc de cercle vers les cuisses et remontez avec contrôle.",
+        "de": "Stelle dich mit fast gestreckten Armen vor einen hohen Kabelzug, führe die Stange oder das Seil in einem Bogen zu den Oberschenkeln und kehre kontrolliert zurück.",
+        "et": "Seisa näoga kõrge ploki poole peaaegu sirgete kätega, too kang või köis kaarega reite suunas alla ja lase kontrollitult tagasi üles."
       },
       "media": [],
       "metrics": {
@@ -2123,7 +2113,59 @@
           "enabled": false
         },
         "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "user_1797716001007",
+      "name": {
+        "en": "Walking Lunges",
+        "es": "Zancadas caminando",
+        "fr": "Fentes marchées",
+        "de": "Ausfallschritte im Gehen",
+        "et": "Väljaasted kõndides"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_dumbbell",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Step forward into a controlled lunge until both knees bend to about 90°, drive through the front foot to step straight into the next lunge, and alternate legs.",
+        "es": "Da un paso adelante en una zancada controlada hasta flexionar ambas rodillas unos 90°, empuja con el pie delantero para encadenar el siguiente paso y alterna piernas.",
+        "fr": "Faites un pas en avant en fente contrôlée jusqu'à environ 90° aux deux genoux, poussez sur la jambe avant pour enchaîner le pas suivant en alternant.",
+        "de": "Mache einen kontrollierten Ausfallschritt nach vorn bis etwa 90° in beiden Knien, drücke dich über den vorderen Fuß in den nächsten Schritt und wechsle die Seiten.",
+        "et": "Astu kontrollitud väljaaste ette kuni mõlemad põlved on umbes 90° nurga all, suru eesmise jalaga otse järgmisesse sammu ja vaheta jalgu."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
           "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
