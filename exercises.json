@@ -11,6 +11,210 @@
   "workout_sets": [],
   "exercises": [
     {
+    "id": "seed_flexibility_standing_hamstring_stretch",
+    "name": {
+      "en": "Standing Hamstring Stretch",
+      "es": "Estiramiento de isquiotibiales de pie",
+      "fr": "Étirement des ischio-jambiers debout",
+      "de": "Stehende Beinbeuger-Dehnung",
+      "et": "Tagareie venitus seistes"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand tall and place one heel on a low bench or step with a soft knee, hinge gently forward from the hips with a flat back until you feel a stretch, and hold.",
+      "es": "De pie, apoya un talón en un banco bajo o escalón con una ligera flexión de rodilla, inclínate desde la cadera con la espalda recta hasta notar el estiramiento y mantén.",
+      "fr": "Debout, posez un talon sur un banc bas ou une marche genou souple, penchez-vous doucement à partir des hanches dos plat jusqu'à l'étirement puis maintenez.",
+      "de": "Stelle eine Ferse auf eine niedrige Bank oder Stufe, beuge dich mit geradem Rücken sanft aus der Hüfte bis zur Dehnung vor und halte die Position.",
+      "et": "Seisa sirgelt ja aseta üks kand madalale pingile või astmele, kalluta puusast sirge seljaga õrnalt ette kuni tunned venitust ning hoia."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_flexibility_standing_quad_stretch",
+    "name": {
+      "en": "Standing Quad Stretch",
+      "es": "Estiramiento de cuádriceps de pie",
+      "fr": "Étirement des quadriceps debout",
+      "de": "Stehende Quadrizeps-Dehnung",
+      "et": "Nelipealihase venitus seistes"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Hold a wall or rack for balance, pull one foot toward your glutes while keeping knees close together and pelvis tucked, and hold without arching your lower back.",
+      "es": "Apóyate en una pared o soporte, lleva un pie hacia los glúteos manteniendo las rodillas juntas y la pelvis neutra, y aguanta sin arquear la zona lumbar.",
+      "fr": "Tenez-vous à un support, ramenez un pied vers les fessiers en gardant les genoux proches et le bassin neutre, puis maintenez sans cambrer.",
+      "de": "Stütze dich zur Balance ab, ziehe einen Fuß mit geschlossenen Knien zum Gesäß und halte die Spannung ohne ins Hohlkreuz zu fallen.",
+      "et": "Toeta tasakaalu hoidmiseks seinale, tõmba üks jalg tuhara suunas hoides põlved koos ja vaagen neutraalsena ning hoia alaselga nõgusaks laskmata."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_flexibility_doorway_chest_stretch",
+    "name": {
+      "en": "Doorway Chest Stretch",
+      "es": "Estiramiento de pecho en marco",
+      "fr": "Étirement des pectoraux à l'encadrement",
+      "de": "Türrahmen-Brustdehnung",
+      "et": "Rinna venitus ukseavas"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Place your forearms or hands against a doorway or rack frame at roughly shoulder height, step one foot forward to gently open the chest, and hold with relaxed shoulders.",
+      "es": "Apoya los antebrazos o las manos en el marco de una puerta o soporte a la altura de los hombros, da un paso adelante para abrir el pecho y mantén.",
+      "fr": "Placez les avant-bras ou les mains sur l'encadrement à hauteur d'épaules, avancez un pied pour ouvrir la poitrine puis maintenez épaules relâchées.",
+      "de": "Lege Unterarme oder Hände etwa auf Schulterhöhe am Türrahmen an, gehe mit einem Fuß vor zur sanften Brustöffnung und halte die Position.",
+      "et": "Toeta käsivarred või peopesad umbes õla kõrgusel uksepiidale või püstikule, astu üks jalg ette rinna avamiseks ja hoia lõdvestunud õlgadega."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_flexibility_childs_pose",
+    "name": {
+      "en": "Child's Pose",
+      "es": "Postura del niño",
+      "fr": "Posture de l'enfant",
+      "de": "Kindhaltung",
+      "et": "Lapse asend"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Kneel and sit your hips back toward your heels while reaching your arms forward on the floor, letting your chest and shoulders sink gently into the stretch.",
+      "es": "De rodillas, lleva la cadera hacia los talones mientras extiendes los brazos al frente en el suelo, dejando que pecho y hombros se relajen.",
+      "fr": "À genoux, reculez le bassin vers les talons en tendant les bras loin devant au sol pour étirer le dos et les épaules.",
+      "de": "Setze dich auf die Fersen und strecke die Arme nach vorn auf den Boden, damit Rücken und Schultern sanft nachgeben können.",
+      "et": "Istu põlvedel tuharatega kandade suunas ja siruta käed ette põrandale, lastes seljal ning õlgadel rahulikult venida."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_flexibility_figure_four_stretch",
+    "name": {
+      "en": "Figure-Four Stretch",
+      "es": "Estiramiento en cuatro",
+      "fr": "Étirement en quatre",
+      "de": "Figure-Four-Dehnung",
+      "et": "Tuharavenitus selili (number 4)"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Lie on your back with knees bent, cross one ankle over the opposite thigh, gently draw the supporting leg toward your chest until the outer hip stretches, and hold.",
+      "es": "Túmbate boca arriba con las rodillas flexionadas, cruza un tobillo sobre el muslo contrario, acerca suavemente la pierna de apoyo al pecho y mantén.",
+      "fr": "Allongé sur le dos genoux fléchis, posez une cheville sur la cuisse opposée, ramenez doucement la jambe d'appui vers la poitrine puis maintenez.",
+      "de": "Lege dich auf den Rücken, kreuze einen Knöchel über den anderen Oberschenkel, ziehe das Standbein sanft zur Brust für die Hüftdehnung und halte.",
+      "et": "Lama selili kõverdatud põlvedega, rista üks pahkluu teise reie peale, tõmba tugijalg õrnalt rinna poole tuhara venituseks ja hoia."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_flexibility_calf_wall_stretch",
+    "name": {
+      "en": "Wall Calf Stretch",
+      "es": "Estiramiento de gemelos en pared",
+      "fr": "Étirement des mollets au mur",
+      "de": "Wadendehnung an der Wand",
+      "et": "Sääre venitus vastu seina"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_flexibility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Place hands against a wall in a staggered stance with the back heel pressed flat, keep the knee straight for the upper calf or slightly bent for the lower calf, and hold.",
+      "es": "Apoya las manos en la pared en zancada con el talón trasero firme en el suelo, mantén la rodilla recta o ligeramente flexionada y aguanta.",
+      "fr": "Mains contre le mur en fente talon arrière au sol, gardez la jambe tendue ou légèrement fléchie pour cibler le mollet puis maintenez.",
+      "de": "Stütze die Hände im Ausfallschritt an der Wand ab, halte die hintere Ferse am Boden und variiere leicht den Kniewinkel für die Dehnung.",
+      "et": "Toeta käed väljaastes vastu seina tagumine kand maas, hoia põlv sirge ülemise sääreosa või kergelt kõverdatud alumise osa venitamiseks ja hoia."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+    {
     "id": "seed_mobility_cat_cow",
     "name": {
       "en": "Cat-Cow",
