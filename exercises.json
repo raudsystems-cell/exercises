@@ -11,6 +11,55 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_core_lying_floor_leg_raise",
+  "name": {
+    "en": "Lying Floor Leg Raise",
+    "es": "Elevación de piernas tumbado",
+    "fr": "Relevé de jambes allongé",
+    "de": "Beinheben liegend",
+    "et": "Jalgade tõsted selili"
+  },
+  "tags": [
+    "tag_core",
+    "tag_bodyweight",
+    "tag_isolation",
+    "tag_bilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Lie flat on your back with legs extended and hands tucked under your glutes or at your sides, press your lower back into the floor, raise your legs smoothly to roughly vertical, and lower under control without arching.",
+    "es": "Túmbate boca arriba con las piernas extendidas y las manos bajo los glúteos o a los lados, pega la zona lumbar al suelo, sube las piernas hasta casi la vertical y baja con control sin arquear.",
+    "fr": "Allongez-vous sur le dos jambes tendues et mains sous les fessiers ou le long du corps, plaquez les lombaires au sol, montez les jambes presque à la verticale puis redescendez sans cambrer.",
+    "de": "Lege dich flach auf den Rücken mit gestreckten Beinen, drücke den unteren Rücken auf den Boden, hebe die Beine kontrolliert fast senkrecht an und senke sie ohne Hohlkreuz ab.",
+    "et": "Lama selili sirgete jalgadega ja käed tuharate all või külgedel, suru alaselg vastu põrandat, tõsta jalad sujuvalt peaaegu püstiasendisse ning langeta kontrollitult selga nõgusaks laskmata."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": false
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": false,
+      "factor": 0.5
+    }
+  },
+  "photos": []
+},
+    {
   "id": "seed_abductors_cable_hip_abduction",
   "name": {
     "en": "Cable Hip Abduction",
