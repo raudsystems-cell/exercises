@@ -11,6 +11,56 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_chest_pullover_db",
+  "name": {
+    "en": "Dumbbell Pullover",
+    "es": "Pullover con mancuerna",
+    "fr": "Pull-over aux haltères",
+    "de": "Kurzhantel-Überzüge",
+    "et": "Hantli tõmbed pea tagant"
+  },
+  "tags": [
+    "tag_chest",
+    "tag_back",
+    "tag_dumbbell",
+    "tag_isolation",
+    "tag_bilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Lie perpendicular across a bench with upper back supported and hips lowered, hold a dumbbell with both hands above your chest with a slight elbow bend, lower it in an arc behind your head for a deep stretch, and pull it back over your chest.",
+    "es": "Apoya la espalda alta perpendicularmente sobre un banco con la cadera baja, sujeta una mancuerna a dos manos sobre el pecho con ligera flexión de codos, llévala en arco detrás de la cabeza y regresa al pecho.",
+    "fr": "En appui perpendiculaire sur un banc haut du dos calé et bassin bas, tenez un haltère à deux mains au-dessus de la poitrine coudes souples, descendez-le en arc derrière la tête puis ramenez-le.",
+    "de": "Liege quer mit dem oberen Rücken auf einer Bank und abgesenkter Hüfte, halte eine Kurzhantel mit beiden Händen über der Brust, führe sie in einem Bogen hinter den Kopf und ziehe sie kontrolliert zurück.",
+    "et": "Toeta ülaselg risti pingile ja langeta puusad, hoia hantlit kahe käega rindkere kohal kergelt kõverdatud küünarnukkidega, langeta see kaares pea taha venitusse ning tõmba tagasi rindkere kohale."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": true
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": false,
+      "factor": 1.0
+    }
+  },
+  "photos": []
+},
+    {
   "id": "seed_adductors_cable_hip_adduction",
   "name": {
     "en": "Cable Hip Adduction",
