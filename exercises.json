@@ -11,6 +11,56 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_quads_sissy_squat",
+  "name": {
+    "en": "Sissy Squat",
+    "es": "Sentadilla sissy",
+    "fr": "Sissy squat",
+    "de": "Sissy Squat",
+    "et": "Sissy-kükk"
+  },
+  "tags": [
+    "tag_quads",
+    "tag_bodyweight",
+    "tag_squat",
+    "tag_isolation",
+    "tag_bilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Stand tall with feet hip-width apart holding a support rail or plate at your chest, rise onto the balls of your feet and lean your torso back as your knees track forward into a deep quad stretch, then drive back up.",
+    "es": "De pie con los pies al ancho de las caderas sujetando un soporte o disco al pecho, sube a las puntas e inclina el torso atrás mientras las rodillas avanzan estirando los cuádriceps, luego sube.",
+    "fr": "Debout pieds largeur de hanches en tenant un appui ou un disque contre la poitrine, montez sur pointes et penchez le buste en arrière en laissant les genoux avancer pour étirer les quadriceps, puis remontez.",
+    "de": "Stehe hüftbreit mit Halt an einer Stange oder einer Scheibe vor der Brust, gehe auf die Fußballen und lehne den Oberkörper nach hinten, während die Knie nach vorn in die Dehnung schieben; dann kontrolliert hochdrücken.",
+    "et": "Seisa puusade laiuselt hoides toelt või ketast rinnal, tõuse päkkadele ja kalluta ülakeha taha, lastes põlvedel liikuda ette sügavasse nelipealihase venituse seejärel suru end tagasi üles."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": true
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": true,
+      "factor": 0.75
+    }
+  },
+  "photos": []
+},
+    {
     "id": "seed_plyometrics_box_jump",
     "name": {
       "en": "Box Jump",
