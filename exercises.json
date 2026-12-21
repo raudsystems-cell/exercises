@@ -11,6 +11,104 @@
   "workout_sets": [],
   "exercises": [
     {
+    "id": "seed_core_situp",
+    "name": {
+      "en": "Sit-Up",
+      "es": "Abdominales completos",
+      "fr": "Sit-up",
+      "de": "Sit-Ups",
+      "et": "Istessetõusud"
+    },
+    "tags": [
+      "tag_core",
+      "tag_bodyweight",
+      "tag_isolation",
+      "tag_bilateral",
+      "tag_weightlifting"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Lie on your back with knees bent and feet anchored or flat, brace your core and curl your torso all the way up toward your thighs, then lower back down under control.",
+      "es": "Túmbate boca arriba con las rodillas flexionadas y los pies apoyados, activa el core y sube el torso hasta acercarlo a los muslos, luego baja con control.",
+      "fr": "Allongez-vous sur le dos genoux fléchis et pieds posés, gainez et relevez le buste jusqu'aux cuisses puis redescendez avec contrôle.",
+      "de": "Lege dich auf den Rücken mit aufgestellten Knien, spanne den Rumpf an, richte den Oberkörper bis zu den Oberschenkeln auf und senke ihn kontrolliert ab.",
+      "et": "Lama selili kõverdatud põlvedega ja jalataldadega maas, pingesta kerelihased ning tõsta ülakeha reiteni, seejärel langeta kontrollitult tagasi."
+    },
+    "media": [],
+    "metrics": {
+      "weight": {
+        "enabled": false
+      },
+      "reps": {
+        "enabled": true
+      },
+      "time": {
+        "enabled": false
+      },
+      "distance": {
+        "enabled": false
+      },
+      "rir": {
+        "enabled": false
+      },
+      "bodyweight": {
+        "enabled": false,
+        "factor": 0.5
+      }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_core_crunch",
+    "name": {
+      "en": "Crunch",
+      "es": "Crunch abdominal",
+      "fr": "Crunch",
+      "de": "Crunches",
+      "et": "Keretõsted selili"
+    },
+    "tags": [
+      "tag_core",
+      "tag_bodyweight",
+      "tag_isolation",
+      "tag_bilateral",
+      "tag_weightlifting"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Lie on your back with knees bent and hands lightly beside your head or across your chest, curl your shoulders off the floor to contract the abs while keeping hips planted, and lower slowly.",
+      "es": "Túmbate boca arriba con las rodillas flexionadas y las manos junto a la cabeza o al pecho, despega los hombros del suelo para contraer el abdomen y baja despacio.",
+      "fr": "Allongez-vous sur le dos genoux fléchis et mains près de la tête ou sur la poitrine, décollez les épaules pour contracter les abdominaux puis redescendez lentement.",
+      "de": "Lege dich auf den Rücken mit aufgestellten Knien und den Händen leicht am Kopf oder auf der Brust, hebe die Schultern an um den Bauch anzuspannen und senke sie langsam ab.",
+      "et": "Lama selili kõverdatud põlvedega ja käed kergelt pea kõrval või rinnal, tõsta abaluud põrandalt kõhulihaste pingutamiseks ning langeta aeglaselt."
+    },
+    "media": [],
+    "metrics": {
+      "weight": {
+        "enabled": false
+      },
+      "reps": {
+        "enabled": true
+      },
+      "time": {
+        "enabled": false
+      },
+      "distance": {
+        "enabled": false
+      },
+      "rir": {
+        "enabled": false
+      },
+      "bodyweight": {
+        "enabled": false,
+        "factor": 0.35
+      }
+    },
+    "photos": []
+  },
+    {
   "id": "seed_core_lying_floor_leg_raise",
   "name": {
     "en": "Lying Floor Leg Raise",
