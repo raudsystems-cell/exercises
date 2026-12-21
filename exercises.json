@@ -11,6 +11,44 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_quads_pistol_squat",
+  "name": {
+    "en": "Pistol Squat",
+    "es": "Sentadilla pistola",
+    "fr": "Pistol squat",
+    "de": "Pistol Squat",
+    "et": "Püstolikükk"
+  },
+  "tags": [
+    "tag_quads",
+    "tag_glutes",
+    "tag_bodyweight",
+    "tag_squat",
+    "tag_compound",
+    "tag_unilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Balance on one leg with your other leg extended straight out in front of you, squat all the way down with a braced core until your hips drop below knee level, and drive smoothly back up to standing.",
+    "es": "Mantén el equilibrio en una pierna con la otra extendida al frente, baja en sentadilla con el core firme hasta que la cadera supere la línea de la rodilla y sube con control.",
+    "fr": "En équilibre sur une jambe l'autre tendue devant vous, descendez en squat gainé jusqu'à passer sous le parallèle puis remontez de manière contrôlée.",
+    "de": "Balanciere auf einem Bein mit dem anderen gestreckt nach vorn, gehe mit festem Rumpf tief in die Kniebeuge bis unter die Parallele und drücke dich kontrolliert hoch.",
+    "et": "Tasakaalusta ühel jalal teine jalg sirgelt ees, lasku pinges kerelihastega sügavasse kükki kuni puusad on põlvedest madalamal ja suru end sujuvalt tagasi püsti."
+  },
+  "media": [],
+  "metrics": {
+    "weight": { "enabled": true },
+    "reps": { "enabled": true },
+    "time": { "enabled": false },
+    "distance": { "enabled": false },
+    "rir": { "enabled": false },
+    "bodyweight": { "enabled": true, "factor": 0.8 }
+  },
+  "photos": []
+},
+    {
   "id": "seed_quads_sissy_squat",
   "name": {
     "en": "Sissy Squat",
