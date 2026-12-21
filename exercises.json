@@ -11,6 +11,55 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_adductors_cable_hip_adduction",
+  "name": {
+    "en": "Cable Hip Adduction",
+    "es": "Aducción de cadera en polea",
+    "fr": "Adduction de hanches à la poulie",
+    "de": "Kabelzug-Hüftadduktion",
+    "et": "Puusa lähendamine plokil"
+  },
+  "tags": [
+    "tag_adductors",
+    "tag_cable",
+    "tag_isolation",
+    "tag_unilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Attach an ankle cuff to a low cable pulley, stand sideways with the cuffed leg closest to the machine, pull your working leg across in front of your standing leg to squeeze the inner thigh, and return with control.",
+    "es": "Coloca una tobillera en la polea baja, ponte de lado con la pierna atada más cerca de la máquina, cruza la pierna por delante de la de apoyo para contraer el muslo interno y vuelve con control.",
+    "fr": "Fixez une sangle à une poulie basse, placez-vous de profil jambe sanglée côté machine, ramenez la jambe devant la jambe d'appui pour contracter l'intérieur de la cuisse puis revenez avec contrôle.",
+    "de": "Befestige eine Manschette am unteren Kabelzug, stelle dich seitlich mit dem befestigten Bein zur Maschine, führe es kontrolliert vor dem Standbein vorbei um den inneren Oberschenkel anzuspannen und führe es langsam zurück.",
+    "et": "Kinnita pahkluumansett alumise ploki külge, seisa küljega nii, et kinnitatud jalg on masina pool, tõmba jalg tugijala eest risti reie sisekülje pingutamiseks ja lase kontrollitult tagasi."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": true
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": false,
+      "factor": 1.0
+    }
+  },
+  "photos": []
+},
+    {
     "id": "seed_core_situp",
     "name": {
       "en": "Sit-Up",
