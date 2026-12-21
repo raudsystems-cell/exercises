@@ -11,6 +11,282 @@
   "workout_sets": [],
   "exercises": [
     {
+    "id": "seed_mobility_cat_cow",
+    "name": {
+      "en": "Cat-Cow",
+      "es": "Gato-vaca",
+      "fr": "Chat-vache",
+      "de": "Katze-Kuh",
+      "et": "Kass-lehm"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_mobility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Start on hands and knees with wrists under shoulders and knees under hips, then alternate smoothly between rounding your spine up and gently arching your chest forward.",
+      "es": "Comienza a cuatro patas con las muñecas bajo los hombros y las rodillas bajo las caderas, y alterna con suavidad entre redondear la espalda y arquear ligeramente el pecho.",
+      "fr": "À quatre pattes poignets sous les épaules et genoux sous les hanches, alternez doucement entre l'arrondi du dos et une légère extension du buste.",
+      "de": "Starte im Vierfüßlerstand mit Handgelenken unter den Schultern und wechsle ruhig zwischen Rundrücken und sanftem Aufrichten der Brust.",
+      "et": "Alusta neljakäpukil randmed õlgade all ja põlved puusade all ning vaheta sujuvalt selja ümardamist ja rindkere kerget sirutamist."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_thread_the_needle",
+    "name": {
+      "en": "Thread the Needle",
+      "es": "Enhebrar la aguja",
+      "fr": "Rotation thoracique au sol",
+      "de": "Thread the Needle",
+      "et": "Nõela silma ajamine"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_rotation",
+      "tag_mobility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "From hands and knees, reach one arm underneath your chest and across to rotate your upper back, pause briefly, and return before switching sides.",
+      "es": "Desde cuatro patas, pasa un brazo por debajo del pecho para rotar la espalda alta, haz una breve pausa y vuelve antes de cambiar de lado.",
+      "fr": "À quatre pattes, glissez un bras sous le buste pour pivoter le haut du dos, marquez une courte pause puis revenez avant de changer de côté.",
+      "de": "Führe im Vierfüßlerstand einen Arm unter dem Brustkorb hindurch zur Rotation der Brustwirbelsäule, halte kurz und wechsle die Seite.",
+      "et": "Neljakäpukil vii üks käsi rindkere alt läbi ülaselja pööramiseks, tee lühike paus ja too tagasi enne poole vahetamist."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_leg_swings",
+    "name": {
+      "en": "Leg Swings",
+      "es": "Balanceo de piernas",
+      "fr": "Balancements de jambes",
+      "de": "Beinschwünge",
+      "et": "Jalgade hoovõtud"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_mobility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Hold a wall or rack for balance, brace your trunk, and swing one leg smoothly forward and back—or side to side—within a comfortable range.",
+      "es": "Apóyate en una pared o soporte para equilibrarte, mantén el torso estable y balancea una pierna adelante y atrás —o de lado— sin forzar.",
+      "fr": "Tenez-vous à un support pour l'équilibre, gainez et balancez une jambe d'avant en arrière — ou latéralement — dans une amplitude confortable.",
+      "de": "Stütze dich zur Balance ab, halte den Rumpf stabil und schwinge ein Bein locker vor und zurück oder seitlich im schmerzfreien Bereich.",
+      "et": "Toeta tasakaalu hoidmiseks seinale või püstikule, hoia kere stabiilsena ja kiiguta üht jalga sujuvalt ette-taha või küljele."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_hip_circles",
+    "name": {
+      "en": "Hip Circles",
+      "es": "Círculos de cadera",
+      "fr": "Cercles de hanches",
+      "de": "Hüftkreisen",
+      "et": "Puusaringid"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_rotation",
+      "tag_mobility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand tall with hands on your hips or support yourself lightly, and draw smooth, controlled circles with your hips in both directions.",
+      "es": "De pie con las manos en la cadera o un apoyo ligero, dibuja círculos amplios y controlados en ambas direcciones.",
+      "fr": "Debout mains sur les hanches ou en léger appui, effectuez des cercles amples et contrôlés dans les deux sens.",
+      "de": "Stehe aufrecht mit den Händen an der Hüfte und kreise das Becken ruhig und kontrolliert in beide Richtungen.",
+      "et": "Seisa sirgelt käed puusadel või kerge toega ja tee puusadega sujuvaid, kontrollitud ringe mõlemas suunas."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_arm_circles",
+    "name": {
+      "en": "Arm Circles",
+      "es": "Círculos con los brazos",
+      "fr": "Cercles de bras",
+      "de": "Armkreisen",
+      "et": "Käteringid"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_mobility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand tall with arms extended out to the sides, make steady circles forward and backward without shrugging your neck, and gradually adjust radius.",
+      "es": "De pie con los brazos extendidos a los lados, haz círculos constantes hacia adelante y atrás sin elevar los hombros.",
+      "fr": "Debout bras tendus sur les côtés, enchaînez des cercles réguliers vers l'avant puis l'arrière sans hausser les épaules.",
+      "de": "Stehe aufrecht mit seitlich gestreckten Armen und mache gleichmäßige Kreise vor- und rückwärts ohne die Schultern hochzuziehen.",
+      "et": "Seisa sirgelt käed külgedel sirutatult ja tee ühtlaseid ringe ette ning taha õlgu kehitamata."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_wrist_circles",
+    "name": {
+      "en": "Wrist Circles",
+      "es": "Círculos de muñeca",
+      "fr": "Cercles de poignets",
+      "de": "Handgelenkkreisen",
+      "et": "Randmeringid"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_rotation",
+      "tag_mobility",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Clasp your hands or hold forearms steady and rotate both wrists smoothly in full circles in each direction to warm up the joints.",
+      "es": "Entrelaza los dedos o estabiliza los antebrazos y gira ambas muñecas en círculos completos hacia ambos lados.",
+      "fr": "Mains jointes ou avant-bras stables, faites pivoter les poignets en cercles complets dans les deux sens.",
+      "de": "Führe beide Handgelenke in gleichmäßigen Kreisen in beide Richtungen, um sie vor dem Training zu mobilisieren.",
+      "et": "Hoia käed koos või küünarvarred paigal ja tee randmetega sujuvaid täisringe mõlemas suunas."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_ankle_circles",
+    "name": {
+      "en": "Ankle Circles",
+      "es": "Círculos de tobillo",
+      "fr": "Cercles de chevilles",
+      "de": "Fußgelenkkreisen",
+      "et": "Hüppeliigeseringid"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_rotation",
+      "tag_mobility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Sit or balance with one foot slightly lifted, rotate the ankle slowly through its full range in both directions, then switch feet.",
+      "es": "Sentado o con equilibrio con un pie elevado, gira el tobillo lentamente en todo su rango hacia ambos lados y cambia de pie.",
+      "fr": "Assis ou en équilibre un pied décollé, faites pivoter la cheville lentement dans toute l'amplitude puis changez de côté.",
+      "de": "Kreise das leicht abgehobene Fußgelenk langsam über den vollen Bewegungsradius in beide Richtungen und wechsle dann.",
+      "et": "Istu või hoia tasakaalu üks jalg kergelt tõstetud, tee pahkluuga aeglaseid täisringe mõlemas suunas ja vaheta jalga."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_mobility_ankle_rocks",
+    "name": {
+      "en": "Ankle Rocks",
+      "es": "Movilidad de tobillo a la pared",
+      "fr": "Mobilité de cheville genou au mur",
+      "de": "Knee-to-Wall Ankle Rocks",
+      "et": "Hüppeliigese liikuvus (põlv vastu seina)"
+    },
+    "tags": [
+      "tag_bodyweight",
+      "tag_mobility",
+      "tag_unilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "In a half-kneeling stance facing a wall, drive your front knee forward over your toes while keeping your heel planted, then return smoothly.",
+      "es": "En zancada baja frente a una pared, lleva la rodilla delantera sobre la punta del pie sin levantar el talón y vuelve con control.",
+      "fr": "En fente basse face à un mur, avancez le genou au-dessus des orteils en gardant le talon au sol puis revenez.",
+      "de": "Schiebe im Ausfallschritt vor einer Wand das vordere Knie über die Zehen ohne die Ferse abzuheben und gehe zurück.",
+      "et": "Madalas väljaastes näoga seina poole vii eesmine põlv varvastest ette kanna maas hoides ja liigu sujuvalt tagasi."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+    {
   "id": "seed_shoulders_upright_row_bb",
   "name": {
     "en": "Upright Row",
