@@ -1,1159 +1,25 @@
 {
   "version": 9,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-21T04:12:34.422622",
+  "exportedAt": "2026-12-21T05:38:13.613539",
   "profiles": [
+    {
+      "id": "default_profile",
+      "name": "Default",
+      "isDefault": 1,
+      "isStarred": 0
+    }
   ],
   "preferences": [
+    {
+      "key": "online_library_git_url",
+      "value": "https://raw.githubusercontent.com/raudsystems-cell/exercises/main/exercises.json"
+    }
   ],
   "routines": [],
   "workouts": [],
   "workout_sets": [],
   "exercises": [
-    {
-  "id": "seed_quads_pistol_squat",
-  "name": {
-    "en": "Pistol Squat",
-    "es": "Sentadilla pistola",
-    "fr": "Pistol squat",
-    "de": "Pistol Squat",
-    "et": "Püstolikükk"
-  },
-  "tags": [
-    "tag_quads",
-    "tag_glutes",
-    "tag_bodyweight",
-    "tag_squat",
-    "tag_compound",
-    "tag_unilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Balance on one leg with your other leg extended straight out in front of you, squat all the way down with a braced core until your hips drop below knee level, and drive smoothly back up to standing.",
-    "es": "Mantén el equilibrio en una pierna con la otra extendida al frente, baja en sentadilla con el core firme hasta que la cadera supere la línea de la rodilla y sube con control.",
-    "fr": "En équilibre sur une jambe l'autre tendue devant vous, descendez en squat gainé jusqu'à passer sous le parallèle puis remontez de manière contrôlée.",
-    "de": "Balanciere auf einem Bein mit dem anderen gestreckt nach vorn, gehe mit festem Rumpf tief in die Kniebeuge bis unter die Parallele und drücke dich kontrolliert hoch.",
-    "et": "Tasakaalusta ühel jalal teine jalg sirgelt ees, lasku pinges kerelihastega sügavasse kükki kuni puusad on põlvedest madalamal ja suru end sujuvalt tagasi püsti."
-  },
-  "media": [],
-  "metrics": {
-    "weight": { "enabled": true },
-    "reps": { "enabled": true },
-    "time": { "enabled": false },
-    "distance": { "enabled": false },
-    "rir": { "enabled": false },
-    "bodyweight": { "enabled": true, "factor": 0.8 }
-  },
-  "photos": []
-},
-    {
-  "id": "seed_quads_sissy_squat",
-  "name": {
-    "en": "Sissy Squat",
-    "es": "Sentadilla sissy",
-    "fr": "Sissy squat",
-    "de": "Sissy Squat",
-    "et": "Sissy-kükk"
-  },
-  "tags": [
-    "tag_quads",
-    "tag_bodyweight",
-    "tag_squat",
-    "tag_isolation",
-    "tag_bilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Stand tall with feet hip-width apart holding a support rail or plate at your chest, rise onto the balls of your feet and lean your torso back as your knees track forward into a deep quad stretch, then drive back up.",
-    "es": "De pie con los pies al ancho de las caderas sujetando un soporte o disco al pecho, sube a las puntas e inclina el torso atrás mientras las rodillas avanzan estirando los cuádriceps, luego sube.",
-    "fr": "Debout pieds largeur de hanches en tenant un appui ou un disque contre la poitrine, montez sur pointes et penchez le buste en arrière en laissant les genoux avancer pour étirer les quadriceps, puis remontez.",
-    "de": "Stehe hüftbreit mit Halt an einer Stange oder einer Scheibe vor der Brust, gehe auf die Fußballen und lehne den Oberkörper nach hinten, während die Knie nach vorn in die Dehnung schieben; dann kontrolliert hochdrücken.",
-    "et": "Seisa puusade laiuselt hoides toelt või ketast rinnal, tõuse päkkadele ja kalluta ülakeha taha, lastes põlvedel liikuda ette sügavasse nelipealihase venituse seejärel suru end tagasi üles."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": true
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": true,
-      "factor": 0.75
-    }
-  },
-  "photos": []
-},
-    {
-    "id": "seed_plyometrics_box_jump",
-    "name": {
-      "en": "Box Jump",
-      "es": "Salto al cajón",
-      "fr": "Saut sur box",
-      "de": "Boxsprünge",
-      "et": "Kastihüpped"
-    },
-    "tags": [
-      "tag_quads",
-      "tag_glutes",
-      "tag_calves",
-      "tag_bodyweight",
-      "tag_squat",
-      "tag_compound",
-      "tag_bilateral",
-      "tag_plyometrics"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand facing a sturdy box or platform, swing your arms back and dip into a shallow quarter-squat, then jump explosively onto the box and land softly with knees slightly bent before stepping down.",
-      "es": "Colócate frente a un cajón o plataforma estable, lleva los brazos atrás en una semiflexión ligera y salta explosivamente aterrizando suave con las rodillas semiflexionadas antes de bajar.",
-      "fr": "Face à une box stable, balancez les bras en arrière dans une légère flexion puis sautez de manière explosive et réceptionnez-vous souplement genoux fléchis avant de redescendre.",
-      "de": "Stelle dich vor eine stabile Box, hole mit den Armen in einer leichten Kniebeuge Schwung, springe explosiv auf die Box und lande weich mit leicht gebeugten Knien.",
-      "et": "Seisa stabiilse kasti või platvormi ette, vii käed kerges poolkükis taha ja hüppa plahvatuslikult kastile, maandudes pehmelt kergelt kõverdatud põlvedega enne alla astumist."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_plyometrics_broad_jump",
-    "name": {
-      "en": "Broad Jump",
-      "es": "Salto de longitud",
-      "fr": "Saut en longueur sans élan",
-      "de": "Standweitsprung",
-      "et": "Kaugushüpe paigalt"
-    },
-    "tags": [
-      "tag_glutes",
-      "tag_quads",
-      "tag_hamstrings",
-      "tag_bodyweight",
-      "tag_hinge",
-      "tag_compound",
-      "tag_bilateral",
-      "tag_plyometrics"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand with feet hip-width apart, hinge slightly and swing your arms back, then drive forward and upward to jump as far as possible, absorbing the landing with hips back and knees soft.",
-      "es": "Con los pies al ancho de las caderas, flexiona ligeramente y lleva los brazos atrás, luego impulsa hacia adelante para saltar lo más lejos posible y amortigua la caída.",
-      "fr": "Pieds largeur de hanches, fléchissez légèrement en reculant les bras puis bondissez vers l'avant le plus loin possible en amortissant la réception.",
-      "de": "Stehe hüftbreit, gehe leicht in die Vorlage und schwinge explosiv nach vorn, um möglichst weit zu springen; fange die Landung weich ab.",
-      "et": "Seisa puusade laiuselt, lasku kergesse painutusse ja vii käed taha, seejärel hüppa jõuliselt ette nii kaugele kui võimalik ning pehmenda maandumine."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": true },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_plyometrics_jump_rope",
-    "name": {
-      "en": "Jump Rope",
-      "es": "Comba",
-      "fr": "Corde à sauter",
-      "de": "Seilspringen",
-      "et": "Hüppenööriga hüppamine"
-    },
-    "tags": [
-      "tag_calves",
-      "tag_bodyweight",
-      "tag_cardio",
-      "tag_plyometrics",
-      "tag_endurance",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Turn the rope primarily with your wrists while keeping elbows close to your ribs, and bounce lightly on the balls of your feet with minimal ground contact time.",
-      "es": "Gira la cuerda principalmente con las muñecas manteniendo los codos cerca de las costillas y rebota suavemente sobre las puntas con poco contacto en el suelo.",
-      "fr": "Faites tourner la corde surtout avec les poignets coudes près du corps et rebondissez légèrement sur l'avant des pieds avec un contact bref.",
-      "de": "Drehe das Seil vor allem aus den Handgelenken mit engem Ellbogen und federe leicht auf den Fußballen mit kurzem Bodenkontakt.",
-      "et": "Keeruta nööri peamiselt randmetega hoides küünarnukid keha ligidal ja põrka kergelt päkkadel lühikese maandumisajaga."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_plyometrics_pogo_hops",
-    "name": {
-      "en": "Pogo Hops",
-      "es": "Rebotes en puntas",
-      "fr": "Rebonds chevilles",
-      "de": "Pogo-Sprünge",
-      "et": "Põrkehüpped päkkadel"
-    },
-    "tags": [
-      "tag_calves",
-      "tag_bodyweight",
-      "tag_plyometrics",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand tall with hands on your hips or at your sides and bounce rhythmically on the balls of your feet with stiff ankles and minimal knee bend to train reactive elasticity.",
-      "es": "De pie con las manos en la cadera o a los lados, rebota de forma rítmica sobre las puntas con los tobillos firmes y poca flexión de rodilla.",
-      "fr": "Debout mains sur les hanches, enchaînez des rebonds rythmés sur l'avant des pieds chevilles toniques et flexion minimale des genoux.",
-      "de": "Stehe aufrecht mit den Händen an der Hüfte und federe rhythmisch auf den Fußballen mit festen Sprunggelenken und minimaler Kniebeugung.",
-      "et": "Seisa sirgelt käed puusadel või külgedel ja tee rütmilisi hüppeid päkkadel jäiga hüppeliigese ning vähese põlvepainutusega."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_plyometrics_skater_jumps",
-    "name": {
-      "en": "Skater Jumps",
-      "es": "Saltos de patinador",
-      "fr": "Sauts du patineur",
-      "de": "Eisläufer-Sprünge",
-      "et": "Uisutaja külg- ja kaugushüpped"
-    },
-    "tags": [
-      "tag_glutes",
-      "tag_abductors",
-      "tag_quads",
-      "tag_bodyweight",
-      "tag_lunge",
-      "tag_compound",
-      "tag_unilateral",
-      "tag_plyometrics"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Bound laterally from one foot to the other while sweeping the opposite arm across your body, stick the landing softly with a braced core, and repeat side to side.",
-      "es": "Salta lateralmente de un pie al otro cruzando el brazo contrario, aterriza suave con el core firme y repite alternando lados.",
-      "fr": "Bondissez latéralement d'un pied sur l'autre en croisant le bras opposé, réceptionnez-vous souplement gainé puis enchaînez d'un côté à l'autre.",
-      "de": "Springe seitlich von einem Bein auf das andere, führe den Gegenarm kontrolliert mit, lande weich mit festem Rumpf und wechsle.",
-      "et": "Hüppa küljetsi ühelt jalalt teisele viies vastaskäe üle keha, maandu pehmelt pinges kerelihastega ja korda vaheldumisi."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_plyometrics_explosive_pushup",
-    "name": {
-      "en": "Explosive Push-Up",
-      "es": "Flexión explosiva",
-      "fr": "Pompe explosive",
-      "de": "Explosive Liegestütze",
-      "et": "Plahvatuslikud kätekõverdused"
-    },
-    "tags": [
-      "tag_chest",
-      "tag_front_delt",
-      "tag_triceps",
-      "tag_bodyweight",
-      "tag_horizontal_push",
-      "tag_compound",
-      "tag_bilateral",
-      "tag_plyometrics"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Lower your chest smoothly to the floor in a rigid plank, then press hard enough for your hands to leave the ground briefly and land softly with elbows slightly bent.",
-      "es": "Baja el pecho con control en plancha firme y empuja con fuerza para que las manos despeguen brevemente del suelo, aterrizando con los codos semiflexionados.",
-      "fr": "Descendez la poitrine en planche gainée puis poussez assez fort pour décoller brièvement les mains et réceptionnez-vous coudes souples.",
-      "de": "Senke die Brust in einer stabilen Plank ab und drücke so explosiv hoch, dass sich die Hände kurz lösen; fange die Landung weich ab.",
-      "et": "Langeta rind stabiilses plangus põranda lähedale ja suru nii jõuliselt üles, et käed tõusevad korraks maast lahti, maandudes pehmelt."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-    {
-    "id": "seed_flexibility_standing_hamstring_stretch",
-    "name": {
-      "en": "Standing Hamstring Stretch",
-      "es": "Estiramiento de isquiotibiales de pie",
-      "fr": "Étirement des ischio-jambiers debout",
-      "de": "Stehende Beinbeuger-Dehnung",
-      "et": "Tagareie venitus seistes"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand tall and place one heel on a low bench or step with a soft knee, hinge gently forward from the hips with a flat back until you feel a stretch, and hold.",
-      "es": "De pie, apoya un talón en un banco bajo o escalón con una ligera flexión de rodilla, inclínate desde la cadera con la espalda recta hasta notar el estiramiento y mantén.",
-      "fr": "Debout, posez un talon sur un banc bas ou une marche genou souple, penchez-vous doucement à partir des hanches dos plat jusqu'à l'étirement puis maintenez.",
-      "de": "Stelle eine Ferse auf eine niedrige Bank oder Stufe, beuge dich mit geradem Rücken sanft aus der Hüfte bis zur Dehnung vor und halte die Position.",
-      "et": "Seisa sirgelt ja aseta üks kand madalale pingile või astmele, kalluta puusast sirge seljaga õrnalt ette kuni tunned venitust ning hoia."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_flexibility_standing_quad_stretch",
-    "name": {
-      "en": "Standing Quad Stretch",
-      "es": "Estiramiento de cuádriceps de pie",
-      "fr": "Étirement des quadriceps debout",
-      "de": "Stehende Quadrizeps-Dehnung",
-      "et": "Nelipealihase venitus seistes"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Hold a wall or rack for balance, pull one foot toward your glutes while keeping knees close together and pelvis tucked, and hold without arching your lower back.",
-      "es": "Apóyate en una pared o soporte, lleva un pie hacia los glúteos manteniendo las rodillas juntas y la pelvis neutra, y aguanta sin arquear la zona lumbar.",
-      "fr": "Tenez-vous à un support, ramenez un pied vers les fessiers en gardant les genoux proches et le bassin neutre, puis maintenez sans cambrer.",
-      "de": "Stütze dich zur Balance ab, ziehe einen Fuß mit geschlossenen Knien zum Gesäß und halte die Spannung ohne ins Hohlkreuz zu fallen.",
-      "et": "Toeta tasakaalu hoidmiseks seinale, tõmba üks jalg tuhara suunas hoides põlved koos ja vaagen neutraalsena ning hoia alaselga nõgusaks laskmata."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_flexibility_doorway_chest_stretch",
-    "name": {
-      "en": "Doorway Chest Stretch",
-      "es": "Estiramiento de pecho en marco",
-      "fr": "Étirement des pectoraux à l'encadrement",
-      "de": "Türrahmen-Brustdehnung",
-      "et": "Rinna venitus ukseavas"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Place your forearms or hands against a doorway or rack frame at roughly shoulder height, step one foot forward to gently open the chest, and hold with relaxed shoulders.",
-      "es": "Apoya los antebrazos o las manos en el marco de una puerta o soporte a la altura de los hombros, da un paso adelante para abrir el pecho y mantén.",
-      "fr": "Placez les avant-bras ou les mains sur l'encadrement à hauteur d'épaules, avancez un pied pour ouvrir la poitrine puis maintenez épaules relâchées.",
-      "de": "Lege Unterarme oder Hände etwa auf Schulterhöhe am Türrahmen an, gehe mit einem Fuß vor zur sanften Brustöffnung und halte die Position.",
-      "et": "Toeta käsivarred või peopesad umbes õla kõrgusel uksepiidale või püstikule, astu üks jalg ette rinna avamiseks ja hoia lõdvestunud õlgadega."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_flexibility_childs_pose",
-    "name": {
-      "en": "Child's Pose",
-      "es": "Postura del niño",
-      "fr": "Posture de l'enfant",
-      "de": "Kindhaltung",
-      "et": "Lapse asend"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Kneel and sit your hips back toward your heels while reaching your arms forward on the floor, letting your chest and shoulders sink gently into the stretch.",
-      "es": "De rodillas, lleva la cadera hacia los talones mientras extiendes los brazos al frente en el suelo, dejando que pecho y hombros se relajen.",
-      "fr": "À genoux, reculez le bassin vers les talons en tendant les bras loin devant au sol pour étirer le dos et les épaules.",
-      "de": "Setze dich auf die Fersen und strecke die Arme nach vorn auf den Boden, damit Rücken und Schultern sanft nachgeben können.",
-      "et": "Istu põlvedel tuharatega kandade suunas ja siruta käed ette põrandale, lastes seljal ning õlgadel rahulikult venida."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_flexibility_figure_four_stretch",
-    "name": {
-      "en": "Figure-Four Stretch",
-      "es": "Estiramiento en cuatro",
-      "fr": "Étirement en quatre",
-      "de": "Figure-Four-Dehnung",
-      "et": "Tuharavenitus selili (number 4)"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Lie on your back with knees bent, cross one ankle over the opposite thigh, gently draw the supporting leg toward your chest until the outer hip stretches, and hold.",
-      "es": "Túmbate boca arriba con las rodillas flexionadas, cruza un tobillo sobre el muslo contrario, acerca suavemente la pierna de apoyo al pecho y mantén.",
-      "fr": "Allongé sur le dos genoux fléchis, posez une cheville sur la cuisse opposée, ramenez doucement la jambe d'appui vers la poitrine puis maintenez.",
-      "de": "Lege dich auf den Rücken, kreuze einen Knöchel über den anderen Oberschenkel, ziehe das Standbein sanft zur Brust für die Hüftdehnung und halte.",
-      "et": "Lama selili kõverdatud põlvedega, rista üks pahkluu teise reie peale, tõmba tugijalg õrnalt rinna poole tuhara venituseks ja hoia."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_flexibility_calf_wall_stretch",
-    "name": {
-      "en": "Wall Calf Stretch",
-      "es": "Estiramiento de gemelos en pared",
-      "fr": "Étirement des mollets au mur",
-      "de": "Wadendehnung an der Wand",
-      "et": "Sääre venitus vastu seina"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_flexibility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Place hands against a wall in a staggered stance with the back heel pressed flat, keep the knee straight for the upper calf or slightly bent for the lower calf, and hold.",
-      "es": "Apoya las manos en la pared en zancada con el talón trasero firme en el suelo, mantén la rodilla recta o ligeramente flexionada y aguanta.",
-      "fr": "Mains contre le mur en fente talon arrière au sol, gardez la jambe tendue ou légèrement fléchie pour cibler le mollet puis maintenez.",
-      "de": "Stütze die Hände im Ausfallschritt an der Wand ab, halte die hintere Ferse am Boden und variiere leicht den Kniewinkel für die Dehnung.",
-      "et": "Toeta käed väljaastes vastu seina tagumine kand maas, hoia põlv sirge ülemise sääreosa või kergelt kõverdatud alumise osa venitamiseks ja hoia."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": false },
-      "time": { "enabled": true },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-    {
-    "id": "seed_mobility_cat_cow",
-    "name": {
-      "en": "Cat-Cow",
-      "es": "Gato-vaca",
-      "fr": "Chat-vache",
-      "de": "Katze-Kuh",
-      "et": "Kass-lehm"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_mobility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Start on hands and knees with wrists under shoulders and knees under hips, then alternate smoothly between rounding your spine up and gently arching your chest forward.",
-      "es": "Comienza a cuatro patas con las muñecas bajo los hombros y las rodillas bajo las caderas, y alterna con suavidad entre redondear la espalda y arquear ligeramente el pecho.",
-      "fr": "À quatre pattes poignets sous les épaules et genoux sous les hanches, alternez doucement entre l'arrondi du dos et une légère extension du buste.",
-      "de": "Starte im Vierfüßlerstand mit Handgelenken unter den Schultern und wechsle ruhig zwischen Rundrücken und sanftem Aufrichten der Brust.",
-      "et": "Alusta neljakäpukil randmed õlgade all ja põlved puusade all ning vaheta sujuvalt selja ümardamist ja rindkere kerget sirutamist."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_thread_the_needle",
-    "name": {
-      "en": "Thread the Needle",
-      "es": "Enhebrar la aguja",
-      "fr": "Rotation thoracique au sol",
-      "de": "Thread the Needle",
-      "et": "Nõela silma ajamine"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_rotation",
-      "tag_mobility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "From hands and knees, reach one arm underneath your chest and across to rotate your upper back, pause briefly, and return before switching sides.",
-      "es": "Desde cuatro patas, pasa un brazo por debajo del pecho para rotar la espalda alta, haz una breve pausa y vuelve antes de cambiar de lado.",
-      "fr": "À quatre pattes, glissez un bras sous le buste pour pivoter le haut du dos, marquez une courte pause puis revenez avant de changer de côté.",
-      "de": "Führe im Vierfüßlerstand einen Arm unter dem Brustkorb hindurch zur Rotation der Brustwirbelsäule, halte kurz und wechsle die Seite.",
-      "et": "Neljakäpukil vii üks käsi rindkere alt läbi ülaselja pööramiseks, tee lühike paus ja too tagasi enne poole vahetamist."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_leg_swings",
-    "name": {
-      "en": "Leg Swings",
-      "es": "Balanceo de piernas",
-      "fr": "Balancements de jambes",
-      "de": "Beinschwünge",
-      "et": "Jalgade hoovõtud"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_mobility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Hold a wall or rack for balance, brace your trunk, and swing one leg smoothly forward and back—or side to side—within a comfortable range.",
-      "es": "Apóyate en una pared o soporte para equilibrarte, mantén el torso estable y balancea una pierna adelante y atrás —o de lado— sin forzar.",
-      "fr": "Tenez-vous à un support pour l'équilibre, gainez et balancez une jambe d'avant en arrière — ou latéralement — dans une amplitude confortable.",
-      "de": "Stütze dich zur Balance ab, halte den Rumpf stabil und schwinge ein Bein locker vor und zurück oder seitlich im schmerzfreien Bereich.",
-      "et": "Toeta tasakaalu hoidmiseks seinale või püstikule, hoia kere stabiilsena ja kiiguta üht jalga sujuvalt ette-taha või küljele."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_hip_circles",
-    "name": {
-      "en": "Hip Circles",
-      "es": "Círculos de cadera",
-      "fr": "Cercles de hanches",
-      "de": "Hüftkreisen",
-      "et": "Puusaringid"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_rotation",
-      "tag_mobility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand tall with hands on your hips or support yourself lightly, and draw smooth, controlled circles with your hips in both directions.",
-      "es": "De pie con las manos en la cadera o un apoyo ligero, dibuja círculos amplios y controlados en ambas direcciones.",
-      "fr": "Debout mains sur les hanches ou en léger appui, effectuez des cercles amples et contrôlés dans les deux sens.",
-      "de": "Stehe aufrecht mit den Händen an der Hüfte und kreise das Becken ruhig und kontrolliert in beide Richtungen.",
-      "et": "Seisa sirgelt käed puusadel või kerge toega ja tee puusadega sujuvaid, kontrollitud ringe mõlemas suunas."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_arm_circles",
-    "name": {
-      "en": "Arm Circles",
-      "es": "Círculos con los brazos",
-      "fr": "Cercles de bras",
-      "de": "Armkreisen",
-      "et": "Käteringid"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_mobility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Stand tall with arms extended out to the sides, make steady circles forward and backward without shrugging your neck, and gradually adjust radius.",
-      "es": "De pie con los brazos extendidos a los lados, haz círculos constantes hacia adelante y atrás sin elevar los hombros.",
-      "fr": "Debout bras tendus sur les côtés, enchaînez des cercles réguliers vers l'avant puis l'arrière sans hausser les épaules.",
-      "de": "Stehe aufrecht mit seitlich gestreckten Armen und mache gleichmäßige Kreise vor- und rückwärts ohne die Schultern hochzuziehen.",
-      "et": "Seisa sirgelt käed külgedel sirutatult ja tee ühtlaseid ringe ette ning taha õlgu kehitamata."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_wrist_circles",
-    "name": {
-      "en": "Wrist Circles",
-      "es": "Círculos de muñeca",
-      "fr": "Cercles de poignets",
-      "de": "Handgelenkkreisen",
-      "et": "Randmeringid"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_rotation",
-      "tag_mobility",
-      "tag_bilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Clasp your hands or hold forearms steady and rotate both wrists smoothly in full circles in each direction to warm up the joints.",
-      "es": "Entrelaza los dedos o estabiliza los antebrazos y gira ambas muñecas en círculos completos hacia ambos lados.",
-      "fr": "Mains jointes ou avant-bras stables, faites pivoter les poignets en cercles complets dans les deux sens.",
-      "de": "Führe beide Handgelenke in gleichmäßigen Kreisen in beide Richtungen, um sie vor dem Training zu mobilisieren.",
-      "et": "Hoia käed koos või küünarvarred paigal ja tee randmetega sujuvaid täisringe mõlemas suunas."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_ankle_circles",
-    "name": {
-      "en": "Ankle Circles",
-      "es": "Círculos de tobillo",
-      "fr": "Cercles de chevilles",
-      "de": "Fußgelenkkreisen",
-      "et": "Hüppeliigeseringid"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_rotation",
-      "tag_mobility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Sit or balance with one foot slightly lifted, rotate the ankle slowly through its full range in both directions, then switch feet.",
-      "es": "Sentado o con equilibrio con un pie elevado, gira el tobillo lentamente en todo su rango hacia ambos lados y cambia de pie.",
-      "fr": "Assis ou en équilibre un pied décollé, faites pivoter la cheville lentement dans toute l'amplitude puis changez de côté.",
-      "de": "Kreise das leicht abgehobene Fußgelenk langsam über den vollen Bewegungsradius in beide Richtungen und wechsle dann.",
-      "et": "Istu või hoia tasakaalu üks jalg kergelt tõstetud, tee pahkluuga aeglaseid täisringe mõlemas suunas ja vaheta jalga."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_mobility_ankle_rocks",
-    "name": {
-      "en": "Ankle Rocks",
-      "es": "Movilidad de tobillo a la pared",
-      "fr": "Mobilité de cheville genou au mur",
-      "de": "Knee-to-Wall Ankle Rocks",
-      "et": "Hüppeliigese liikuvus (põlv vastu seina)"
-    },
-    "tags": [
-      "tag_bodyweight",
-      "tag_mobility",
-      "tag_unilateral"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "In a half-kneeling stance facing a wall, drive your front knee forward over your toes while keeping your heel planted, then return smoothly.",
-      "es": "En zancada baja frente a una pared, lleva la rodilla delantera sobre la punta del pie sin levantar el talón y vuelve con control.",
-      "fr": "En fente basse face à un mur, avancez le genou au-dessus des orteils en gardant le talon au sol puis revenez.",
-      "de": "Schiebe im Ausfallschritt vor einer Wand das vordere Knie über die Zehen ohne die Ferse abzuheben und gehe zurück.",
-      "et": "Madalas väljaastes näoga seina poole vii eesmine põlv varvastest ette kanna maas hoides ja liigu sujuvalt tagasi."
-    },
-    "media": [],
-    "metrics": {
-      "weight": { "enabled": false },
-      "reps": { "enabled": true },
-      "time": { "enabled": false },
-      "distance": { "enabled": false },
-      "rir": { "enabled": false },
-      "bodyweight": { "enabled": false, "factor": 1.0 }
-    },
-    "photos": []
-  },
-    {
-  "id": "seed_shoulders_upright_row_bb",
-  "name": {
-    "en": "Upright Row",
-    "es": "Remo al cuello",
-    "fr": "Tirage menton",
-    "de": "Aufrechtes Rudern",
-    "et": "Tõmbed lõua alla"
-  },
-  "tags": [
-    "tag_side_delt",
-    "tag_front_delt",
-    "tag_back",
-    "tag_barbell",
-    "tag_vertical_pull",
-    "tag_compound",
-    "tag_bilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Stand tall holding a barbell with an overhand grip slightly narrower than shoulder-width, pull the bar smoothly up along your torso toward chest or collarbone height leading with your elbows, and lower under control.",
-    "es": "De pie sosteniendo la barra en agarre prono ligeramente más estrecho que los hombros, sube la barra pegada al torso hacia el pecho o clavículas guiando con los codos y baja con control.",
-    "fr": "Debout barre en pronation légèrement plus étroit que les épaules, remontez la barre près du buste jusqu'à hauteur de poitrine ou clavicules en guidant par les coudes puis redescendez avec contrôle.",
-    "de": "Stehe aufrecht mit der Langhantel im Obergriff etwas schmaler als schulterbreit, ziehe sie eng am Körper Richtung Brust oder Schlüsselbein (Ellbogen führen) und senke sie kontrolliert ab.",
-    "et": "Seisa sirgelt hoides kangi pealthaardega õlgadest veidi kitsamalt, tõmba kang keha lähedalt rinna või rangluu kõrgusele küünarnukke ees hoides ja langeta kontrollitult."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": true
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": false,
-      "factor": 1.0
-    }
-  },
-  "photos": []
-},
-    {
-  "id": "seed_chest_pullover_db",
-  "name": {
-    "en": "Dumbbell Pullover",
-    "es": "Pullover con mancuerna",
-    "fr": "Pull-over aux haltères",
-    "de": "Kurzhantel-Überzüge",
-    "et": "Hantli tõmbed pea tagant"
-  },
-  "tags": [
-    "tag_chest",
-    "tag_back",
-    "tag_dumbbell",
-    "tag_isolation",
-    "tag_bilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Lie perpendicular across a bench with upper back supported and hips lowered, hold a dumbbell with both hands above your chest with a slight elbow bend, lower it in an arc behind your head for a deep stretch, and pull it back over your chest.",
-    "es": "Apoya la espalda alta perpendicularmente sobre un banco con la cadera baja, sujeta una mancuerna a dos manos sobre el pecho con ligera flexión de codos, llévala en arco detrás de la cabeza y regresa al pecho.",
-    "fr": "En appui perpendiculaire sur un banc haut du dos calé et bassin bas, tenez un haltère à deux mains au-dessus de la poitrine coudes souples, descendez-le en arc derrière la tête puis ramenez-le.",
-    "de": "Liege quer mit dem oberen Rücken auf einer Bank und abgesenkter Hüfte, halte eine Kurzhantel mit beiden Händen über der Brust, führe sie in einem Bogen hinter den Kopf und ziehe sie kontrolliert zurück.",
-    "et": "Toeta ülaselg risti pingile ja langeta puusad, hoia hantlit kahe käega rindkere kohal kergelt kõverdatud küünarnukkidega, langeta see kaares pea taha venitusse ning tõmba tagasi rindkere kohale."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": true
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": false,
-      "factor": 1.0
-    }
-  },
-  "photos": []
-},
-    {
-  "id": "seed_adductors_cable_hip_adduction",
-  "name": {
-    "en": "Cable Hip Adduction",
-    "es": "Aducción de cadera en polea",
-    "fr": "Adduction de hanches à la poulie",
-    "de": "Kabelzug-Hüftadduktion",
-    "et": "Puusa lähendamine plokil"
-  },
-  "tags": [
-    "tag_adductors",
-    "tag_cable",
-    "tag_isolation",
-    "tag_unilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Attach an ankle cuff to a low cable pulley, stand sideways with the cuffed leg closest to the machine, pull your working leg across in front of your standing leg to squeeze the inner thigh, and return with control.",
-    "es": "Coloca una tobillera en la polea baja, ponte de lado con la pierna atada más cerca de la máquina, cruza la pierna por delante de la de apoyo para contraer el muslo interno y vuelve con control.",
-    "fr": "Fixez une sangle à une poulie basse, placez-vous de profil jambe sanglée côté machine, ramenez la jambe devant la jambe d'appui pour contracter l'intérieur de la cuisse puis revenez avec contrôle.",
-    "de": "Befestige eine Manschette am unteren Kabelzug, stelle dich seitlich mit dem befestigten Bein zur Maschine, führe es kontrolliert vor dem Standbein vorbei um den inneren Oberschenkel anzuspannen und führe es langsam zurück.",
-    "et": "Kinnita pahkluumansett alumise ploki külge, seisa küljega nii, et kinnitatud jalg on masina pool, tõmba jalg tugijala eest risti reie sisekülje pingutamiseks ja lase kontrollitult tagasi."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": true
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": false,
-      "factor": 1.0
-    }
-  },
-  "photos": []
-},
-    {
-    "id": "seed_core_situp",
-    "name": {
-      "en": "Sit-Up",
-      "es": "Abdominales completos",
-      "fr": "Sit-up",
-      "de": "Sit-Ups",
-      "et": "Istessetõusud"
-    },
-    "tags": [
-      "tag_core",
-      "tag_bodyweight",
-      "tag_isolation",
-      "tag_bilateral",
-      "tag_weightlifting"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Lie on your back with knees bent and feet anchored or flat, brace your core and curl your torso all the way up toward your thighs, then lower back down under control.",
-      "es": "Túmbate boca arriba con las rodillas flexionadas y los pies apoyados, activa el core y sube el torso hasta acercarlo a los muslos, luego baja con control.",
-      "fr": "Allongez-vous sur le dos genoux fléchis et pieds posés, gainez et relevez le buste jusqu'aux cuisses puis redescendez avec contrôle.",
-      "de": "Lege dich auf den Rücken mit aufgestellten Knien, spanne den Rumpf an, richte den Oberkörper bis zu den Oberschenkeln auf und senke ihn kontrolliert ab.",
-      "et": "Lama selili kõverdatud põlvedega ja jalataldadega maas, pingesta kerelihased ning tõsta ülakeha reiteni, seejärel langeta kontrollitult tagasi."
-    },
-    "media": [],
-    "metrics": {
-      "weight": {
-        "enabled": false
-      },
-      "reps": {
-        "enabled": true
-      },
-      "time": {
-        "enabled": false
-      },
-      "distance": {
-        "enabled": false
-      },
-      "rir": {
-        "enabled": false
-      },
-      "bodyweight": {
-        "enabled": false,
-        "factor": 0.5
-      }
-    },
-    "photos": []
-  },
-  {
-    "id": "seed_core_crunch",
-    "name": {
-      "en": "Crunch",
-      "es": "Crunch abdominal",
-      "fr": "Crunch",
-      "de": "Crunches",
-      "et": "Keretõsted selili"
-    },
-    "tags": [
-      "tag_core",
-      "tag_bodyweight",
-      "tag_isolation",
-      "tag_bilateral",
-      "tag_weightlifting"
-    ],
-    "variants": [],
-    "variantNameMaps": {},
-    "description": {
-      "en": "Lie on your back with knees bent and hands lightly beside your head or across your chest, curl your shoulders off the floor to contract the abs while keeping hips planted, and lower slowly.",
-      "es": "Túmbate boca arriba con las rodillas flexionadas y las manos junto a la cabeza o al pecho, despega los hombros del suelo para contraer el abdomen y baja despacio.",
-      "fr": "Allongez-vous sur le dos genoux fléchis et mains près de la tête ou sur la poitrine, décollez les épaules pour contracter les abdominaux puis redescendez lentement.",
-      "de": "Lege dich auf den Rücken mit aufgestellten Knien und den Händen leicht am Kopf oder auf der Brust, hebe die Schultern an um den Bauch anzuspannen und senke sie langsam ab.",
-      "et": "Lama selili kõverdatud põlvedega ja käed kergelt pea kõrval või rinnal, tõsta abaluud põrandalt kõhulihaste pingutamiseks ning langeta aeglaselt."
-    },
-    "media": [],
-    "metrics": {
-      "weight": {
-        "enabled": false
-      },
-      "reps": {
-        "enabled": true
-      },
-      "time": {
-        "enabled": false
-      },
-      "distance": {
-        "enabled": false
-      },
-      "rir": {
-        "enabled": false
-      },
-      "bodyweight": {
-        "enabled": false,
-        "factor": 0.35
-      }
-    },
-    "photos": []
-  },
-    {
-  "id": "seed_core_lying_floor_leg_raise",
-  "name": {
-    "en": "Lying Floor Leg Raise",
-    "es": "Elevación de piernas tumbado",
-    "fr": "Relevé de jambes allongé",
-    "de": "Beinheben liegend",
-    "et": "Jalgade tõsted selili"
-  },
-  "tags": [
-    "tag_core",
-    "tag_bodyweight",
-    "tag_isolation",
-    "tag_bilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Lie flat on your back with legs extended and hands tucked under your glutes or at your sides, press your lower back into the floor, raise your legs smoothly to roughly vertical, and lower under control without arching.",
-    "es": "Túmbate boca arriba con las piernas extendidas y las manos bajo los glúteos o a los lados, pega la zona lumbar al suelo, sube las piernas hasta casi la vertical y baja con control sin arquear.",
-    "fr": "Allongez-vous sur le dos jambes tendues et mains sous les fessiers ou le long du corps, plaquez les lombaires au sol, montez les jambes presque à la verticale puis redescendez sans cambrer.",
-    "de": "Lege dich flach auf den Rücken mit gestreckten Beinen, drücke den unteren Rücken auf den Boden, hebe die Beine kontrolliert fast senkrecht an und senke sie ohne Hohlkreuz ab.",
-    "et": "Lama selili sirgete jalgadega ja käed tuharate all või külgedel, suru alaselg vastu põrandat, tõsta jalad sujuvalt peaaegu püstiasendisse ning langeta kontrollitult selga nõgusaks laskmata."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": false
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": false,
-      "factor": 0.5
-    }
-  },
-  "photos": []
-},
-    {
-  "id": "seed_abductors_cable_hip_abduction",
-  "name": {
-    "en": "Cable Hip Abduction",
-    "es": "Abducción de cadera en polea",
-    "fr": "Abduction de hanches à la poulie",
-    "de": "Kabelzug-Hüftabduktion",
-    "et": "Puusa eemaldamine plokil"
-  },
-  "tags": [
-    "tag_abductors",
-    "tag_glutes",
-    "tag_cable",
-    "tag_isolation",
-    "tag_unilateral",
-    "tag_weightlifting"
-  ],
-  "variants": [],
-  "variantNameMaps": {},
-  "description": {
-    "en": "Attach an ankle cuff to a low cable pulley, stand tall holding the frame for balance, sweep your working leg out to the side to contract the outer glutes and abductors, and lower with control.",
-    "es": "Coloca una tobillera en la polea baja, mantente erguido sujetando el soporte para equilibrarte, abre la pierna hacia el lado para contraer glúteos externos y abductores, y baja con control.",
-    "fr": "Fixez une sangle à une poulie basse, tenez-vous droit en appui pour l'équilibre, levez la jambe sur le côté pour contracter les fessiers externes et abducteurs, puis redescendez avec contrôle.",
-    "de": "Befestige eine Manschette am unteren Kabelzug, halte dich zur Stabilisierung am Rahmen fest, führe das Bein kontrolliert zur Seite ab und senke es langsam zurück.",
-    "et": "Kinnita pahkluumansett alumise ploki külge, seisa sirgelt toestudes tasakaaluks, vii tugijalg küljele tuhara väliskülje ja eemaldajate pingutamiseks ning langeta kontrollitult."
-  },
-  "media": [],
-  "metrics": {
-    "weight": {
-      "enabled": true
-    },
-    "reps": {
-      "enabled": true
-    },
-    "time": {
-      "enabled": false
-    },
-    "distance": {
-      "enabled": false
-    },
-    "rir": {
-      "enabled": false
-    },
-    "bodyweight": {
-      "enabled": false,
-      "factor": 1.0
-    }
-  },
-  "photos": []
-},
     {
       "id": "seed_core_ab_wheel",
       "name": {
@@ -1199,6 +65,148 @@
         "bodyweight": {
           "enabled": true,
           "factor": 0.65
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_mobility_ankle_circles",
+      "name": {
+        "en": "Ankle Circles",
+        "es": "Círculos de tobillo",
+        "fr": "Cercles de chevilles",
+        "de": "Fußgelenkkreisen",
+        "et": "Hüppeliigeseringid"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_rotation",
+        "tag_mobility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Sit or balance with one foot slightly lifted, rotate the ankle slowly through its full range in both directions, then switch feet.",
+        "es": "Sentado o con equilibrio con un pie elevado, gira el tobillo lentamente en todo su rango hacia ambos lados y cambia de pie.",
+        "fr": "Assis ou en équilibre un pied décollé, faites pivoter la cheville lentement dans toute l'amplitude puis changez de côté.",
+        "de": "Kreise das leicht abgehobene Fußgelenk langsam über den vollen Bewegungsradius in beide Richtungen und wechsle dann.",
+        "et": "Istu või hoia tasakaalu üks jalg kergelt tõstetud, tee pahkluuga aeglaseid täisringe mõlemas suunas ja vaheta jalga."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_mobility_ankle_rocks",
+      "name": {
+        "en": "Ankle Rocks",
+        "es": "Movilidad de tobillo a la pared",
+        "fr": "Mobilité de cheville genou au mur",
+        "de": "Knee-to-Wall Ankle Rocks",
+        "et": "Hüppeliigese liikuvus (põlv vastu seina)"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_mobility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "In a half-kneeling stance facing a wall, drive your front knee forward over your toes while keeping your heel planted, then return smoothly.",
+        "es": "En zancada baja frente a una pared, lleva la rodilla delantera sobre la punta del pie sin levantar el talón y vuelve con control.",
+        "fr": "En fente basse face à un mur, avancez le genou au-dessus des orteils en gardant le talon au sol puis revenez.",
+        "de": "Schiebe im Ausfallschritt vor einer Wand das vordere Knie über die Zehen ohne die Ferse abzuheben und gehe zurück.",
+        "et": "Madalas väljaastes näoga seina poole vii eesmine põlv varvastest ette kanna maas hoides ja liigu sujuvalt tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_mobility_arm_circles",
+      "name": {
+        "en": "Arm Circles",
+        "es": "Círculos con los brazos",
+        "fr": "Cercles de bras",
+        "de": "Armkreisen",
+        "et": "Käteringid"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_mobility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall with arms extended out to the sides, make steady circles forward and backward without shrugging your neck, and gradually adjust radius.",
+        "es": "De pie con los brazos extendidos a los lados, haz círculos constantes hacia adelante y atrás sin elevar los hombros.",
+        "fr": "Debout bras tendus sur les côtés, enchaînez des cercles réguliers vers l'avant puis l'arrière sans hausser les épaules.",
+        "de": "Stehe aufrecht mit seitlich gestreckten Armen und mache gleichmäßige Kreise vor- und rückwärts ohne die Schultern hochzuziehen.",
+        "et": "Seisa sirgelt käed külgedel sirutatult ja tee ühtlaseid ringe ette ning taha õlgu kehitamata."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -1562,6 +570,110 @@
       "photos": []
     },
     {
+      "id": "seed_plyometrics_box_jump",
+      "name": {
+        "en": "Box Jump",
+        "es": "Salto al cajón",
+        "fr": "Saut sur box",
+        "de": "Boxsprünge",
+        "et": "Kastihüpped"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_calves",
+        "tag_bodyweight",
+        "tag_squat",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand facing a sturdy box or platform, swing your arms back and dip into a shallow quarter-squat, then jump explosively onto the box and land softly with knees slightly bent before stepping down.",
+        "es": "Colócate frente a un cajón o plataforma estable, lleva los brazos atrás en una semiflexión ligera y salta explosivamente aterrizando suave con las rodillas semiflexionadas antes de bajar.",
+        "fr": "Face à une box stable, balancez les bras en arrière dans une légère flexion puis sautez de manière explosive et réceptionnez-vous souplement genoux fléchis avant de redescendre.",
+        "de": "Stelle dich vor eine stabile Box, hole mit den Armen in einer leichten Kniebeuge Schwung, springe explosiv auf die Box und lande weich mit leicht gebeugten Knien.",
+        "et": "Seisa stabiilse kasti või platvormi ette, vii käed kerges poolkükis taha ja hüppa plahvatuslikult kastile, maandudes pehmelt kergelt kõverdatud põlvedega enne alla astumist."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_plyometrics_broad_jump",
+      "name": {
+        "en": "Broad Jump",
+        "es": "Salto de longitud",
+        "fr": "Saut en longueur sans élan",
+        "de": "Standweitsprung",
+        "et": "Kaugushüpe paigalt"
+      },
+      "tags": [
+        "tag_glutes",
+        "tag_quads",
+        "tag_hamstrings",
+        "tag_bodyweight",
+        "tag_hinge",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand with feet hip-width apart, hinge slightly and swing your arms back, then drive forward and upward to jump as far as possible, absorbing the landing with hips back and knees soft.",
+        "es": "Con los pies al ancho de las caderas, flexiona ligeramente y lleva los brazos atrás, luego impulsa hacia adelante para saltar lo más lejos posible y amortigua la caída.",
+        "fr": "Pieds largeur de hanches, fléchissez légèrement en reculant les bras puis bondissez vers l'avant le plus loin possible en amortissant la réception.",
+        "de": "Stehe hüftbreit, gehe leicht in die Vorlage und schwinge explosiv nach vorn, um möglichst weit zu springen; fange die Landung weich ab.",
+        "et": "Seisa puusade laiuselt, lasku kergesse painutusse ja vii käed taha, seejärel hüppa jõuliselt ette nii kaugele kui võimalik ning pehmenda maandumine."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "user_1797716001006",
       "name": {
         "en": "Bulgarian Split Squat",
@@ -1813,6 +925,105 @@
       "photos": []
     },
     {
+      "id": "seed_abductors_cable_hip_abduction",
+      "name": {
+        "en": "Cable Hip Abduction",
+        "es": "Abducción de cadera en polea",
+        "fr": "Abduction de hanches à la poulie",
+        "de": "Kabelzug-Hüftabduktion",
+        "et": "Puusa eemaldamine plokil"
+      },
+      "tags": [
+        "tag_abductors",
+        "tag_glutes",
+        "tag_cable",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Attach an ankle cuff to a low cable pulley, stand tall holding the frame for balance, sweep your working leg out to the side to contract the outer glutes and abductors, and lower with control.",
+        "es": "Coloca una tobillera en la polea baja, mantente erguido sujetando el soporte para equilibrarte, abre la pierna hacia el lado para contraer glúteos externos y abductores, y baja con control.",
+        "fr": "Fixez une sangle à une poulie basse, tenez-vous droit en appui pour l'équilibre, levez la jambe sur le côté pour contracter les fessiers externes et abducteurs, puis redescendez avec contrôle.",
+        "de": "Befestige eine Manschette am unteren Kabelzug, halte dich zur Stabilisierung am Rahmen fest, führe das Bein kontrolliert zur Seite ab und senke es langsam zurück.",
+        "et": "Kinnita pahkluumansett alumise ploki külge, seisa sirgelt toestudes tasakaaluks, vii tugijalg küljele tuhara väliskülje ja eemaldajate pingutamiseks ning langeta kontrollitult."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_adductors_cable_hip_adduction",
+      "name": {
+        "en": "Cable Hip Adduction",
+        "es": "Aducción de cadera en polea",
+        "fr": "Adduction de hanches à la poulie",
+        "de": "Kabelzug-Hüftadduktion",
+        "et": "Puusa lähendamine plokil"
+      },
+      "tags": [
+        "tag_adductors",
+        "tag_cable",
+        "tag_isolation",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Attach an ankle cuff to a low cable pulley, stand sideways with the cuffed leg closest to the machine, pull your working leg across in front of your standing leg to squeeze the inner thigh, and return with control.",
+        "es": "Coloca una tobillera en la polea baja, ponte de lado con la pierna atada más cerca de la máquina, cruza la pierna por delante de la de apoyo para contraer el muslo interno y vuelve con control.",
+        "fr": "Fixez une sangle à une poulie basse, placez-vous de profil jambe sanglée côté machine, ramenez la jambe devant la jambe d'appui pour contracter l'intérieur de la cuisse puis revenez avec contrôle.",
+        "de": "Befestige eine Manschette am unteren Kabelzug, stelle dich seitlich mit dem befestigten Bein zur Maschine, führe es kontrolliert vor dem Standbein vorbei um den inneren Oberschenkel anzuspannen und führe es langsam zurück.",
+        "et": "Kinnita pahkluumansett alumise ploki külge, seisa küljega nii, et kinnitatud jalg on masina pool, tõmba jalg tugijala eest risti reie sisekülje pingutamiseks ja lase kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_shoulders_lateral_raise_cable",
       "name": {
         "en": "Cable Lateral Raise",
@@ -1948,6 +1159,100 @@
         },
         "time": {
           "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_mobility_cat_cow",
+      "name": {
+        "en": "Cat-Cow",
+        "es": "Gato-vaca",
+        "fr": "Chat-vache",
+        "de": "Katze-Kuh",
+        "et": "Kass-lehm"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_mobility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Start on hands and knees with wrists under shoulders and knees under hips, then alternate smoothly between rounding your spine up and gently arching your chest forward.",
+        "es": "Comienza a cuatro patas con las muñecas bajo los hombros y las rodillas bajo las caderas, y alterna con suavidad entre redondear la espalda y arquear ligeramente el pecho.",
+        "fr": "À quatre pattes poignets sous les épaules et genoux sous les hanches, alternez doucement entre l'arrondi du dos et une légère extension du buste.",
+        "de": "Starte im Vierfüßlerstand mit Handgelenken unter den Schultern und wechsle ruhig zwischen Rundrücken und sanftem Aufrichten der Brust.",
+        "et": "Alusta neljakäpukil randmed õlgade all ja põlved puusade all ning vaheta sujuvalt selja ümardamist ja rindkere kerget sirutamist."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_flexibility_childs_pose",
+      "name": {
+        "en": "Child's Pose",
+        "es": "Postura del niño",
+        "fr": "Posture de l'enfant",
+        "de": "Kindhaltung",
+        "et": "Lapse asend"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Kneel and sit your hips back toward your heels while reaching your arms forward on the floor, letting your chest and shoulders sink gently into the stretch.",
+        "es": "De rodillas, lleva la cadera hacia los talones mientras extiendes los brazos al frente en el suelo, dejando que pecho y hombros se relajen.",
+        "fr": "À genoux, reculez le bassin vers les talons en tendant les bras loin devant au sol pour étirer le dos et les épaules.",
+        "de": "Setze dich auf die Fersen und strecke die Arme nach vorn auf den Boden, damit Rücken und Schultern sanft nachgeben können.",
+        "et": "Istu põlvedel tuharatega kandade suunas ja siruta käed ette põrandale, lastes seljal ning õlgadel rahulikult venida."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
         },
         "distance": {
           "enabled": false
@@ -2112,6 +1417,55 @@
         "bodyweight": {
           "enabled": false,
           "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_core_crunch",
+      "name": {
+        "en": "Crunch",
+        "es": "Crunch abdominal",
+        "fr": "Crunch",
+        "de": "Crunches",
+        "et": "Keretõsted selili"
+      },
+      "tags": [
+        "tag_core",
+        "tag_bodyweight",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lie on your back with knees bent and hands lightly beside your head or across your chest, curl your shoulders off the floor to contract the abs while keeping hips planted, and lower slowly.",
+        "es": "Túmbate boca arriba con las rodillas flexionadas y las manos junto a la cabeza o al pecho, despega los hombros del suelo para contraer el abdomen y baja despacio.",
+        "fr": "Allongez-vous sur le dos genoux fléchis et mains près de la tête ou sur la poitrine, décollez les épaules pour contracter les abdominaux puis redescendez lentement.",
+        "de": "Lege dich auf den Rücken mit aufgestellten Knien und den Händen leicht am Kopf oder auf der Brust, hebe die Schultern an um den Bauch anzuspannen und senke sie langsam ab.",
+        "et": "Lama selili kõverdatud põlvedega ja käed kergelt pea kõrval või rinnal, tõsta abaluud põrandalt kõhulihaste pingutamiseks ning langeta aeglaselt."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 0.35
         }
       },
       "photos": []
@@ -2477,6 +1831,53 @@
       "photos": []
     },
     {
+      "id": "seed_flexibility_doorway_chest_stretch",
+      "name": {
+        "en": "Doorway Chest Stretch",
+        "es": "Estiramiento de pecho en marco",
+        "fr": "Étirement des pectoraux à l'encadrement",
+        "de": "Türrahmen-Brustdehnung",
+        "et": "Rinna venitus ukseavas"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Place your forearms or hands against a doorway or rack frame at roughly shoulder height, step one foot forward to gently open the chest, and hold with relaxed shoulders.",
+        "es": "Apoya los antebrazos o las manos en el marco de una puerta o soporte a la altura de los hombros, da un paso adelante para abrir el pecho y mantén.",
+        "fr": "Placez les avant-bras ou les mains sur l'encadrement à hauteur d'épaules, avancez un pied pour ouvrir la poitrine puis maintenez épaules relâchées.",
+        "de": "Lege Unterarme oder Hände etwa auf Schulterhöhe am Türrahmen an, gehe mit einem Fuß vor zur sanften Brustöffnung und halte die Position.",
+        "et": "Toeta käsivarred või peopesad umbes õla kõrgusel uksepiidale või püstikule, astu üks jalg ette rinna avamiseks ja hoia lõdvestunud õlgadega."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "user_1797712456255",
       "name": {
         "en": "Dumbbell Bench Press",
@@ -2706,6 +2107,56 @@
         "fr": "Debout haltères le long du corps coudes légèrement fléchis, levez les bras à hauteur d'épaules en guidant par les coudes et redescendez.",
         "de": "Stehe aufrecht mit leicht gebeugten Ellbogen, hebe die Arme seitlich bis auf Schulterhöhe und senke sie langsam ab.",
         "et": "Seisa sirgelt hantlid külgedel ja küünarnukid kergelt kõverdatud, tõsta käed õlgade kõrgusele ja langeta aeglaselt."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_chest_pullover_db",
+      "name": {
+        "en": "Dumbbell Pullover",
+        "es": "Pullover con mancuerna",
+        "fr": "Pull-over aux haltères",
+        "de": "Kurzhantel-Überzüge",
+        "et": "Hantli tõmbed pea tagant"
+      },
+      "tags": [
+        "tag_chest",
+        "tag_back",
+        "tag_dumbbell",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lie perpendicular across a bench with upper back supported and hips lowered, hold a dumbbell with both hands above your chest with a slight elbow bend, lower it in an arc behind your head for a deep stretch, and pull it back over your chest.",
+        "es": "Apoya la espalda alta perpendicularmente sobre un banco con la cadera baja, sujeta una mancuerna a dos manos sobre el pecho con ligera flexión de codos, llévala en arco detrás de la cabeza y regresa al pecho.",
+        "fr": "En appui perpendiculaire sur un banc haut du dos calé et bassin bas, tenez un haltère à deux mains au-dessus de la poitrine coudes souples, descendez-le en arc derrière la tête puis ramenez-le.",
+        "de": "Liege quer mit dem oberen Rücken auf einer Bank und abgesenkter Hüfte, halte eine Kurzhantel mit beiden Händen über der Brust, führe sie in einem Bogen hinter den Kopf und ziehe sie kontrolliert zurück.",
+        "et": "Toeta ülaselg risti pingile ja langeta puusad, hoia hantlit kahe käega rindkere kohal kergelt kõverdatud küünarnukkidega, langeta see kaares pea taha venitusse ning tõmba tagasi rindkere kohale."
       },
       "media": [],
       "metrics": {
@@ -2988,6 +2439,58 @@
       "photos": []
     },
     {
+      "id": "seed_plyometrics_explosive_pushup",
+      "name": {
+        "en": "Explosive Push-Up",
+        "es": "Flexión explosiva",
+        "fr": "Pompe explosive",
+        "de": "Explosive Liegestütze",
+        "et": "Plahvatuslikud kätekõverdused"
+      },
+      "tags": [
+        "tag_chest",
+        "tag_front_delt",
+        "tag_triceps",
+        "tag_bodyweight",
+        "tag_horizontal_push",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lower your chest smoothly to the floor in a rigid plank, then press hard enough for your hands to leave the ground briefly and land softly with elbows slightly bent.",
+        "es": "Baja el pecho con control en plancha firme y empuja con fuerza para que las manos despeguen brevemente del suelo, aterrizando con los codos semiflexionados.",
+        "fr": "Descendez la poitrine en planche gainée puis poussez assez fort pour décoller brièvement les mains et réceptionnez-vous coudes souples.",
+        "de": "Senke die Brust in einer stabilen Plank ab und drücke so explosiv hoch, dass sich die Hände kurz lösen; fange die Landung weich ab.",
+        "et": "Langeta rind stabiilses plangus põranda lähedale ja suru nii jõuliselt üles, et käed tõusevad korraks maast lahti, maandudes pehmelt."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_shoulders_face_pull",
       "name": {
         "en": "Face Pull",
@@ -3078,6 +2581,53 @@
         },
         "distance": {
           "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_flexibility_figure_four_stretch",
+      "name": {
+        "en": "Figure-Four Stretch",
+        "es": "Estiramiento en cuatro",
+        "fr": "Étirement en quatre",
+        "de": "Figure-Four-Dehnung",
+        "et": "Tuharavenitus selili (number 4)"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lie on your back with knees bent, cross one ankle over the opposite thigh, gently draw the supporting leg toward your chest until the outer hip stretches, and hold.",
+        "es": "Túmbate boca arriba con las rodillas flexionadas, cruza un tobillo sobre el muslo contrario, acerca suavemente la pierna de apoyo al pecho y mantén.",
+        "fr": "Allongé sur le dos genoux fléchis, posez une cheville sur la cuisse opposée, ramenez doucement la jambe d'appui vers la poitrine puis maintenez.",
+        "de": "Lege dich auf den Rücken, kreuze einen Knöchel über den anderen Oberschenkel, ziehe das Standbein sanft zur Brust für die Hüftdehnung und halte.",
+        "et": "Lama selili kõverdatud põlvedega, rista üks pahkluu teise reie peale, tõmba tugijalg õrnalt rinna poole tuhara venituseks ja hoia."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
         },
         "rir": {
           "enabled": false
@@ -3596,6 +3146,54 @@
       "photos": []
     },
     {
+      "id": "seed_mobility_hip_circles",
+      "name": {
+        "en": "Hip Circles",
+        "es": "Círculos de cadera",
+        "fr": "Cercles de hanches",
+        "de": "Hüftkreisen",
+        "et": "Puusaringid"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_rotation",
+        "tag_mobility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall with hands on your hips or support yourself lightly, and draw smooth, controlled circles with your hips in both directions.",
+        "es": "De pie con las manos en la cadera o un apoyo ligero, dibuja círculos amplios y controlados en ambas direcciones.",
+        "fr": "Debout mains sur les hanches ou en léger appui, effectuez des cercles amples et contrôlés dans les deux sens.",
+        "de": "Stehe aufrecht mit den Händen an der Hüfte und kreise das Becken ruhig und kontrolliert in beide Richtungen.",
+        "et": "Seisa sirgelt käed puusadel või kerge toega ja tee puusadega sujuvaid, kontrollitud ringe mõlemas suunas."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_glutes_hip_thrust_bb",
       "name": {
         "en": "Hip Thrust",
@@ -3906,6 +3504,56 @@
       "photos": []
     },
     {
+      "id": "seed_plyometrics_jump_rope",
+      "name": {
+        "en": "Jump Rope",
+        "es": "Comba",
+        "fr": "Corde à sauter",
+        "de": "Seilspringen",
+        "et": "Hüppenööriga hüppamine"
+      },
+      "tags": [
+        "tag_calves",
+        "tag_bodyweight",
+        "tag_cardio",
+        "tag_plyometrics",
+        "tag_endurance",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Turn the rope primarily with your wrists while keeping elbows close to your ribs, and bounce lightly on the balls of your feet with minimal ground contact time.",
+        "es": "Gira la cuerda principalmente con las muñecas manteniendo los codos cerca de las costillas y rebota suavemente sobre las puntas con poco contacto en el suelo.",
+        "fr": "Faites tourner la corde surtout avec les poignets coudes près du corps et rebondissez légèrement sur l'avant des pieds avec un contact bref.",
+        "de": "Drehe das Seil vor allem aus den Handgelenken mit engem Ellbogen und federe leicht auf den Fußballen mit kurzem Bodenkontakt.",
+        "et": "Keeruta nööri peamiselt randmetega hoides küünarnukid keha ligidal ja põrka kergelt päkkadel lühikese maandumisajaga."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_kettlebell_swing",
       "name": {
         "en": "Kettlebell Swing",
@@ -4159,6 +3807,53 @@
       "photos": []
     },
     {
+      "id": "seed_mobility_leg_swings",
+      "name": {
+        "en": "Leg Swings",
+        "es": "Balanceo de piernas",
+        "fr": "Balancements de jambes",
+        "de": "Beinschwünge",
+        "et": "Jalgade hoovõtud"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_mobility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hold a wall or rack for balance, brace your trunk, and swing one leg smoothly forward and back—or side to side—within a comfortable range.",
+        "es": "Apóyate en una pared o soporte para equilibrarte, mantén el torso estable y balancea una pierna adelante y atrás —o de lado— sin forzar.",
+        "fr": "Tenez-vous à un support pour l'équilibre, gainez et balancez une jambe d'avant en arrière — ou latéralement — dans une amplitude confortable.",
+        "de": "Stütze dich zur Balance ab, halte den Rumpf stabil und schwinge ein Bein locker vor und zurück oder seitlich im schmerzfreien Bereich.",
+        "et": "Toeta tasakaalu hoidmiseks seinale või püstikule, hoia kere stabiilsena ja kiiguta üht jalga sujuvalt ette-taha või küljele."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "user_1797716001008",
       "name": {
         "en": "Lunges",
@@ -4205,6 +3900,55 @@
         "bodyweight": {
           "enabled": false,
           "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_core_lying_floor_leg_raise",
+      "name": {
+        "en": "Lying Floor Leg Raise",
+        "es": "Elevación de piernas tumbado",
+        "fr": "Relevé de jambes allongé",
+        "de": "Beinheben liegend",
+        "et": "Jalgade tõsted selili"
+      },
+      "tags": [
+        "tag_core",
+        "tag_bodyweight",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lie flat on your back with legs extended and hands tucked under your glutes or at your sides, press your lower back into the floor, raise your legs smoothly to roughly vertical, and lower under control without arching.",
+        "es": "Túmbate boca arriba con las piernas extendidas y las manos bajo los glúteos o a los lados, pega la zona lumbar al suelo, sube las piernas hasta casi la vertical y baja con control sin arquear.",
+        "fr": "Allongez-vous sur le dos jambes tendues et mains sous les fessiers ou le long du corps, plaquez les lombaires au sol, montez les jambes presque à la verticale puis redescendez sans cambrer.",
+        "de": "Lege dich flach auf den Rücken mit gestreckten Beinen, drücke den unteren Rücken auf den Boden, hebe die Beine kontrolliert fast senkrecht an und senke sie ohne Hohlkreuz ab.",
+        "et": "Lama selili sirgete jalgadega ja käed tuharate all või külgedel, suru alaselg vastu põrandat, tõsta jalad sujuvalt peaaegu püstiasendisse ning langeta kontrollitult selga nõgusaks laskmata."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 0.5
         }
       },
       "photos": []
@@ -4770,6 +4514,57 @@
       "photos": []
     },
     {
+      "id": "seed_quads_pistol_squat",
+      "name": {
+        "en": "Pistol Squat",
+        "es": "Sentadilla pistola",
+        "fr": "Pistol squat",
+        "de": "Pistol Squat",
+        "et": "Püstolikükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_glutes",
+        "tag_bodyweight",
+        "tag_squat",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Balance on one leg with your other leg extended straight out in front of you, squat all the way down with a braced core until your hips drop below knee level, and drive smoothly back up to standing.",
+        "es": "Mantén el equilibrio en una pierna con la otra extendida al frente, baja en sentadilla con el core firme hasta que la cadera supere la línea de la rodilla y sube con control.",
+        "fr": "En équilibre sur une jambe l'autre tendue devant vous, descendez en squat gainé jusqu'à passer sous le parallèle puis remontez de manière contrôlée.",
+        "de": "Balanciere auf einem Bein mit dem anderen gestreckt nach vorn, gehe mit festem Rumpf tief in die Kniebeuge bis unter die Parallele und drücke dich kontrolliert hoch.",
+        "et": "Tasakaalusta ühel jalal teine jalg sirgelt ees, lasku pinges kerelihastega sügavasse kükki kuni puusad on põlvedest madalamal ja suru end sujuvalt tagasi püsti."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true,
+          "factor": 0.8
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_core_plank",
       "name": {
         "en": "Plank",
@@ -4815,6 +4610,54 @@
         "bodyweight": {
           "enabled": false,
           "factor": 0.5
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_plyometrics_pogo_hops",
+      "name": {
+        "en": "Pogo Hops",
+        "es": "Rebotes en puntas",
+        "fr": "Rebonds chevilles",
+        "de": "Pogo-Sprünge",
+        "et": "Põrkehüpped päkkadel"
+      },
+      "tags": [
+        "tag_calves",
+        "tag_bodyweight",
+        "tag_plyometrics",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall with hands on your hips or at your sides and bounce rhythmically on the balls of your feet with stiff ankles and minimal knee bend to train reactive elasticity.",
+        "es": "De pie con las manos en la cadera o a los lados, rebota de forma rítmica sobre las puntas con los tobillos firmes y poca flexión de rodilla.",
+        "fr": "Debout mains sur les hanches, enchaînez des rebonds rythmés sur l'avant des pieds chevilles toniques et flexion minimale des genoux.",
+        "de": "Stehe aufrecht mit den Händen an der Hüfte und federe rhythmisch auf den Fußballen mit festen Sprunggelenken und minimaler Kniebeugung.",
+        "et": "Seisa sirgelt käed puusadel või külgedel ja tee rütmilisi hüppeid päkkadel jäiga hüppeliigese ning vähese põlvepainutusega."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
         }
       },
       "photos": []
@@ -5294,9 +5137,6 @@
         "et": "Sõudeergomeeter"
       },
       "tags": [
-        "tag_back",
-        "tag_quads",
-        "tag_core",
         "tag_machine",
         "tag_cardio",
         "tag_endurance",
@@ -5637,6 +5477,157 @@
       "photos": []
     },
     {
+      "id": "seed_quads_sissy_squat",
+      "name": {
+        "en": "Sissy Squat",
+        "es": "Sentadilla sissy",
+        "fr": "Sissy squat",
+        "de": "Sissy Squat",
+        "et": "Sissy-kükk"
+      },
+      "tags": [
+        "tag_quads",
+        "tag_bodyweight",
+        "tag_squat",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall with feet hip-width apart holding a support rail or plate at your chest, rise onto the balls of your feet and lean your torso back as your knees track forward into a deep quad stretch, then drive back up.",
+        "es": "De pie con los pies al ancho de las caderas sujetando un soporte o disco al pecho, sube a las puntas e inclina el torso atrás mientras las rodillas avanzan estirando los cuádriceps, luego sube.",
+        "fr": "Debout pieds largeur de hanches en tenant un appui ou un disque contre la poitrine, montez sur pointes et penchez le buste en arrière en laissant les genoux avancer pour étirer les quadriceps, puis remontez.",
+        "de": "Stehe hüftbreit mit Halt an einer Stange oder einer Scheibe vor der Brust, gehe auf die Fußballen und lehne den Oberkörper nach hinten, während die Knie nach vorn in die Dehnung schieben; dann kontrolliert hochdrücken.",
+        "et": "Seisa puusade laiuselt hoides toelt või ketast rinnal, tõuse päkkadele ja kalluta ülakeha taha, lastes põlvedel liikuda ette sügavasse nelipealihase venituse seejärel suru end tagasi üles."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": true,
+          "factor": 0.75
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_core_situp",
+      "name": {
+        "en": "Sit-Up",
+        "es": "Abdominales completos",
+        "fr": "Sit-up",
+        "de": "Sit-Ups",
+        "et": "Istessetõusud"
+      },
+      "tags": [
+        "tag_core",
+        "tag_bodyweight",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Lie on your back with knees bent and feet anchored or flat, brace your core and curl your torso all the way up toward your thighs, then lower back down under control.",
+        "es": "Túmbate boca arriba con las rodillas flexionadas y los pies apoyados, activa el core y sube el torso hasta acercarlo a los muslos, luego baja con control.",
+        "fr": "Allongez-vous sur le dos genoux fléchis et pieds posés, gainez et relevez le buste jusqu'aux cuisses puis redescendez avec contrôle.",
+        "de": "Lege dich auf den Rücken mit aufgestellten Knien, spanne den Rumpf an, richte den Oberkörper bis zu den Oberschenkeln auf und senke ihn kontrolliert ab.",
+        "et": "Lama selili kõverdatud põlvedega ja jalataldadega maas, pingesta kerelihased ning tõsta ülakeha reiteni, seejärel langeta kontrollitult tagasi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 0.5
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_plyometrics_skater_jumps",
+      "name": {
+        "en": "Skater Jumps",
+        "es": "Saltos de patinador",
+        "fr": "Sauts du patineur",
+        "de": "Eisläufer-Sprünge",
+        "et": "Uisutaja külg- ja kaugushüpped"
+      },
+      "tags": [
+        "tag_glutes",
+        "tag_abductors",
+        "tag_quads",
+        "tag_bodyweight",
+        "tag_lunge",
+        "tag_compound",
+        "tag_unilateral",
+        "tag_plyometrics"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Bound laterally from one foot to the other while sweeping the opposite arm across your body, stick the landing softly with a braced core, and repeat side to side.",
+        "es": "Salta lateralmente de un pie al otro cruzando el brazo contrario, aterriza suave con el core firme y repite alternando lados.",
+        "fr": "Bondissez latéralement d'un pied sur l'autre en croisant le bras opposé, réceptionnez-vous souplement gainé puis enchaînez d'un côté à l'autre.",
+        "de": "Springe seitlich von einem Bein auf das andere, führe den Gegenarm kontrolliert mit, lande weich mit festem Rumpf und wechsle.",
+        "et": "Hüppa küljetsi ühelt jalalt teisele viies vastaskäe üle keha, maandu pehmelt pinges kerelihastega ja korda vaheldumisi."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_triceps_skullcrusher_bb",
       "name": {
         "en": "Skullcrusher",
@@ -5787,6 +5778,100 @@
       "photos": []
     },
     {
+      "id": "seed_flexibility_standing_hamstring_stretch",
+      "name": {
+        "en": "Standing Hamstring Stretch",
+        "es": "Estiramiento de isquiotibiales de pie",
+        "fr": "Étirement des ischio-jambiers debout",
+        "de": "Stehende Beinbeuger-Dehnung",
+        "et": "Tagareie venitus seistes"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall and place one heel on a low bench or step with a soft knee, hinge gently forward from the hips with a flat back until you feel a stretch, and hold.",
+        "es": "De pie, apoya un talón en un banco bajo o escalón con una ligera flexión de rodilla, inclínate desde la cadera con la espalda recta hasta notar el estiramiento y mantén.",
+        "fr": "Debout, posez un talon sur un banc bas ou une marche genou souple, penchez-vous doucement à partir des hanches dos plat jusqu'à l'étirement puis maintenez.",
+        "de": "Stelle eine Ferse auf eine niedrige Bank oder Stufe, beuge dich mit geradem Rücken sanft aus der Hüfte bis zur Dehnung vor und halte die Position.",
+        "et": "Seisa sirgelt ja aseta üks kand madalale pingile või astmele, kalluta puusast sirge seljaga õrnalt ette kuni tunned venitust ning hoia."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_flexibility_standing_quad_stretch",
+      "name": {
+        "en": "Standing Quad Stretch",
+        "es": "Estiramiento de cuádriceps de pie",
+        "fr": "Étirement des quadriceps debout",
+        "de": "Stehende Quadrizeps-Dehnung",
+        "et": "Nelipealihase venitus seistes"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Hold a wall or rack for balance, pull one foot toward your glutes while keeping knees close together and pelvis tucked, and hold without arching your lower back.",
+        "es": "Apóyate en una pared o soporte, lleva un pie hacia los glúteos manteniendo las rodillas juntas y la pelvis neutra, y aguanta sin arquear la zona lumbar.",
+        "fr": "Tenez-vous à un support, ramenez un pied vers les fessiers en gardant les genoux proches et le bassin neutre, puis maintenez sans cambrer.",
+        "de": "Stütze dich zur Balance ab, ziehe einen Fuß mit geschlossenen Knien zum Gesäß und halte die Spannung ohne ins Hohlkreuz zu fallen.",
+        "et": "Toeta tasakaalu hoidmiseks seinale, tõmba üks jalg tuhara suunas hoides põlved koos ja vaagen neutraalsena ning hoia alaselga nõgusaks laskmata."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_cardio_cycling",
       "name": {
         "en": "Stationary Bike",
@@ -5796,8 +5881,6 @@
         "et": "Velotrenažöör"
       },
       "tags": [
-        "tag_quads",
-        "tag_glutes",
         "tag_machine",
         "tag_cardio",
         "tag_endurance",
@@ -5938,6 +6021,54 @@
       "photos": []
     },
     {
+      "id": "seed_mobility_thread_the_needle",
+      "name": {
+        "en": "Thread the Needle",
+        "es": "Enhebrar la aguja",
+        "fr": "Rotation thoracique au sol",
+        "de": "Thread the Needle",
+        "et": "Nõela silma ajamine"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_rotation",
+        "tag_mobility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "From hands and knees, reach one arm underneath your chest and across to rotate your upper back, pause briefly, and return before switching sides.",
+        "es": "Desde cuatro patas, pasa un brazo por debajo del pecho para rotar la espalda alta, haz una breve pausa y vuelve antes de cambiar de lado.",
+        "fr": "À quatre pattes, glissez un bras sous le buste pour pivoter le haut du dos, marquez une courte pause puis revenez avant de changer de côté.",
+        "de": "Führe im Vierfüßlerstand einen Arm unter dem Brustkorb hindurch zur Rotation der Brustwirbelsäule, halte kurz und wechsle die Seite.",
+        "et": "Neljakäpukil vii üks käsi rindkere alt läbi ülaselja pööramiseks, tee lühike paus ja too tagasi enne poole vahetamist."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
       "id": "seed_cardio_treadmill",
       "name": {
         "en": "Treadmill",
@@ -5947,8 +6078,6 @@
         "et": "Jooksulint"
       },
       "tags": [
-        "tag_quads",
-        "tag_calves",
         "tag_machine",
         "tag_cardio",
         "tag_endurance",
@@ -5976,6 +6105,58 @@
         },
         "distance": {
           "enabled": true
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_shoulders_upright_row_bb",
+      "name": {
+        "en": "Upright Row",
+        "es": "Remo al cuello",
+        "fr": "Tirage menton",
+        "de": "Aufrechtes Rudern",
+        "et": "Tõmbed lõua alla"
+      },
+      "tags": [
+        "tag_side_delt",
+        "tag_front_delt",
+        "tag_back",
+        "tag_barbell",
+        "tag_vertical_pull",
+        "tag_compound",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall holding a barbell with an overhand grip slightly narrower than shoulder-width, pull the bar smoothly up along your torso toward chest or collarbone height leading with your elbows, and lower under control.",
+        "es": "De pie sosteniendo la barra en agarre prono ligeramente más estrecho que los hombros, sube la barra pegada al torso hacia el pecho o clavículas guiando con los codos y baja con control.",
+        "fr": "Debout barre en pronation légèrement plus étroit que les épaules, remontez la barre près du buste jusqu'à hauteur de poitrine ou clavicules en guidant par les coudes puis redescendez avec contrôle.",
+        "de": "Stehe aufrecht mit der Langhantel im Obergriff etwas schmaler als schulterbreit, ziehe sie eng am Körper Richtung Brust oder Schlüsselbein (Ellbogen führen) und senke sie kontrolliert ab.",
+        "et": "Seisa sirgelt hoides kangi pealthaardega õlgadest veidi kitsamalt, tõmba kang keha lähedalt rinna või rangluu kõrgusele küünarnukke ees hoides ja langeta kontrollitult."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
         },
         "rir": {
           "enabled": false
@@ -6018,6 +6199,101 @@
       "metrics": {
         "weight": {
           "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_flexibility_calf_wall_stretch",
+      "name": {
+        "en": "Wall Calf Stretch",
+        "es": "Estiramiento de gemelos en pared",
+        "fr": "Étirement des mollets au mur",
+        "de": "Wadendehnung an der Wand",
+        "et": "Sääre venitus vastu seina"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_unilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Place hands against a wall in a staggered stance with the back heel pressed flat, keep the knee straight for the upper calf or slightly bent for the lower calf, and hold.",
+        "es": "Apoya las manos en la pared en zancada con el talón trasero firme en el suelo, mantén la rodilla recta o ligeramente flexionada y aguanta.",
+        "fr": "Mains contre le mur en fente talon arrière au sol, gardez la jambe tendue ou légèrement fléchie pour cibler le mollet puis maintenez.",
+        "de": "Stütze die Hände im Ausfallschritt an der Wand ab, halte die hintere Ferse am Boden und variiere leicht den Kniewinkel für die Dehnung.",
+        "et": "Toeta käed väljaastes vastu seina tagumine kand maas, hoia põlv sirge ülemise sääreosa või kergelt kõverdatud alumise osa venitamiseks ja hoia."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_mobility_wrist_circles",
+      "name": {
+        "en": "Wrist Circles",
+        "es": "Círculos de muñeca",
+        "fr": "Cercles de poignets",
+        "de": "Handgelenkkreisen",
+        "et": "Randmeringid"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_rotation",
+        "tag_mobility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Clasp your hands or hold forearms steady and rotate both wrists smoothly in full circles in each direction to warm up the joints.",
+        "es": "Entrelaza los dedos o estabiliza los antebrazos y gira ambas muñecas en círculos completos hacia ambos lados.",
+        "fr": "Mains jointes ou avant-bras stables, faites pivoter les poignets en cercles complets dans les deux sens.",
+        "de": "Führe beide Handgelenke in gleichmäßigen Kreisen in beide Richtungen, um sie vor dem Training zu mobilisieren.",
+        "et": "Hoia käed koos või küünarvarred paigal ja tee randmetega sujuvaid täisringe mõlemas suunas."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
         },
         "reps": {
           "enabled": true
