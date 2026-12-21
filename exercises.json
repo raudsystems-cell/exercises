@@ -11,6 +11,234 @@
   "workout_sets": [],
   "exercises": [
     {
+    "id": "seed_plyometrics_box_jump",
+    "name": {
+      "en": "Box Jump",
+      "es": "Salto al cajón",
+      "fr": "Saut sur box",
+      "de": "Boxsprünge",
+      "et": "Kastihüpped"
+    },
+    "tags": [
+      "tag_quads",
+      "tag_glutes",
+      "tag_calves",
+      "tag_bodyweight",
+      "tag_squat",
+      "tag_compound",
+      "tag_bilateral",
+      "tag_plyometrics"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand facing a sturdy box or platform, swing your arms back and dip into a shallow quarter-squat, then jump explosively onto the box and land softly with knees slightly bent before stepping down.",
+      "es": "Colócate frente a un cajón o plataforma estable, lleva los brazos atrás en una semiflexión ligera y salta explosivamente aterrizando suave con las rodillas semiflexionadas antes de bajar.",
+      "fr": "Face à une box stable, balancez les bras en arrière dans une légère flexion puis sautez de manière explosive et réceptionnez-vous souplement genoux fléchis avant de redescendre.",
+      "de": "Stelle dich vor eine stabile Box, hole mit den Armen in einer leichten Kniebeuge Schwung, springe explosiv auf die Box und lande weich mit leicht gebeugten Knien.",
+      "et": "Seisa stabiilse kasti või platvormi ette, vii käed kerges poolkükis taha ja hüppa plahvatuslikult kastile, maandudes pehmelt kergelt kõverdatud põlvedega enne alla astumist."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_plyometrics_broad_jump",
+    "name": {
+      "en": "Broad Jump",
+      "es": "Salto de longitud",
+      "fr": "Saut en longueur sans élan",
+      "de": "Standweitsprung",
+      "et": "Kaugushüpe paigalt"
+    },
+    "tags": [
+      "tag_glutes",
+      "tag_quads",
+      "tag_hamstrings",
+      "tag_bodyweight",
+      "tag_hinge",
+      "tag_compound",
+      "tag_bilateral",
+      "tag_plyometrics"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand with feet hip-width apart, hinge slightly and swing your arms back, then drive forward and upward to jump as far as possible, absorbing the landing with hips back and knees soft.",
+      "es": "Con los pies al ancho de las caderas, flexiona ligeramente y lleva los brazos atrás, luego impulsa hacia adelante para saltar lo más lejos posible y amortigua la caída.",
+      "fr": "Pieds largeur de hanches, fléchissez légèrement en reculant les bras puis bondissez vers l'avant le plus loin possible en amortissant la réception.",
+      "de": "Stehe hüftbreit, gehe leicht in die Vorlage und schwinge explosiv nach vorn, um möglichst weit zu springen; fange die Landung weich ab.",
+      "et": "Seisa puusade laiuselt, lasku kergesse painutusse ja vii käed taha, seejärel hüppa jõuliselt ette nii kaugele kui võimalik ning pehmenda maandumine."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": true },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_plyometrics_jump_rope",
+    "name": {
+      "en": "Jump Rope",
+      "es": "Comba",
+      "fr": "Corde à sauter",
+      "de": "Seilspringen",
+      "et": "Hüppenööriga hüppamine"
+    },
+    "tags": [
+      "tag_calves",
+      "tag_bodyweight",
+      "tag_cardio",
+      "tag_plyometrics",
+      "tag_endurance",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Turn the rope primarily with your wrists while keeping elbows close to your ribs, and bounce lightly on the balls of your feet with minimal ground contact time.",
+      "es": "Gira la cuerda principalmente con las muñecas manteniendo los codos cerca de las costillas y rebota suavemente sobre las puntas con poco contacto en el suelo.",
+      "fr": "Faites tourner la corde surtout avec les poignets coudes près du corps et rebondissez légèrement sur l'avant des pieds avec un contact bref.",
+      "de": "Drehe das Seil vor allem aus den Handgelenken mit engem Ellbogen und federe leicht auf den Fußballen mit kurzem Bodenkontakt.",
+      "et": "Keeruta nööri peamiselt randmetega hoides küünarnukid keha ligidal ja põrka kergelt päkkadel lühikese maandumisajaga."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": false },
+      "time": { "enabled": true },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_plyometrics_pogo_hops",
+    "name": {
+      "en": "Pogo Hops",
+      "es": "Rebotes en puntas",
+      "fr": "Rebonds chevilles",
+      "de": "Pogo-Sprünge",
+      "et": "Põrkehüpped päkkadel"
+    },
+    "tags": [
+      "tag_calves",
+      "tag_bodyweight",
+      "tag_plyometrics",
+      "tag_bilateral"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Stand tall with hands on your hips or at your sides and bounce rhythmically on the balls of your feet with stiff ankles and minimal knee bend to train reactive elasticity.",
+      "es": "De pie con las manos en la cadera o a los lados, rebota de forma rítmica sobre las puntas con los tobillos firmes y poca flexión de rodilla.",
+      "fr": "Debout mains sur les hanches, enchaînez des rebonds rythmés sur l'avant des pieds chevilles toniques et flexion minimale des genoux.",
+      "de": "Stehe aufrecht mit den Händen an der Hüfte und federe rhythmisch auf den Fußballen mit festen Sprunggelenken und minimaler Kniebeugung.",
+      "et": "Seisa sirgelt käed puusadel või külgedel ja tee rütmilisi hüppeid päkkadel jäiga hüppeliigese ning vähese põlvepainutusega."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_plyometrics_skater_jumps",
+    "name": {
+      "en": "Skater Jumps",
+      "es": "Saltos de patinador",
+      "fr": "Sauts du patineur",
+      "de": "Eisläufer-Sprünge",
+      "et": "Uisutaja külg- ja kaugushüpped"
+    },
+    "tags": [
+      "tag_glutes",
+      "tag_abductors",
+      "tag_quads",
+      "tag_bodyweight",
+      "tag_lunge",
+      "tag_compound",
+      "tag_unilateral",
+      "tag_plyometrics"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Bound laterally from one foot to the other while sweeping the opposite arm across your body, stick the landing softly with a braced core, and repeat side to side.",
+      "es": "Salta lateralmente de un pie al otro cruzando el brazo contrario, aterriza suave con el core firme y repite alternando lados.",
+      "fr": "Bondissez latéralement d'un pied sur l'autre en croisant le bras opposé, réceptionnez-vous souplement gainé puis enchaînez d'un côté à l'autre.",
+      "de": "Springe seitlich von einem Bein auf das andere, führe den Gegenarm kontrolliert mit, lande weich mit festem Rumpf und wechsle.",
+      "et": "Hüppa küljetsi ühelt jalalt teisele viies vastaskäe üle keha, maandu pehmelt pinges kerelihastega ja korda vaheldumisi."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+  {
+    "id": "seed_plyometrics_explosive_pushup",
+    "name": {
+      "en": "Explosive Push-Up",
+      "es": "Flexión explosiva",
+      "fr": "Pompe explosive",
+      "de": "Explosive Liegestütze",
+      "et": "Plahvatuslikud kätekõverdused"
+    },
+    "tags": [
+      "tag_chest",
+      "tag_front_delt",
+      "tag_triceps",
+      "tag_bodyweight",
+      "tag_horizontal_push",
+      "tag_compound",
+      "tag_bilateral",
+      "tag_plyometrics"
+    ],
+    "variants": [],
+    "variantNameMaps": {},
+    "description": {
+      "en": "Lower your chest smoothly to the floor in a rigid plank, then press hard enough for your hands to leave the ground briefly and land softly with elbows slightly bent.",
+      "es": "Baja el pecho con control en plancha firme y empuja con fuerza para que las manos despeguen brevemente del suelo, aterrizando con los codos semiflexionados.",
+      "fr": "Descendez la poitrine en planche gainée puis poussez assez fort pour décoller brièvement les mains et réceptionnez-vous coudes souples.",
+      "de": "Senke die Brust in einer stabilen Plank ab und drücke so explosiv hoch, dass sich die Hände kurz lösen; fange die Landung weich ab.",
+      "et": "Langeta rind stabiilses plangus põranda lähedale ja suru nii jõuliselt üles, et käed tõusevad korraks maast lahti, maandudes pehmelt."
+    },
+    "media": [],
+    "metrics": {
+      "weight": { "enabled": false },
+      "reps": { "enabled": true },
+      "time": { "enabled": false },
+      "distance": { "enabled": false },
+      "rir": { "enabled": false },
+      "bodyweight": { "enabled": false, "factor": 1.0 }
+    },
+    "photos": []
+  },
+    {
     "id": "seed_flexibility_standing_hamstring_stretch",
     "name": {
       "en": "Standing Hamstring Stretch",
