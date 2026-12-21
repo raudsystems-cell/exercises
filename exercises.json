@@ -21,6 +21,56 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_abductors_cable_hip_abduction",
+  "name": {
+    "en": "Cable Hip Abduction",
+    "es": "Abducción de cadera en polea",
+    "fr": "Abduction de hanches à la poulie",
+    "de": "Kabelzug-Hüftabduktion",
+    "et": "Puusa eemaldamine plokil"
+  },
+  "tags": [
+    "tag_abductors",
+    "tag_glutes",
+    "tag_cable",
+    "tag_isolation",
+    "tag_unilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Attach an ankle cuff to a low cable pulley, stand tall holding the frame for balance, sweep your working leg out to the side to contract the outer glutes and abductors, and lower with control.",
+    "es": "Coloca una tobillera en la polea baja, mantente erguido sujetando el soporte para equilibrarte, abre la pierna hacia el lado para contraer glúteos externos y abductores, y baja con control.",
+    "fr": "Fixez une sangle à une poulie basse, tenez-vous droit en appui pour l'équilibre, levez la jambe sur le côté pour contracter les fessiers externes et abducteurs, puis redescendez avec contrôle.",
+    "de": "Befestige eine Manschette am unteren Kabelzug, halte dich zur Stabilisierung am Rahmen fest, führe das Bein kontrolliert zur Seite ab und senke es langsam zurück.",
+    "et": "Kinnita pahkluumansett alumise ploki külge, seisa sirgelt toestudes tasakaaluks, vii tugijalg küljele tuhara väliskülje ja eemaldajate pingutamiseks ning langeta kontrollitult."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": true
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": false,
+      "factor": 1.0
+    }
+  },
+  "photos": []
+},
+    {
       "id": "seed_core_ab_wheel",
       "name": {
         "en": "Ab Wheel Rollout",
