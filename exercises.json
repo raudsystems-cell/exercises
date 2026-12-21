@@ -11,6 +11,58 @@
   "workout_sets": [],
   "exercises": [
     {
+  "id": "seed_shoulders_upright_row_bb",
+  "name": {
+    "en": "Upright Row",
+    "es": "Remo al cuello",
+    "fr": "Tirage menton",
+    "de": "Aufrechtes Rudern",
+    "et": "Tõmbed lõua alla"
+  },
+  "tags": [
+    "tag_side_delt",
+    "tag_front_delt",
+    "tag_back",
+    "tag_barbell",
+    "tag_vertical_pull",
+    "tag_compound",
+    "tag_bilateral",
+    "tag_weightlifting"
+  ],
+  "variants": [],
+  "variantNameMaps": {},
+  "description": {
+    "en": "Stand tall holding a barbell with an overhand grip slightly narrower than shoulder-width, pull the bar smoothly up along your torso toward chest or collarbone height leading with your elbows, and lower under control.",
+    "es": "De pie sosteniendo la barra en agarre prono ligeramente más estrecho que los hombros, sube la barra pegada al torso hacia el pecho o clavículas guiando con los codos y baja con control.",
+    "fr": "Debout barre en pronation légèrement plus étroit que les épaules, remontez la barre près du buste jusqu'à hauteur de poitrine ou clavicules en guidant par les coudes puis redescendez avec contrôle.",
+    "de": "Stehe aufrecht mit der Langhantel im Obergriff etwas schmaler als schulterbreit, ziehe sie eng am Körper Richtung Brust oder Schlüsselbein (Ellbogen führen) und senke sie kontrolliert ab.",
+    "et": "Seisa sirgelt hoides kangi pealthaardega õlgadest veidi kitsamalt, tõmba kang keha lähedalt rinna või rangluu kõrgusele küünarnukke ees hoides ja langeta kontrollitult."
+  },
+  "media": [],
+  "metrics": {
+    "weight": {
+      "enabled": true
+    },
+    "reps": {
+      "enabled": true
+    },
+    "time": {
+      "enabled": false
+    },
+    "distance": {
+      "enabled": false
+    },
+    "rir": {
+      "enabled": false
+    },
+    "bodyweight": {
+      "enabled": false,
+      "factor": 1.0
+    }
+  },
+  "photos": []
+},
+    {
   "id": "seed_chest_pullover_db",
   "name": {
     "en": "Dumbbell Pullover",
