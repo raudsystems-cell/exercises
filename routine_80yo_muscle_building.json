@@ -1,184 +1,10 @@
 {
   "version": 9,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-28T00:00:00.000000",
+  "exportedAt": "2026-12-28T00:02:00.000000",
   "profiles": [],
   "preferences": [],
   "routines": [
-    {
-      "id": "user_1798358954847",
-      "name": {
-        "en": "Full Body",
-        "de": "Full Body",
-        "es": "Full Body",
-        "et": "Full Body",
-        "fr": "Full Body"
-      },
-      "category": "",
-      "tags": [],
-      "description": {
-        "en": ""
-      },
-      "splits": [
-        {
-          "id": "split_1798358848254",
-          "name": {
-            "en": "workout 1"
-          },
-          "exercises": [
-            {
-              "exerciseId": "user_1797715001008",
-              "comment": {
-                "en": ""
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 1.0,
-                  "max": 10.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "user_1797712355475",
-              "comment": {
-                "en": ""
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 8.0,
-                  "max": 10.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_shoulders_lateral_raise_db",
-              "comment": {
-                "en": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 1.0,
-                  "max": 10.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            }
-          ],
-          "mobilityExercises": [],
-          "exerciseProgressionConfigs": [
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 1.0,
-                "max": 10.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 8.0,
-                "max": 10.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 1.0,
-                "max": 10.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            }
-          ],
-          "mobilityExerciseProgressionConfigs": [],
-          "isMobility": 0
-        }
-      ],
-      "createdAt": "2026-12-27T10:09:14.847",
-      "updatedAt": "2026-12-27T10:09:41.270",
-      "orderIndex": 0,
-      "profileId": "default_profile",
-      "isStarred": 0,
-      "isMobility": 0
-    },
     {
       "id": "routine_senior_muscle_80",
       "name": {
@@ -1125,9 +951,9 @@
           "isMobility": 0
         }
       ],
-      "createdAt": "2026-12-28T00:00:00.000",
-      "updatedAt": "2026-12-28T00:00:00.000",
-      "orderIndex": 1,
+      "createdAt": "2026-12-28T00:02:00.000",
+      "updatedAt": "2026-12-28T00:02:00.000",
+      "orderIndex": 0,
       "profileId": "default_profile",
       "isStarred": 0,
       "isMobility": 0
@@ -1671,56 +1497,6 @@
       "photos": []
     },
     {
-      "id": "seed_shoulders_lateral_raise_db",
-      "name": {
-        "en": "Dumbbell Lateral Raise",
-        "es": "Elevaciones laterales con mancuernas",
-        "fr": "Élévations latérales aux haltères",
-        "de": "Seitheben (Kurzhantel)",
-        "et": "Hantlite tõsted küljele"
-      },
-      "tags": [
-        "tag_side_delt",
-        "tag_dumbbell",
-        "tag_vertical_push",
-        "tag_isolation",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Stand tall with dumbbells at your sides and a slight elbow bend, raise your arms out to shoulder height leading with the elbows, and lower slowly.",
-        "es": "De pie con las mancuernas a los lados y ligera flexión de codos, eleva los brazos hasta la altura de los hombros y baja despacio.",
-        "fr": "Debout haltères le long du corps coudes légèrement fléchis, levez les bras à hauteur d'épaules en guidant par les coudes et redescendez.",
-        "de": "Stehe aufrecht mit leicht gebeugten Ellbogen, hebe die Arme seitlich bis auf Schulterhöhe und senke sie langsam ab.",
-        "et": "Seisa sirgelt hantlid külgedel ja küünarnukid kergelt kõverdatud, tõsta käed õlgade kõrgusele ja langeta aeglaselt."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
       "id": "seed_shoulders_press_machine",
       "name": {
         "en": "Machine Shoulder Press",
@@ -1798,58 +1574,6 @@
         "fr": "Face au dossier poitrine calée, ouvrez les poignées en arc large pour contracter les deltoïdes postérieurs et revenez avec contrôle.",
         "de": "Sitze mit der Brust am Polster, führe die Griffe in einem weiten Bogen nach hinten für die hintere Schulter und kehre kontrolliert zurück.",
         "et": "Istu näoga vastu tuge, too käepidemed laias kaares taha tagaõla pingutamiseks ja lase kontrollitult tagasi."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797712355475",
-      "name": {
-        "en": "Bench Press",
-        "es": "Press de banca",
-        "fr": "Développé couché",
-        "de": "Bankdrücken",
-        "et": "Lamades surumine"
-      },
-      "tags": [
-        "tag_chest",
-        "tag_triceps",
-        "tag_front_delt",
-        "tag_barbell",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting",
-        "tag_horizontal_push"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Lie flat on a bench, lower the weight with control to the middle of your chest, and press it back up to full arm extension.",
-        "es": "Túmbate boca arriba en un banco plano, baja el peso de forma controlada hacia el centro del pecho y empújalo hacia arriba hasta extender los brazos por completo.",
-        "fr": "Allongez-vous à plat sur un banc, descendez la charge de manière contrôlée vers le milieu de la poitrine, puis poussez jusqu'à l'extension complète des bras.",
-        "de": "Lege dich flach auf eine Bank, senke das Gewicht kontrolliert zur Mitte der Brust ab und drücke es bis zur vollen Armstreckung wieder nach oben.",
-        "et": "Lama tasasel pingil, langeta raskus kontrollitult rindkere keskosale ja suru see sirgete käteni tagasi üles."
       },
       "media": [],
       "metrics": {
@@ -1954,58 +1678,6 @@
         "fr": "Asseyez-vous solidement dans la machine, saisissez les poignées hautes et tirez-les vers le bas le long de la trajectoire guidée jusqu'à amener les coudes près du buste.",
         "de": "Setze dich fest in die Maschine, greife die oberen Griffe und ziehe sie auf der geführten Bahn nach unten, bis die Ellbogen seitlich am Körper sind.",
         "et": "Istu kindlalt masinal, haara ülemistest käepidemetest ja tõmba need juhitud trajektooril alla, kuni küünarnukid jõuavad külgedele."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797715001008",
-      "name": {
-        "en": "Seated Cable Row",
-        "es": "Remo sentado en polea",
-        "fr": "Tirage horizontal à la poulie",
-        "de": "Sitzendes Kabelrudern",
-        "et": "Tõmbed istudes plokisüsteemil"
-      },
-      "tags": [
-        "tag_back",
-        "tag_cable",
-        "tag_horizontal_pull",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting",
-        "tag_rear_delt",
-        "tag_biceps"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit upright with feet braced against the platform, pull the handle toward your torso while driving your elbows back, and extend your arms with control.",
-        "es": "Siéntate erguido con los pies apoyados en la plataforma, tira del agarre hacia tu torso llevando los codos atrás y extiende los brazos con control.",
-        "fr": "Asseyez-vous droit les pieds calés sur la plateforme, tirez la poignée vers le buste en reculant les coudes, puis tendez les bras de manière contrôlée.",
-        "de": "Sitze aufrecht mit den Füßen auf der Plattform, ziehe den Griff zum Oberkörper indem du die Ellbogen nach hinten führst, und strecke die Arme kontrolliert.",
-        "et": "Istu sirgelt jalad platvormil, tõmba käepide kõhu suunas viies küünarnukid taha ja siruta käed kontrollitult tagasi."
       },
       "media": [],
       "metrics": {
@@ -2731,26 +2403,103 @@
       "category_group": "Routine"
     },
     {
-      "id": "#pain",
+      "id": "tag_beginner",
       "name": {
-        "en": "pain",
-        "es": "pain",
-        "fr": "pain",
-        "de": "pain",
-        "et": "pain"
+        "en": "Beginner",
+        "es": "Principiante",
+        "fr": "Débutant",
+        "de": "Anfänger",
+        "et": "Algaja"
       },
-      "category_group": "NoteTag"
+      "category_group": "Routine"
     },
     {
-      "id": "tag_custom_1798357225737",
+      "id": "tag_intermediate",
       "name": {
-        "en": "Valu",
-        "es": "Valu",
-        "fr": "Valu",
-        "de": "Valu",
-        "et": "Valu"
+        "en": "Intermediate",
+        "es": "Intermedio",
+        "fr": "Intermédiaire",
+        "de": "Fortgeschritten",
+        "et": "Kesktase"
       },
-      "category_group": ""
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_advanced",
+      "name": {
+        "en": "Advanced",
+        "es": "Avanzado",
+        "fr": "Avancé",
+        "de": "Profi",
+        "et": "Edasijõudnu"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_strength",
+      "name": {
+        "en": "Strength",
+        "es": "Fuerza",
+        "fr": "Force",
+        "de": "Kraft",
+        "et": "Jõud"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_upper_lower",
+      "name": {
+        "en": "Upper Lower",
+        "es": "Superior e Inferior",
+        "fr": "Haut et Bas",
+        "de": "Ober- und Unterkörper",
+        "et": "Ülakeha / alakeha"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_push_pull_legs",
+      "name": {
+        "en": "Push Pull Legs",
+        "es": "Empuje Tirón Pierna",
+        "fr": "Poussée Tirage Jambes",
+        "de": "Push Pull Legs",
+        "et": "Surumine / tõmme / jalad"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_sample",
+      "name": {
+        "en": "Sample",
+        "es": "Muestra",
+        "fr": "Échantillon",
+        "de": "Beispiel",
+        "et": "Näidis"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_main",
+      "name": {
+        "en": "Main",
+        "es": "Principal",
+        "fr": "Principal",
+        "de": "Hauptkategorie",
+        "et": "Põhiline"
+      },
+      "category_group": "Routine"
+    },
+    {
+      "id": "tag_home_workout",
+      "name": {
+        "en": "Home Workout",
+        "es": "Entrenamiento en casa",
+        "fr": "Entraînement à la maison",
+        "de": "Heimtraining",
+        "et": "Kodune treening"
+      },
+      "category_group": "Routine"
     }
   ],
   "categories": [
