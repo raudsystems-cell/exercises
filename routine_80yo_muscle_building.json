@@ -1,42 +1,99 @@
 {
   "version": 9,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-28T00:02:00.000000",
+  "exportedAt": "2026-12-28T00:04:00.000000",
   "profiles": [],
   "preferences": [],
   "routines": [
     {
-      "id": "routine_senior_muscle_80",
+      "id": "routine_senior_home_80f",
       "name": {
-        "en": "80+ Muscle & Strength",
-        "de": "80+ Muskelaufbau & Kraft",
-        "es": "80+ Músculo y fuerza",
-        "et": "80+ Lihasmass ja jõud",
-        "fr": "80+ Muscle et force"
+        "en": "80+ Home Muscle & Strength",
+        "de": "80+ Heimtraining Muskelaufbau",
+        "es": "80+ Fuerza en casa",
+        "et": "80+ Kodune lihastreening",
+        "fr": "80+ Muscle à la maison"
       },
       "category": "",
       "tags": [
         "tag_fullbody",
+        "tag_home_workout",
         "tag_beginner",
         "tag_strength"
       ],
       "description": {
-        "en": "Machine- and dumbbell-based full-body routine for an 80-year-old. Alternate Workout A and Workout B 2-3x/week, 10-15 reps, ~2-3 RIR.",
-        "et": "Masinate ja hantlitega kogu keha kava 80-aastasele. Vahelda A ja B treeningut 2-3x nädalas, 10-15 kordust, ~2-3 RIR."
+        "en": "Safe, joint-friendly home workout for an 80-year-old woman to build and maintain muscle, balance, and bone strength. Uses only bodyweight, a sturdy chair/wall/counter, and light dumbbells (or water bottles). Alternate Workout A and Workout B 2-3x/week with rest days in between.",
+        "et": "Ohutu ja liigesesõbralik kodune treeningkava 80-aastasele naisele lihasmassi, tasakaalu ja luutiheduse hoidmiseks ning arendamiseks. Vaja läheb vaid toekat tooli, seina/tasapinda ja kergeid hantleid (või veepudeleid). Vahelda treeningut A ja B 2-3x nädalas."
       },
       "splits": [
         {
-          "id": "split_senior_fullbody_a",
+          "id": "split_senior_home_a",
           "name": {
-            "en": "Workout A",
-            "et": "Treening A"
+            "en": "Workout A (Home)",
+            "et": "Treening A (Kodu)"
           },
           "exercises": [
             {
-              "exerciseId": "user_1797716001004",
+              "exerciseId": "user_1797716001003",
               "comment": {
-                "en": "Controlled tempo, no hard knee lockout.",
-                "et": "Rahulik tempo, ära lukusta põlvi järsult."
+                "en": "Chair sit-to-stand: sit back to a sturdy chair and stand up. Use bodyweight or a light dumbbell.",
+                "et": "Toolilt tõusmine: lasku rahulikult toekale toolile ja tõuse püsti. Oma keharaskuse või kerge hantliga."
+              },
+              "variants": [],
+              "targetSets": 3,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 8.0,
+                  "max": 12.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 1.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "user_1797713997740",
+              "comment": {
+                "en": "Do against a wall or kitchen counter (incline push-up) for joint comfort.",
+                "et": "Tee vastu seina või köögitasapinda (kalde all kätekõverdus), et liigeseid säästa."
+              },
+              "variants": [],
+              "targetSets": 3,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 8.0,
+                  "max": 12.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "user_1797715001007",
+              "comment": {
+                "en": "Support one hand on a sturdy chair or table. Pull elbow gently back.",
+                "et": "Toeta üks käsi toekale toolile või lauale. Tõmba küünarnukk rahulikult taha."
               },
               "variants": [],
               "targetSets": 3,
@@ -45,12 +102,12 @@
                 "progressionType": "reps",
                 "targetBounds": {
                   "min": 10.0,
-                  "max": 15.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 5.0,
+                  "value": 1.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
@@ -61,158 +118,16 @@
               }
             },
             {
-              "exerciseId": "user_1797712720154",
+              "exerciseId": "seed_glutes_bridge_bw",
               "comment": {
-                "en": "Leave 2-3 reps in reserve.",
-                "et": "Jäta 2-3 kordust varusse."
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "user_1797715001009",
-              "comment": {
-                "en": "Squeeze shoulder blades gently.",
-                "et": "Too abaluud rahulikult kokku."
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_hamstrings_seated_curl",
-              "comment": {
-                "en": "",
-                "et": ""
+                "en": "Bodyweight on a mat or firm bed. Squeeze glutes softly at the top.",
+                "et": "Keharaskusega matil. Pinguta ülaosas rahulikult tuharaid."
               },
               "variants": [],
               "targetSets": 2,
               "progressionConfig": {
                 "targetMetric": "reps",
                 "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_calves_seated_raise",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 12.0,
-                  "max": 20.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_carry_farmers_walk",
-              "comment": {
-                "en": "Tall posture, 20-40s carries.",
-                "et": "Sirge rüht, 20-40s kandmine."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "time",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 20.0,
-                  "max": 40.0,
-                  "unit": "seconds"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 30.0,
-                "fixedDistanceMeters": 0.0
-              }
-            }
-          ],
-          "mobilityExercises": [
-            {
-              "exerciseId": "seed_mobility_arm_circles",
-              "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
-              },
-              "variants": [],
-              "targetSets": 1,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
                 "targetBounds": {
                   "min": 10.0,
                   "max": 15.0,
@@ -231,10 +146,68 @@
               }
             },
             {
-              "exerciseId": "seed_mobility_ankle_circles",
+              "exerciseId": "seed_shoulders_lateral_raise_db",
               "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
+                "en": "Seated or standing with light dumbbells (or water bottles).",
+                "et": "Istuvalt või seistes kergete hantlitega (või veepudelitega)."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 10.0,
+                  "max": 15.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.5,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "seed_carry_farmers_walk",
+              "comment": {
+                "en": "Walk slowly around the room with tall posture holding light dumbbells or bags.",
+                "et": "Kõnni sirge rühiga toas ringi, hoides käes kergeid hantleid või poekotte."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "time",
+                "progressionType": "none",
+                "targetBounds": {
+                  "min": 20.0,
+                  "max": 40.0,
+                  "unit": "seconds"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 1.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 30.0,
+                "fixedDistanceMeters": 0.0
+              }
+            }
+          ],
+          "mobilityExercises": [
+            {
+              "exerciseId": "seed_mobility_arm_circles",
+              "comment": {
+                "en": "Gentle warm-up.",
+                "et": "Rahulik soojendus."
               },
               "variants": [],
               "targetSets": 1,
@@ -243,7 +216,7 @@
                 "progressionType": "none",
                 "targetBounds": {
                   "min": 10.0,
-                  "max": 15.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -261,8 +234,8 @@
             {
               "exerciseId": "seed_mobility_hip_circles",
               "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
+                "en": "Hold a chair back if needed.",
+                "et": "Vajadusel hoia tooli seljatoest."
               },
               "variants": [],
               "targetSets": 1,
@@ -271,6 +244,34 @@
                 "progressionType": "none",
                 "targetBounds": {
                   "min": 8.0,
+                  "max": 10.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "seed_mobility_ankle_circles",
+              "comment": {
+                "en": "Seated, both directions.",
+                "et": "Istuvalt, mõlemas suunas."
+              },
+              "variants": [],
+              "targetSets": 1,
+              "progressionConfig": {
+                "targetMetric": "none",
+                "progressionType": "none",
+                "targetBounds": {
+                  "min": 10.0,
                   "max": 12.0,
                   "unit": "reps"
                 },
@@ -292,13 +293,51 @@
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
+                "min": 8.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 5.0,
+                "value": 1.0,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 8.0,
+                "max": 12.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.0,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 10.0,
+                "max": 12.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 1.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
@@ -317,7 +356,7 @@
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 2.5,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
@@ -336,45 +375,7 @@
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 12.0,
-                "max": 20.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
+                "value": 0.5,
                 "unit": "kg"
               },
               "resetToFloor": 1,
@@ -393,7 +394,7 @@
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 2.5,
+                "value": 1.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
@@ -409,26 +410,7 @@
               "progressionType": "none",
               "targetBounds": {
                 "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0.0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -447,6 +429,25 @@
               "progressionType": "none",
               "targetBounds": {
                 "min": 8.0,
+                "max": 10.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.0,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "none",
+              "progressionType": "none",
+              "targetBounds": {
+                "min": 10.0,
                 "max": 12.0,
                 "unit": "reps"
               },
@@ -465,194 +466,54 @@
           "isMobility": 0
         },
         {
-          "id": "split_senior_fullbody_b",
+          "id": "split_senior_home_b",
           "name": {
-            "en": "Workout B",
-            "et": "Treening B"
+            "en": "Workout B (Home)",
+            "et": "Treening B (Kodu)"
           },
           "exercises": [
             {
-              "exerciseId": "user_1797716001003",
+              "exerciseId": "user_1797716001009",
               "comment": {
-                "en": "Can sit back to a sturdy chair/box for balance.",
-                "et": "Võib teha toeka tooli/kasti peale tasakaalu hoidmiseks."
+                "en": "Low sturdy step holding a railing or wall for balance. Each leg.",
+                "et": "Madal stabiilne aste, hoia tasakaaluks käsipuust või seinast. Mõlemale jalale."
               },
               "variants": [],
-              "targetSets": 3,
+              "targetSets": 2,
               "progressionConfig": {
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
                   "min": 8.0,
+                  "max": 10.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.5,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "seed_hamstrings_rdl_db",
+              "comment": {
+                "en": "Light dumbbells, soft knees, hinge hips back with a flat spine.",
+                "et": "Kerged hantlid, põlved kergelt kõverad, lükka puusad sirge seljaga taha."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 10.0,
                   "max": 12.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "user_1797715001005",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_shoulders_press_machine",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "user_1797716001010",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_glutes_abduction_machine",
-              "comment": {
-                "en": "Supports hip stability.",
-                "et": "Toetab puusade stabiilsust."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 12.0,
-                  "max": 20.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_shoulders_reverse_pec_deck",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 12.0,
-                  "max": 20.0,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 2.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0.0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
-              }
-            },
-            {
-              "exerciseId": "seed_biceps_curl_db",
-              "comment": {
-                "en": "",
-                "et": ""
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -666,28 +527,26 @@
                 "fixedTimeSeconds": 0.0,
                 "fixedDistanceMeters": 0.0
               }
-            }
-          ],
-          "mobilityExercises": [
+            },
             {
-              "exerciseId": "seed_mobility_wrist_circles",
+              "exerciseId": "seed_shoulders_press_db",
               "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
+                "en": "Seated on a sturdy chair with back support for stability.",
+                "et": "Istu toekal seljatoega toolil parema stabiilsuse jaoks."
               },
               "variants": [],
-              "targetSets": 1,
+              "targetSets": 2,
               "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
+                "targetMetric": "reps",
+                "progressionType": "reps",
                 "targetBounds": {
                   "min": 10.0,
-                  "max": 15.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0.5,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
@@ -698,10 +557,96 @@
               }
             },
             {
-              "exerciseId": "seed_mobility_cat_cow",
+              "exerciseId": "seed_shoulders_rear_delt_fly_db",
               "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
+                "en": "Seated leaning slightly forward, light weight for upper-back posture.",
+                "et": "Istuvalt kergelt ette kallutatult, kerge raskusega rühi toetamiseks."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 12.0,
+                  "max": 15.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.5,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "seed_biceps_curl_db",
+              "comment": {
+                "en": "Seated or standing, smooth controlled reps.",
+                "et": "Istuvalt või seistes, rahulikud kontrollitud kordused."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 10.0,
+                  "max": 12.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.5,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "seed_core_plank",
+              "comment": {
+                "en": "Elevated plank: hands against a wall or sturdy kitchen counter.",
+                "et": "Kõrgendatud plank: käed vastu seina või köögitasapinda."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "time",
+                "progressionType": "none",
+                "targetBounds": {
+                  "min": 15.0,
+                  "max": 30.0,
+                  "unit": "seconds"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 20.0,
+                "fixedDistanceMeters": 0.0
+              }
+            }
+          ],
+          "mobilityExercises": [
+            {
+              "exerciseId": "seed_mobility_wrist_circles",
+              "comment": {
+                "en": "Gentle warm-up.",
+                "et": "Rahulik soojendus."
               },
               "variants": [],
               "targetSets": 1,
@@ -709,7 +654,7 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 8.0,
+                  "min": 10.0,
                   "max": 12.0,
                   "unit": "reps"
                 },
@@ -728,8 +673,8 @@
             {
               "exerciseId": "seed_mobility_leg_swings",
               "comment": {
-                "en": "Hold a rail/wall for balance.",
-                "et": "Hoia tasakaaluks käsipuust või seinast."
+                "en": "Hold a wall or chair back for balance.",
+                "et": "Hoia tasakaaluks seinast või toolist."
               },
               "variants": [],
               "targetSets": 1,
@@ -738,7 +683,7 @@
                 "progressionType": "none",
                 "targetBounds": {
                   "min": 8.0,
-                  "max": 12.0,
+                  "max": 10.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -752,6 +697,34 @@
                 "fixedTimeSeconds": 0.0,
                 "fixedDistanceMeters": 0.0
               }
+            },
+            {
+              "exerciseId": "seed_flexibility_doorway_chest_stretch",
+              "comment": {
+                "en": "Gentle chest opener at the end.",
+                "et": "Õrn rinnavenitus lõpetuseks."
+              },
+              "variants": [],
+              "targetSets": 1,
+              "progressionConfig": {
+                "targetMetric": "time",
+                "progressionType": "none",
+                "targetBounds": {
+                  "min": 20.0,
+                  "max": 30.0,
+                  "unit": "seconds"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 20.0,
+                "fixedDistanceMeters": 0.0
+              }
             }
           ],
           "exerciseProgressionConfigs": [
@@ -760,121 +733,26 @@
               "progressionType": "reps",
               "targetBounds": {
                 "min": 8.0,
+                "max": 10.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.5,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 10.0,
                 "max": 12.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 12.0,
-                "max": 20.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 12.0,
-                "max": 20.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 2.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -887,6 +765,82 @@
               "fixedReps": 0,
               "fixedTimeSeconds": 0.0,
               "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 10.0,
+                "max": 12.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.5,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 12.0,
+                "max": 15.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.5,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "reps",
+              "progressionType": "reps",
+              "targetBounds": {
+                "min": 10.0,
+                "max": 12.0,
+                "unit": "reps"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.5,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "time",
+              "progressionType": "none",
+              "targetBounds": {
+                "min": 15.0,
+                "max": 30.0,
+                "unit": "seconds"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.0,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 20.0,
+              "fixedDistanceMeters": 0.0
             }
           ],
           "mobilityExerciseProgressionConfigs": [
@@ -895,25 +849,6 @@
               "progressionType": "none",
               "targetBounds": {
                 "min": 10.0,
-                "max": 15.0,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0.0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0.0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
-            },
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 8.0,
                 "max": 12.0,
                 "unit": "reps"
               },
@@ -933,7 +868,7 @@
               "progressionType": "none",
               "targetBounds": {
                 "min": 8.0,
-                "max": 12.0,
+                "max": 10.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -945,14 +880,33 @@
               "fixedWeight": 0.0,
               "fixedReps": 0,
               "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
+            },
+            {
+              "targetMetric": "time",
+              "progressionType": "none",
+              "targetBounds": {
+                "min": 20.0,
+                "max": 30.0,
+                "unit": "seconds"
+              },
+              "incrementAction": "increase_weight",
+              "stepIncrement": {
+                "value": 0.0,
+                "unit": "kg"
+              },
+              "resetToFloor": 1,
+              "fixedWeight": 0.0,
+              "fixedReps": 0,
+              "fixedTimeSeconds": 20.0,
               "fixedDistanceMeters": 0.0
             }
           ],
           "isMobility": 0
         }
       ],
-      "createdAt": "2026-12-28T00:02:00.000",
-      "updatedAt": "2026-12-28T00:02:00.000",
+      "createdAt": "2026-12-28T00:04:00.000",
+      "updatedAt": "2026-12-28T00:04:00.000",
       "orderIndex": 0,
       "profileId": "default_profile",
       "isStarred": 0,
@@ -987,55 +941,6 @@
         "fr": "Haltères le long du corps, fléchissez les coudes en gardant les bras fixes puis redescendez jusqu'à l'extension complète.",
         "de": "Halte die Kurzhanteln seitlich, curle sie mit ruhigem Oberarm nach oben und senke sie kontrolliert bis zur Streckung ab.",
         "et": "Hoia hantleid külgedel, kõverda küünarnukkidest üles õlavarsi paigal hoides ja langeta sujuvalt sirgete käteni."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "seed_calves_seated_raise",
-      "name": {
-        "en": "Seated Calf Raise",
-        "es": "Elevación de talones sentado",
-        "fr": "Mollets assis",
-        "de": "Wadenheben sitzend",
-        "et": "Pöiatõus istudes"
-      },
-      "tags": [
-        "tag_calves",
-        "tag_machine",
-        "tag_isolation",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit with the thigh pad resting snugly above your knees, lower your heels below the platform for a deep stretch, and press up onto the balls of your feet.",
-        "es": "Siéntate con la almohadilla firme sobre las rodillas, baja los talones por debajo de la plataforma y empuja hacia arriba sobre las puntas.",
-        "fr": "Assis coussin calé au-dessus des genoux, descendez les talons sous la plateforme pour étirer puis poussez sur la pointe des pieds.",
-        "de": "Sitze mit dem Polster fest über den Knien, senke die Fersen tief unter die Plattform ab und drücke dich auf die Fußballen hoch.",
-        "et": "Istu reiepadi kindlalt põlvede kohal, langeta kannad platvormist allapoole sügavasse venitusse ja suru end päkkadele üles."
       },
       "media": [],
       "metrics": {
@@ -1113,18 +1018,116 @@
       "photos": []
     },
     {
-      "id": "seed_glutes_abduction_machine",
+      "id": "seed_core_plank",
       "name": {
-        "en": "Hip Abduction Machine",
-        "es": "Abducción de cadera en máquina",
-        "fr": "Abduction de hanches à la machine",
-        "de": "Abduktorenmaschine",
-        "et": "Puusade eemaldamine masinal"
+        "en": "Plank",
+        "es": "Plancha abdominal",
+        "fr": "Planche",
+        "de": "Unterarmstütz",
+        "et": "Plank"
+      },
+      "tags": [
+        "tag_core",
+        "tag_bodyweight",
+        "tag_hold",
+        "tag_isometric",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Support your body on your forearms and toes with elbows under your shoulders, brace your abs and glutes to keep a straight line from head to heels, and hold without letting your hips sag.",
+        "es": "Apóyate en antebrazos y puntas con los codos bajo los hombros, activa abdomen y glúteos para mantener una línea recta y aguanta sin que caiga la cadera.",
+        "fr": "Appuyez-vous sur les avant-bras et les pointes coudes sous les épaules, gainez abdos et fessiers pour garder l'alignement et maintenez sans creuser le dos.",
+        "de": "Stütze dich auf Unterarmen und Zehen ab, Ellbogen unter den Schultern, spanne Rumpf und Gesäß an und halte eine gerade Linie ohne durchzuhängen.",
+        "et": "Toeta end küünarvartele ja varvastele küünarnukid õlgade all, pingesta kere- ja tuharalihased sirgeks jooneks ning hoia asendit puusi läbi laskmata."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 0.5
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_flexibility_doorway_chest_stretch",
+      "name": {
+        "en": "Doorway Chest Stretch",
+        "es": "Estiramiento de pecho en marco",
+        "fr": "Étirement des pectoraux à l'encadrement",
+        "de": "Türrahmen-Brustdehnung",
+        "et": "Rinna venitus ukseavas"
+      },
+      "tags": [
+        "tag_bodyweight",
+        "tag_flexibility",
+        "tag_bilateral"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Place your forearms or hands against a doorway or rack frame at roughly shoulder height, step one foot forward to gently open the chest, and hold with relaxed shoulders.",
+        "es": "Apoya los antebrazos o las manos en el marco de una puerta o soporte a la altura de los hombros, da un paso adelante para abrir el pecho y mantén.",
+        "fr": "Placez les avant-bras ou les mains sur l'encadrement à hauteur d'épaules, avancez un pied pour ouvrir la poitrine puis maintenez épaules relâchées.",
+        "de": "Lege Unterarme oder Hände etwa auf Schulterhöhe am Türrahmen an, gehe mit einem Fuß vor zur sanften Brustöffnung und halte die Position.",
+        "et": "Toeta käsivarred või peopesad umbes õla kõrgusel uksepiidale või püstikule, astu üks jalg ette rinna avamiseks ja hoia lõdvestunud õlgadega."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": false
+        },
+        "reps": {
+          "enabled": false
+        },
+        "time": {
+          "enabled": true
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_glutes_bridge_bw",
+      "name": {
+        "en": "Glute Bridge",
+        "es": "Puente de glúteos",
+        "fr": "Pont fessier",
+        "de": "Glute Bridge",
+        "et": "Puusatõsted põrandal"
       },
       "tags": [
         "tag_glutes",
-        "tag_abductors",
-        "tag_machine",
+        "tag_hamstrings",
+        "tag_bodyweight",
+        "tag_hinge",
         "tag_isolation",
         "tag_bilateral",
         "tag_weightlifting"
@@ -1132,11 +1135,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit upright with the outer pads against your knees, press your legs outward against resistance to work the upper/outer glutes, and return slowly.",
-        "es": "Siéntate erguido con las almohadillas en la cara externa de las rodillas, abre las piernas contra resistencia y vuelve despacio.",
-        "fr": "Asseyez-vous droit coussins contre l'extérieur des genoux, écartez les jambes contre la résistance et revenez lentement.",
-        "de": "Sitze aufrecht mit den Polstern außen an den Knien, drücke die Beine gegen den Widerstand nach außen und führe sie langsam zurück.",
-        "et": "Istu sirgelt padjad põlvede välisküljel, suru jalad vastu koormust laiali tuhara ülaosa treenimiseks ja lase aeglaselt tagasi."
+        "en": "Lie on your back with knees bent and feet flat, squeeze your glutes to lift your hips into a straight bridge, pause briefly, and lower with control.",
+        "es": "Túmbate boca arriba con las rodillas flexionadas, aprieta los glúteos para elevar la cadera, haz una breve pausa y baja con control.",
+        "fr": "Allongez-vous sur le dos genoux fléchis, contractez les fessiers pour monter le bassin en alignement, marquez une pause et redescendez.",
+        "de": "Lege dich auf den Rücken mit aufgestellten Füßen, spanne das Gesäß an um die Hüfte zu heben, halte kurz und senke kontrolliert ab.",
+        "et": "Lama selili kõverdatud põlvedega, pinguta tuharaid ja tõsta puusad sirgeks sillaks, tee lühike paus ning langeta kontrollitult."
       },
       "media": [],
       "metrics": {
@@ -1156,36 +1159,39 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
+          "enabled": true,
+          "factor": 0.5
         }
       },
       "photos": []
     },
     {
-      "id": "seed_hamstrings_seated_curl",
+      "id": "seed_hamstrings_rdl_db",
       "name": {
-        "en": "Seated Leg Curl",
-        "es": "Curl femoral sentado",
-        "fr": "Curl ischios assis",
-        "de": "Beinbeuger sitzend",
-        "et": "Jalgade kõverdamine istudes"
+        "en": "Dumbbell Romanian Deadlift",
+        "es": "Peso muerto rumano con mancuernas",
+        "fr": "Soulevé de terre roumain aux haltères",
+        "de": "Rumänisches Kreuzheben (Kurzhantel)",
+        "et": "Rumeenia jõutõmme hantlitega"
       },
       "tags": [
         "tag_hamstrings",
-        "tag_machine",
-        "tag_isolation",
+        "tag_glutes",
+        "tag_back",
+        "tag_dumbbell",
+        "tag_hinge",
+        "tag_compound",
         "tag_bilateral",
         "tag_weightlifting"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Lock the thigh pad firmly over your knees, curl the roller down and back under your seat to contract the hamstrings, and return smoothly.",
-        "es": "Ajusta la almohadilla sobre los muslos, lleva el rodillo hacia abajo y atrás para contraer los isquiotibiales y regresa con control.",
-        "fr": "Bloquez le coussin sur les cuisses, ramenez le boudin vers le bas et l'arrière pour contracter les ischios, puis revenez lentement.",
-        "de": "Fixiere das Oberschenkelpolster fest über den Knien, ziehe die Rolle nach unten und hinten zur Anspannung und führe sie kontrolliert zurück.",
-        "et": "Fikseeri reiepadi kindlalt reitele, tõmba rullik alla ja taha tagareie pingutamiseks ning lase sujuvalt tagasi."
+        "en": "Hold dumbbells in front of your thighs, hinge back with a flat spine until your hamstrings stretch, and drive your hips forward to return to standing.",
+        "es": "Sujeta mancuernas frente a los muslos, flexiona la cadera con la espalda neutra hasta sentir el estiramiento femoral y sube extendiendo la cadera.",
+        "fr": "Tenez des haltères devant les cuisses, reculez les hanches dos neutre jusqu'à l'étirement des ischios, puis remontez en verrouillant les hanches.",
+        "de": "Halte Kurzhanteln vor den Oberschenkeln, beuge dich mit geradem Rücken aus der Hüfte bis zur Dehnung und richte dich wieder auf.",
+        "et": "Hoia hantleid reite ees, painuta puusast sirge seljaga kuni tagareie venituseni ja tõuse puusasirutusega tagasi püsti."
       },
       "media": [],
       "metrics": {
@@ -1281,53 +1287,6 @@
         "fr": "Debout bras tendus sur les côtés, enchaînez des cercles réguliers vers l'avant puis l'arrière sans hausser les épaules.",
         "de": "Stehe aufrecht mit seitlich gestreckten Armen und mache gleichmäßige Kreise vor- und rückwärts ohne die Schultern hochzuziehen.",
         "et": "Seisa sirgelt käed külgedel sirutatult ja tee ühtlaseid ringe ette ning taha õlgu kehitamata."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "seed_mobility_cat_cow",
-      "name": {
-        "en": "Cat-Cow",
-        "es": "Gato-vaca",
-        "fr": "Chat-vache",
-        "de": "Katze-Kuh",
-        "et": "Kass-lehm"
-      },
-      "tags": [
-        "tag_bodyweight",
-        "tag_mobility",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Start on hands and knees with wrists under shoulders and knees under hips, then alternate smoothly between rounding your spine up and gently arching your chest forward.",
-        "es": "Comienza a cuatro patas con las muñecas bajo los hombros y las rodillas bajo las caderas, y alterna con suavidad entre redondear la espalda y arquear ligeramente el pecho.",
-        "fr": "À quatre pattes poignets sous les épaules et genoux sous les hanches, alternez doucement entre l'arrondi du dos et une légère extension du buste.",
-        "de": "Starte im Vierfüßlerstand mit Handgelenken unter den Schultern und wechsle ruhig zwischen Rundrücken und sanftem Aufrichten der Brust.",
-        "et": "Alusta neljakäpukil randmed õlgade all ja põlved puusade all ning vaheta sujuvalt selja ümardamist ja rindkere kerget sirutamist."
       },
       "media": [],
       "metrics": {
@@ -1497,19 +1456,69 @@
       "photos": []
     },
     {
-      "id": "seed_shoulders_press_machine",
+      "id": "seed_shoulders_lateral_raise_db",
       "name": {
-        "en": "Machine Shoulder Press",
-        "es": "Press de hombros en máquina",
-        "fr": "Développé épaules à la machine",
-        "de": "Schulterpresse (Maschine)",
-        "et": "Õlgade surumine masinal"
+        "en": "Dumbbell Lateral Raise",
+        "es": "Elevaciones laterales con mancuernas",
+        "fr": "Élévations latérales aux haltères",
+        "de": "Seitheben (Kurzhantel)",
+        "et": "Hantlite tõsted küljele"
+      },
+      "tags": [
+        "tag_side_delt",
+        "tag_dumbbell",
+        "tag_vertical_push",
+        "tag_isolation",
+        "tag_bilateral",
+        "tag_weightlifting"
+      ],
+      "variants": [],
+      "variantNameMaps": {},
+      "description": {
+        "en": "Stand tall with dumbbells at your sides and a slight elbow bend, raise your arms out to shoulder height leading with the elbows, and lower slowly.",
+        "es": "De pie con las mancuernas a los lados y ligera flexión de codos, eleva los brazos hasta la altura de los hombros y baja despacio.",
+        "fr": "Debout haltères le long du corps coudes légèrement fléchis, levez les bras à hauteur d'épaules en guidant par les coudes et redescendez.",
+        "de": "Stehe aufrecht mit leicht gebeugten Ellbogen, hebe die Arme seitlich bis auf Schulterhöhe und senke sie langsam ab.",
+        "et": "Seisa sirgelt hantlid külgedel ja küünarnukid kergelt kõverdatud, tõsta käed õlgade kõrgusele ja langeta aeglaselt."
+      },
+      "media": [],
+      "metrics": {
+        "weight": {
+          "enabled": true
+        },
+        "reps": {
+          "enabled": true
+        },
+        "time": {
+          "enabled": false
+        },
+        "distance": {
+          "enabled": false
+        },
+        "rir": {
+          "enabled": false
+        },
+        "bodyweight": {
+          "enabled": false,
+          "factor": 1.0
+        }
+      },
+      "photos": []
+    },
+    {
+      "id": "seed_shoulders_press_db",
+      "name": {
+        "en": "Dumbbell Shoulder Press",
+        "es": "Press de hombros con mancuernas",
+        "fr": "Développé épaules aux haltères",
+        "de": "Schulterdrücken (Kurzhantel)",
+        "et": "Õlgade surumine hantlitega"
       },
       "tags": [
         "tag_front_delt",
         "tag_side_delt",
         "tag_triceps",
-        "tag_machine",
+        "tag_dumbbell",
         "tag_vertical_push",
         "tag_compound",
         "tag_bilateral",
@@ -1518,11 +1527,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Adjust the seat so handles sit near shoulder height, brace your back against the pad, press overhead smoothly, and lower under control.",
-        "es": "Ajusta el asiento para que las asas queden a la altura de los hombros, apoya la espalda, empuja hacia arriba y baja con control.",
-        "fr": "Réglez le siège poignées à hauteur d'épaules, dos plaqué contre le dossier, poussez vers le haut et redescendez avec contrôle.",
-        "de": "Stelle den Sitz so ein, dass die Griffe auf Schulterhöhe sind, drücke sie nach oben und senke sie kontrolliert ab.",
-        "et": "Reguleeri iste nii, et käepidemed on õlgade kõrgusel, suru üles ja langeta kontrollitult."
+        "en": "Sit or stand with dumbbells at shoulder height, press them upward until your arms are extended without clanking them together, and lower smoothly.",
+        "es": "Siéntate o ponte de pie con las mancuernas a la altura de los hombros, empújalas hacia arriba hasta extender los brazos y baja con control.",
+        "fr": "Assis ou debout haltères à hauteur d'épaules, poussez-les vers le haut jusqu'à l'extension des bras sans les entrechoquer et redescendez.",
+        "de": "Sitze oder stehe mit Kurzhanteln auf Schulterhöhe, drücke sie nach oben bis zur Streckung und senke sie kontrolliert ab.",
+        "et": "Istu või seisa hantlid õlgade kõrgusel, suru need sirgete käteni üles ilma kokku löömata ja langeta sujuvalt."
       },
       "media": [],
       "metrics": {
@@ -1549,18 +1558,17 @@
       "photos": []
     },
     {
-      "id": "seed_shoulders_reverse_pec_deck",
+      "id": "seed_shoulders_rear_delt_fly_db",
       "name": {
-        "en": "Reverse Pec Deck",
-        "es": "Pec deck inverso",
-        "fr": "Oiseau à la machine",
-        "de": "Butterfly Reverse",
-        "et": "Tagaõla lendamine masinal"
+        "en": "Bent-Over Rear Delt Fly",
+        "es": "Pájaros con mancuernas",
+        "fr": "Oiseau aux haltères",
+        "de": "Vorgebeugtes Seitheben",
+        "et": "Tagaõla lendamine hantlitega"
       },
       "tags": [
         "tag_rear_delt",
-        "tag_back",
-        "tag_machine",
+        "tag_dumbbell",
         "tag_horizontal_pull",
         "tag_isolation",
         "tag_bilateral",
@@ -1569,11 +1577,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit facing the pad with your chest supported, sweep the handles back in a wide arc to squeeze your rear delts, and return under control.",
-        "es": "Siéntate de frente al respaldo con el pecho apoyado, abre las asas en un arco amplio para activar el deltoides posterior y vuelve con control.",
-        "fr": "Face au dossier poitrine calée, ouvrez les poignées en arc large pour contracter les deltoïdes postérieurs et revenez avec contrôle.",
-        "de": "Sitze mit der Brust am Polster, führe die Griffe in einem weiten Bogen nach hinten für die hintere Schulter und kehre kontrolliert zurück.",
-        "et": "Istu näoga vastu tuge, too käepidemed laias kaares taha tagaõla pingutamiseks ja lase kontrollitult tagasi."
+        "en": "Hinge forward with a flat back holding dumbbells beneath your chest, raise them out to the sides with soft elbows, and lower slowly.",
+        "es": "Inclina el torso con la espalda recta y las mancuernas bajo el pecho, elévalas hacia los lados con los codos semiflexionados y baja despacio.",
+        "fr": "Buste penché dos plat haltères sous la poitrine, écartez les bras coudes souples pour cibler l'arrière d'épaule et redescendez.",
+        "de": "Beuge dich mit geradem Rücken vor, hebe die Kurzhanteln mit leicht gebeugten Ellbogen seitlich an und senke sie langsam ab.",
+        "et": "Kalluta ülakeha sirge seljaga ette, tõsta hantlid kergelt kõverdatud küünarnukkidega külgedele ja langeta aeglaselt."
       },
       "media": [],
       "metrics": {
@@ -1600,19 +1608,19 @@
       "photos": []
     },
     {
-      "id": "user_1797712720154",
+      "id": "user_1797713997740",
       "name": {
-        "en": "Machine Chest Press",
-        "es": "Press de pecho en máquina",
-        "fr": "Développé assis à la machine",
-        "de": "Brustpresse (Maschine)",
-        "et": "Rinnasurumine masinal"
+        "en": "Push-Up",
+        "es": "Flexiones",
+        "fr": "Pompes",
+        "de": "Liegestütze",
+        "et": "Kätekõverdused"
       },
       "tags": [
         "tag_chest",
-        "tag_triceps",
         "tag_front_delt",
-        "tag_machine",
+        "tag_triceps",
+        "tag_bodyweight",
         "tag_horizontal_push",
         "tag_compound",
         "tag_bilateral",
@@ -1621,11 +1629,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit upright with your back firmly against the pad, grip the handles at chest height, and press forward smoothly until your arms are extended.",
-        "es": "Siéntate erguido con la espalda firme contra el respaldo, agarra las asas a la altura del pecho y empuja hacia adelante de forma fluida hasta extender los brazos.",
-        "fr": "Asseyez-vous droit avec le dos bien calé contre le dossier, saisissez les poignées à hauteur de la poitrine et poussez vers l'avant de manière fluide jusqu'à tendre les bras.",
-        "de": "Setze dich aufrecht mit festem Rückenkontakt an das Polster, greife die Griffe auf Brusthöhe und drücke sie gleichmäßig nach vorn, bis deine Arme gestreckt sind.",
-        "et": "Istu sirgelt, selg kindlalt vastu seljatuge, haara käepidemetest rinna kõrguselt ja suru sujuvalt ette kuni sirgete käteni."
+        "en": "Start in a rigid plank with hands slightly wider than shoulder-width, lower your chest close to the floor, and press back up with your core braced.",
+        "es": "Comienza en plancha firme con las manos algo más abiertas que los hombros, baja el pecho cerca del suelo y empuja hacia arriba con el core activo.",
+        "fr": "Commencez en planche gainée avec les mains un peu plus larges que les épaules, descendez la poitrine près du sol et poussez pour remonter.",
+        "de": "Starte in einer stabilen Plank-Position mit den Händen etwas weiter als schulterbreit, senke die Brust nah an den Boden und drücke dich wieder hoch.",
+        "et": "Alusta stabiilses planguasendis kätega õlgadest veidi laiemalt, langeta rind põranda lähedale ja suru end pinges kerelihastega tagasi üles."
       },
       "media": [],
       "metrics": {
@@ -1645,89 +1653,39 @@
           "enabled": false
         },
         "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
+          "enabled": true,
+          "factor": 0.65
         }
       },
       "photos": []
     },
     {
-      "id": "user_1797715001005",
+      "id": "user_1797715001007",
       "name": {
-        "en": "Machine Lat Pulldown",
-        "es": "Jalón al pecho en máquina",
-        "fr": "Tirage vertical à la machine",
-        "de": "Latzug (Maschine)",
-        "et": "Ülatõmme masinal"
+        "en": "Dumbbell Row",
+        "es": "Remo con mancuerna",
+        "fr": "Rowing haltère",
+        "de": "Kurzhantelrudern",
+        "et": "Tõmbed hantliga ettekallutatult"
       },
       "tags": [
         "tag_back",
-        "tag_machine",
-        "tag_vertical_pull",
-        "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting",
-        "tag_biceps",
-        "tag_rear_delt"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit securely in the machine, grip the overhead handles, and pull them down along the guided path until your elbows reach your sides.",
-        "es": "Siéntate firme en la máquina, agarra las asas superiores y tira hacia abajo por el recorrido guiado hasta llevar los codos a los costados.",
-        "fr": "Asseyez-vous solidement dans la machine, saisissez les poignées hautes et tirez-les vers le bas le long de la trajectoire guidée jusqu'à amener les coudes près du buste.",
-        "de": "Setze dich fest in die Maschine, greife die oberen Griffe und ziehe sie auf der geführten Bahn nach unten, bis die Ellbogen seitlich am Körper sind.",
-        "et": "Istu kindlalt masinal, haara ülemistest käepidemetest ja tõmba need juhitud trajektooril alla, kuni küünarnukid jõuavad külgedele."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797715001009",
-      "name": {
-        "en": "Machine Row",
-        "es": "Remo en máquina",
-        "fr": "Rowing à la machine",
-        "de": "Rudern (Maschine)",
-        "et": "Tõmbed masinal"
-      },
-      "tags": [
-        "tag_back",
-        "tag_machine",
+        "tag_dumbbell",
         "tag_horizontal_pull",
         "tag_compound",
-        "tag_bilateral",
-        "tag_weightlifting"
+        "tag_unilateral",
+        "tag_weightlifting",
+        "tag_rear_delt",
+        "tag_biceps"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Brace your chest against the pad, pull the handles smoothly back toward your ribs, pause briefly, and return with control.",
-        "es": "Apoya el pecho en el respaldo, tira de las asas suavemente hacia tus costillas, haz una breve pausa y vuelve con control.",
-        "fr": "Plaquez la poitrine contre le coussin, tirez les poignées vers vos côtes, marquez une courte pause et revenez avec contrôle.",
-        "de": "Drücke die Brust gegen das Polster, ziehe die Griffe gleichmäßig zu den Rippen, halte kurz inne und führe sie kontrolliert zurück.",
-        "et": "Toeta rind vastu patja, tõmba käepidemed sujuvalt roiete suunas, tee lühike paus ja lase kontrollitult tagasi."
+        "en": "Support one hand and knee on a bench, pull the dumbbell toward your hip with your elbow close to your body, and lower back to a full stretch.",
+        "es": "Apoya una mano y una rodilla en un banco, tira de la mancuerna hacia la cadera con el codo pegado al cuerpo y baja hasta estirar por completo.",
+        "fr": "Appuyez une main et un genou sur un banc, tirez l'haltère vers la hanche coude près du corps et redescendez jusqu'à un étirement complet.",
+        "de": "Stütze eine Hand und ein Knie auf einer Bank ab, ziehe die Kurzhantel mit engem Ellbogen zur Hüfte und senke sie in die volle Dehnung ab.",
+        "et": "Toeta üks käsi ja põlv pingile, tõmba hantel puusa suunas hoides küünarnuki keha lähedal ning langeta tagasi täisvenitusse."
       },
       "media": [],
       "metrics": {
@@ -1805,80 +1763,31 @@
       "photos": []
     },
     {
-      "id": "user_1797716001004",
+      "id": "user_1797716001009",
       "name": {
-        "en": "Leg Press",
-        "es": "Prensa de piernas",
-        "fr": "Presse à cuisses",
-        "de": "Beinpresse",
-        "et": "Jalapress"
+        "en": "Step-Up",
+        "es": "Subida al cajón",
+        "fr": "Step-up",
+        "de": "Step-Up",
+        "et": "Astmele astumine"
       },
       "tags": [
         "tag_quads",
         "tag_glutes",
-        "tag_machine",
-        "tag_squat",
+        "tag_dumbbell",
+        "tag_lunge",
         "tag_compound",
-        "tag_bilateral",
+        "tag_unilateral",
         "tag_weightlifting"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit firmly against the backrest with feet shoulder-width on the sled, lower the platform under control without lifting your hips, and press back up without locking your knees hard.",
-        "es": "Siéntate firme contra el respaldo con los pies al ancho de los hombros, baja la plataforma con control sin despegar la cadera y empuja sin bloquear fuerte las rodillas.",
-        "fr": "Asseyez-vous bien calé contre le dossier, pieds largeur d'épaules sur le plateau, descendez avec contrôle sans décoller les hanches et poussez sans verrouiller brutalement les genoux.",
-        "de": "Sitze fest am Polster mit den Füßen schulterbreit auf der Platte, senke das Gewicht kontrolliert ab ohne das Gesäß abzuheben und drücke es ohne hartes Durchstrecken wieder hoch.",
-        "et": "Istu kindlalt vastu seljatuge jalad õlgade laiuselt platvormil, langeta raskus kontrollitult puusi tõstmata ja suru tagasi üles põlvi järsult lukustamata."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1.0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_1797716001010",
-      "name": {
-        "en": "Leg Extension",
-        "es": "Extensión de cuádriceps",
-        "fr": "Extension de jambes",
-        "de": "Beinstrecker",
-        "et": "Jalgade sirutamine"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_machine",
-        "tag_isolation",
-        "tag_bilateral",
-        "tag_weightlifting"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit with your knees aligned with the machine pivot, extend your legs smoothly until straight to contract the quads, pause briefly, and lower with control.",
-        "es": "Siéntate alineando las rodillas con el eje de la máquina, extiende las piernas con control para contraer los cuádriceps, haz una breve pausa y baja despacio.",
-        "fr": "Asseyez-vous les genoux alignés avec l'axe de la machine, tendez les jambes de manière fluide pour contracter les quadriceps, marquez une pause et redescendez avec contrôle.",
-        "de": "Sitze mit den Knien auf Höhe der Drehachse, strecke die Beine gleichmäßig aus um die Oberschenkel anzuspannen, halte kurz und senke kontrolliert ab.",
-        "et": "Istu põlved masina teljega kohakuti, siruta jalad sujuvalt sirgeks nelipealihase pingutamiseks, tee lühike paus ja langeta kontrollitult tagasi."
+        "en": "Place one foot firmly on a bench or box, drive through that heel to stand all the way up without pushing off the back foot, and lower yourself back down with control.",
+        "es": "Apoya un pie firme sobre un banco o cajón, empuja con ese talón para subir sin impulsarte con el pie trasero y baja de forma controlada.",
+        "fr": "Posez un pied fermement sur un banc ou une box, poussez sur ce talon pour monter sans prendre d'élan avec le pied arrière et redescendez avec contrôle.",
+        "de": "Stelle einen Fuß fest auf eine Bank oder Box, drücke dich über diese Ferse ohne Schwung vom hinteren Fuß nach oben und senke dich kontrolliert ab.",
+        "et": "Aseta üks jalg kindlalt pingile või kastile, suru end selle kannaga üles ilma tagumise jalaga hoogu andmata ja langeta end kontrollitult tagasi alla."
       },
       "media": [],
       "metrics": {
