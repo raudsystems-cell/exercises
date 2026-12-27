@@ -45,20 +45,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 8.0,
-                  "max": 12.0,
+                  "min": 8,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1.0,
+                  "value": 1,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -73,20 +73,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 8.0,
-                  "max": 12.0,
+                  "min": 8,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -101,20 +101,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1.0,
+                  "value": 1,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -129,20 +129,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
+                  "min": 10,
+                  "max": 15,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -157,8 +157,8 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 15.0,
+                  "min": 10,
+                  "max": 15,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -167,10 +167,10 @@
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -185,20 +185,20 @@
                 "targetMetric": "time",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 20.0,
-                  "max": 40.0,
+                  "min": 20,
+                  "max": 40,
                   "unit": "seconds"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1.0,
+                  "value": 1,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 30.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 30,
+                "fixedDistanceMeters": 0
               }
             }
           ],
@@ -215,20 +215,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -243,20 +243,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 8.0,
-                  "max": 10.0,
+                  "min": 8,
+                  "max": 10,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -271,20 +271,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             }
           ],
@@ -293,84 +293,84 @@
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 8.0,
-                "max": 12.0,
+                "min": 8,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1.0,
+                "value": 1,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 8.0,
-                "max": 12.0,
+                "min": 8,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1.0,
+                "value": 1,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
+                "min": 10,
+                "max": 15,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 15.0,
+                "min": 10,
+                "max": 15,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -379,29 +379,29 @@
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "time",
               "progressionType": "none",
               "targetBounds": {
-                "min": 20.0,
-                "max": 40.0,
+                "min": 20,
+                "max": 40,
                 "unit": "seconds"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1.0,
+                "value": 1,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 30.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 30,
+              "fixedDistanceMeters": 0
             }
           ],
           "mobilityExerciseProgressionConfigs": [
@@ -409,58 +409,58 @@
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 8.0,
-                "max": 10.0,
+                "min": 8,
+                "max": 10,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             }
           ],
           "isMobility": 0
@@ -484,20 +484,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 8.0,
-                  "max": 10.0,
+                  "min": 8,
+                  "max": 10,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -512,20 +512,20 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1.0,
+                  "value": 1,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -540,8 +540,8 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -550,10 +550,10 @@
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -568,8 +568,8 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 12.0,
-                  "max": 15.0,
+                  "min": 12,
+                  "max": 15,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -578,10 +578,10 @@
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -596,8 +596,8 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -606,10 +606,10 @@
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -624,20 +624,20 @@
                 "targetMetric": "time",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 15.0,
-                  "max": 30.0,
+                  "min": 15,
+                  "max": 30,
                   "unit": "seconds"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 20.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 20,
+                "fixedDistanceMeters": 0
               }
             }
           ],
@@ -654,20 +654,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 10.0,
-                  "max": 12.0,
+                  "min": 10,
+                  "max": 12,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -682,20 +682,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 8.0,
-                  "max": 10.0,
+                  "min": 8,
+                  "max": 10,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 0,
+                "fixedDistanceMeters": 0
               }
             },
             {
@@ -710,20 +710,20 @@
                 "targetMetric": "time",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 20.0,
-                  "max": 30.0,
+                  "min": 20,
+                  "max": 30,
                   "unit": "seconds"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0.0,
+                  "value": 0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0.0,
+                "fixedWeight": 0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 20.0,
-                "fixedDistanceMeters": 0.0
+                "fixedTimeSeconds": 20,
+                "fixedDistanceMeters": 0
               }
             }
           ],
@@ -732,46 +732,46 @@
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 8.0,
-                "max": 10.0,
+                "min": 8,
+                "max": 10,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1.0,
+                "value": 1,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -780,17 +780,17 @@
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 12.0,
-                "max": 15.0,
+                "min": 12,
+                "max": 15,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -799,17 +799,17 @@
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -818,29 +818,29 @@
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "time",
               "progressionType": "none",
               "targetBounds": {
-                "min": 15.0,
-                "max": 30.0,
+                "min": 15,
+                "max": 30,
                 "unit": "seconds"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 20.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 20,
+              "fixedDistanceMeters": 0
             }
           ],
           "mobilityExerciseProgressionConfigs": [
@@ -848,58 +848,58 @@
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 10.0,
-                "max": 12.0,
+                "min": 10,
+                "max": 12,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 8.0,
-                "max": 10.0,
+                "min": 8,
+                "max": 10,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 0,
+              "fixedDistanceMeters": 0
             },
             {
               "targetMetric": "time",
               "progressionType": "none",
               "targetBounds": {
-                "min": 20.0,
-                "max": 30.0,
+                "min": 20,
+                "max": 30,
                 "unit": "seconds"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0.0,
+                "value": 0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0.0,
+              "fixedWeight": 0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 20.0,
-              "fixedDistanceMeters": 0.0
+              "fixedTimeSeconds": 20,
+              "fixedDistanceMeters": 0
             }
           ],
           "isMobility": 0
@@ -1063,7 +1063,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1162,7 +1162,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1212,7 +1212,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1313,7 +1313,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1364,7 +1364,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1414,7 +1414,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1464,7 +1464,7 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1.0
+          "factor": 1
         }
       },
       "photos": []
@@ -1560,7 +1560,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
@@ -1608,7 +1608,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
@@ -1656,7 +1656,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
@@ -1704,7 +1704,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
@@ -1751,7 +1751,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
@@ -1798,7 +1798,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.0
+          "factor": 0
         }
       },
       "photos": []
