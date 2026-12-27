@@ -1,18 +1,18 @@
 {
   "version": 9,
   "profileId": "default_profile",
-  "exportedAt": "2026-12-28T00:07:00.000000",
+  "exportedAt": "2026-12-28T00:25:00.000000",
   "profiles": [],
   "preferences": [],
   "routines": [
     {
-      "id": "routine_senior_home_80f_custom",
+      "id": "routine_80f_simple_home",
       "name": {
-        "en": "80+ Home Muscle & Strength",
-        "de": "80+ Heimtraining Muskelaufbau",
-        "es": "80+ Fuerza en casa",
-        "et": "80+ Kodune lihastreening",
-        "fr": "80+ Muscle à la maison"
+        "en": "80+ Simple Home Workout",
+        "de": "80+ Einfaches Heimtraining",
+        "es": "80+ Entrenamiento sencillo en casa",
+        "et": "80+ Lihtne kodutreening",
+        "fr": "80+ Entraînement simple à la maison"
       },
       "category": "",
       "tags": [
@@ -22,22 +22,22 @@
         "tag_strength"
       ],
       "description": {
-        "en": "Custom home muscle-building routine for an 80-year-old woman using chair-supported squats, countertop push-ups, light dumbbells, and gentle mobility. Alternate A and B 2-3x/week.",
-        "et": "Kohandatud kodune lihastreeningu kava 80-aastasele naisele (toolilt tõusmine, tasapinnal kätekõverdused, kerged hantlid ja liikuvus). Vahelda A ja B 2-3x nädalas."
+        "en": "One simple full-body home workout for an 80-year-old woman. No gym equipment needed—just a sturdy chair, a counter/wall, and a light household item to pull (like a water bottle or bag). Do 2-3 times per week with rest days in between.",
+        "et": "Üks lihtne kogu keha kodutreening 80-aastasele naisele. Varustust pole vaja — piisab toekast toolist, tasapinnast/seinast ja kergest kodusest esemest tõmbamiseks (nt veepudel või kott). Tee 2-3 korda nädalas puhkepäevadega vahel."
       },
       "splits": [
         {
-          "id": "split_senior_home_custom_a",
+          "id": "split_80f_simple_home_1",
           "name": {
-            "en": "Workout A (Home)",
-            "et": "Treening A (Kodu)"
+            "en": "Full Body (Home)",
+            "et": "Kogu keha (Kodu)"
           },
           "exercises": [
             {
-              "exerciseId": "user_senior_80f_chair_squat",
+              "exerciseId": "user_home_80f_sit_to_stand",
               "comment": {
-                "en": "Chair-assisted squat; pause lightly on the seat.",
-                "et": "Toolilt tõusmine; puuduta istet kergelt."
+                "en": "Sturdy chair, controlled tempo.",
+                "et": "Toekas tool, rahulik tempo."
               },
               "variants": [],
               "targetSets": 3,
@@ -45,83 +45,27 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 8,
-                  "max": 12,
+                  "min": 8.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1,
+                  "value": 0.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
               }
             },
             {
-              "exerciseId": "user_senior_80f_counter_pushup",
+              "exerciseId": "user_home_80f_supported_hinge",
               "comment": {
-                "en": "Hands on counter or wall.",
-                "et": "Käed tasapinnal või seinal."
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 8,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_supported_row",
-              "comment": {
-                "en": "Light dumbbell, steady posture.",
-                "et": "Kerge hantel, stabiilne rüht."
-              },
-              "variants": [],
-              "targetSets": 3,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 1,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_glute_bridge",
-              "comment": {
-                "en": "Mat or firm bed.",
-                "et": "Matt või kindel alus."
+                "en": "Hands lightly on counter or wall.",
+                "et": "Käed kergelt tasapinnal või seinal."
               },
               "variants": [],
               "targetSets": 2,
@@ -129,27 +73,27 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10,
-                  "max": 15,
+                  "min": 10.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0,
+                  "value": 0.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
               }
             },
             {
-              "exerciseId": "user_senior_80f_seated_lateral_raise",
+              "exerciseId": "user_home_80f_counter_calf_raise",
               "comment": {
-                "en": "Seated with light weights.",
-                "et": "Istuvalt kergete raskustega."
+                "en": "Slow 3-second lowering.",
+                "et": "Aeglane 3-sekundiline langetamine."
               },
               "variants": [],
               "targetSets": 2,
@@ -157,8 +101,36 @@
                 "targetMetric": "reps",
                 "progressionType": "reps",
                 "targetBounds": {
-                  "min": 10,
-                  "max": 15,
+                  "min": 10.0,
+                  "max": 15.0,
+                  "unit": "reps"
+                },
+                "incrementAction": "increase_weight",
+                "stepIncrement": {
+                  "value": 0.0,
+                  "unit": "kg"
+                },
+                "resetToFloor": 1,
+                "fixedWeight": 0.0,
+                "fixedReps": 0,
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
+              }
+            },
+            {
+              "exerciseId": "user_home_80f_pull_up_item",
+              "comment": {
+                "en": "Use a water bottle, carton, or light bag; each arm.",
+                "et": "Kasuta veepudelit, pakki või kerget kotti; mõlemale käele."
+              },
+              "variants": [],
+              "targetSets": 2,
+              "progressionConfig": {
+                "targetMetric": "reps",
+                "progressionType": "reps",
+                "targetBounds": {
+                  "min": 8.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
@@ -167,17 +139,17 @@
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
               }
             },
             {
-              "exerciseId": "user_senior_80f_suitcase_carry",
+              "exerciseId": "user_home_80f_standing_brace",
               "comment": {
-                "en": "Slow walk, switch hands each set.",
-                "et": "Aeglane kõnd, vaheta kätt."
+                "en": "Breathe steadily while bracing.",
+                "et": "Hinga ühtlaselt pinget hoides."
               },
               "variants": [],
               "targetSets": 2,
@@ -185,26 +157,26 @@
                 "targetMetric": "time",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 20,
-                  "max": 40,
+                  "min": 15.0,
+                  "max": 30.0,
                   "unit": "seconds"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 1,
+                  "value": 0.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 30,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 20.0,
+                "fixedDistanceMeters": 0.0
               }
             }
           ],
           "mobilityExercises": [
             {
-              "exerciseId": "user_senior_80f_mob_shoulders",
+              "exerciseId": "user_home_80f_mob_shoulder_rolls",
               "comment": {
                 "en": "Warm-up",
                 "et": "Soojendus"
@@ -215,24 +187,24 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 10,
-                  "max": 12,
+                  "min": 10.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0,
+                  "value": 0.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
               }
             },
             {
-              "exerciseId": "user_senior_80f_mob_hips",
+              "exerciseId": "user_home_80f_mob_ankle_circles",
               "comment": {
                 "en": "Warm-up",
                 "et": "Soojendus"
@@ -243,48 +215,20 @@
                 "targetMetric": "none",
                 "progressionType": "none",
                 "targetBounds": {
-                  "min": 8,
-                  "max": 10,
+                  "min": 10.0,
+                  "max": 12.0,
                   "unit": "reps"
                 },
                 "incrementAction": "increase_weight",
                 "stepIncrement": {
-                  "value": 0,
+                  "value": 0.0,
                   "unit": "kg"
                 },
                 "resetToFloor": 1,
-                "fixedWeight": 0,
+                "fixedWeight": 0.0,
                 "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_mob_ankles",
-              "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
-              },
-              "variants": [],
-              "targetSets": 1,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
+                "fixedTimeSeconds": 0.0,
+                "fixedDistanceMeters": 0.0
               }
             }
           ],
@@ -293,84 +237,65 @@
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 8,
-                "max": 12,
+                "min": 8.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 8,
-                "max": 12,
+                "min": 10.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10,
-                "max": 12,
+                "min": 10.0,
+                "max": 15.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             },
             {
               "targetMetric": "reps",
               "progressionType": "reps",
               "targetBounds": {
-                "min": 10,
-                "max": 15,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10,
-                "max": 15,
+                "min": 8.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
@@ -379,29 +304,29 @@
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             },
             {
               "targetMetric": "time",
               "progressionType": "none",
               "targetBounds": {
-                "min": 20,
-                "max": 40,
+                "min": 15.0,
+                "max": 30.0,
                 "unit": "seconds"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 1,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 30,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 20.0,
+              "fixedDistanceMeters": 0.0
             }
           ],
           "mobilityExerciseProgressionConfigs": [
@@ -409,504 +334,46 @@
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 10,
-                "max": 12,
+                "min": 10.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             },
             {
               "targetMetric": "none",
               "progressionType": "none",
               "targetBounds": {
-                "min": 8,
-                "max": 10,
+                "min": 10.0,
+                "max": 12.0,
                 "unit": "reps"
               },
               "incrementAction": "increase_weight",
               "stepIncrement": {
-                "value": 0,
+                "value": 0.0,
                 "unit": "kg"
               },
               "resetToFloor": 1,
-              "fixedWeight": 0,
+              "fixedWeight": 0.0,
               "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 10,
-                "max": 12,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            }
-          ],
-          "isMobility": 0
-        },
-        {
-          "id": "split_senior_home_custom_b",
-          "name": {
-            "en": "Workout B (Home)",
-            "et": "Treening B (Kodu)"
-          },
-          "exercises": [
-            {
-              "exerciseId": "user_senior_80f_low_step_up",
-              "comment": {
-                "en": "Use handrail/counter for balance.",
-                "et": "Hoia tasakaaluks käsipuust."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 8,
-                  "max": 10,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_soft_rdl",
-              "comment": {
-                "en": "Soft knees, flat back.",
-                "et": "Pehmed põlved, sirge selg."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 1,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_seated_press",
-              "comment": {
-                "en": "Back support on chair.",
-                "et": "Seljatoega tool."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_seated_rear_fly",
-              "comment": {
-                "en": "Posture focus.",
-                "et": "Rühi fookus."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 12,
-                  "max": 15,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_seated_curl",
-              "comment": {
-                "en": "Controlled tempo.",
-                "et": "Rahulik tempo."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "reps",
-                "progressionType": "reps",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0.5,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_wall_plank",
-              "comment": {
-                "en": "Wall support.",
-                "et": "Seina toel."
-              },
-              "variants": [],
-              "targetSets": 2,
-              "progressionConfig": {
-                "targetMetric": "time",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 15,
-                  "max": 30,
-                  "unit": "seconds"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 20,
-                "fixedDistanceMeters": 0
-              }
-            }
-          ],
-          "mobilityExercises": [
-            {
-              "exerciseId": "user_senior_80f_mob_wrists",
-              "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
-              },
-              "variants": [],
-              "targetSets": 1,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 10,
-                  "max": 12,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_mob_leg_swings",
-              "comment": {
-                "en": "Warm-up",
-                "et": "Soojendus"
-              },
-              "variants": [],
-              "targetSets": 1,
-              "progressionConfig": {
-                "targetMetric": "none",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 8,
-                  "max": 10,
-                  "unit": "reps"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 0,
-                "fixedDistanceMeters": 0
-              }
-            },
-            {
-              "exerciseId": "user_senior_80f_mob_chest_stretch",
-              "comment": {
-                "en": "Cool-down",
-                "et": "Lõdvestus"
-              },
-              "variants": [],
-              "targetSets": 1,
-              "progressionConfig": {
-                "targetMetric": "time",
-                "progressionType": "none",
-                "targetBounds": {
-                  "min": 20,
-                  "max": 30,
-                  "unit": "seconds"
-                },
-                "incrementAction": "increase_weight",
-                "stepIncrement": {
-                  "value": 0,
-                  "unit": "kg"
-                },
-                "resetToFloor": 1,
-                "fixedWeight": 0,
-                "fixedReps": 0,
-                "fixedTimeSeconds": 20,
-                "fixedDistanceMeters": 0
-              }
-            }
-          ],
-          "exerciseProgressionConfigs": [
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 8,
-                "max": 10,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10,
-                "max": 12,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 1,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10,
-                "max": 12,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 12,
-                "max": 15,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "reps",
-              "progressionType": "reps",
-              "targetBounds": {
-                "min": 10,
-                "max": 12,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0.5,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "time",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 15,
-                "max": 30,
-                "unit": "seconds"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 20,
-              "fixedDistanceMeters": 0
-            }
-          ],
-          "mobilityExerciseProgressionConfigs": [
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 10,
-                "max": 12,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "none",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 8,
-                "max": 10,
-                "unit": "reps"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 0,
-              "fixedDistanceMeters": 0
-            },
-            {
-              "targetMetric": "time",
-              "progressionType": "none",
-              "targetBounds": {
-                "min": 20,
-                "max": 30,
-                "unit": "seconds"
-              },
-              "incrementAction": "increase_weight",
-              "stepIncrement": {
-                "value": 0,
-                "unit": "kg"
-              },
-              "resetToFloor": 1,
-              "fixedWeight": 0,
-              "fixedReps": 0,
-              "fixedTimeSeconds": 20,
-              "fixedDistanceMeters": 0
+              "fixedTimeSeconds": 0.0,
+              "fixedDistanceMeters": 0.0
             }
           ],
           "isMobility": 0
         }
       ],
-      "createdAt": "2026-12-28T00:07:00.000",
-      "updatedAt": "2026-12-28T00:07:00.000",
+      "createdAt": "2026-12-28T00:25:00.000",
+      "updatedAt": "2026-12-28T00:25:00.000",
       "orderIndex": 0,
       "profileId": "default_profile",
       "isStarred": 0,
@@ -917,7 +384,7 @@
   "workout_sets": [],
   "exercises": [
     {
-      "id": "user_senior_80f_chair_squat",
+      "id": "user_home_80f_sit_to_stand",
       "name": {
         "en": "Chair Sit-to-Stand",
         "es": "Chair Sit-to-Stand",
@@ -936,16 +403,16 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Stand in front of a sturdy chair with armrests, lower your hips back until lightly touching the seat, and stand up smoothly using your legs.",
-        "es": "Stand in front of a sturdy chair with armrests, lower your hips back until lightly touching the seat, and stand up smoothly using your legs.",
-        "fr": "Stand in front of a sturdy chair with armrests, lower your hips back until lightly touching the seat, and stand up smoothly using your legs.",
-        "de": "Stand in front of a sturdy chair with armrests, lower your hips back until lightly touching the seat, and stand up smoothly using your legs.",
-        "et": "Seisa toeka käetugedega tooli ees, lase puusad rahulikult kuni istmeni ja tõuse sujuvalt jalgade jõul püsti."
+        "en": "Stand in front of a sturdy chair, lower your hips back smoothly until seated, pause briefly, and stand back up using your legs. Use armrests lightly if needed.",
+        "es": "Stand in front of a sturdy chair, lower your hips back smoothly until seated, pause briefly, and stand back up using your legs. Use armrests lightly if needed.",
+        "fr": "Stand in front of a sturdy chair, lower your hips back smoothly until seated, pause briefly, and stand back up using your legs. Use armrests lightly if needed.",
+        "de": "Stand in front of a sturdy chair, lower your hips back smoothly until seated, pause briefly, and stand back up using your legs. Use armrests lightly if needed.",
+        "et": "Seisa toeka tooli ees, lasku rahulikult istuma, tee lühike paus ja tõuse jalgade jõul püsti. Vajadusel toeta kergelt käetugedele."
       },
       "media": [],
       "metrics": {
         "weight": {
-          "enabled": true
+          "enabled": false
         },
         "reps": {
           "enabled": true
@@ -967,132 +434,31 @@
       "photos": []
     },
     {
-      "id": "user_senior_80f_counter_pushup",
+      "id": "user_home_80f_supported_hinge",
       "name": {
-        "en": "Countertop Push-Up",
-        "es": "Countertop Push-Up",
-        "fr": "Countertop Push-Up",
-        "de": "Countertop Push-Up",
-        "et": "Kätekõverdused tasapinnal"
+        "en": "Supported Hip Hinge",
+        "es": "Supported Hip Hinge",
+        "fr": "Supported Hip Hinge",
+        "de": "Supported Hip Hinge",
+        "et": "Puusapainutus toega"
       },
       "tags": [
-        "tag_chest",
-        "tag_triceps",
-        "tag_front_delt",
-        "tag_bodyweight",
-        "tag_horizontal_push",
-        "tag_compound",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Place both hands on a sturdy kitchen counter or wall at chest height, step feet back slightly, lower your chest smoothly, and press back up.",
-        "es": "Place both hands on a sturdy kitchen counter or wall at chest height, step feet back slightly, lower your chest smoothly, and press back up.",
-        "fr": "Place both hands on a sturdy kitchen counter or wall at chest height, step feet back slightly, lower your chest smoothly, and press back up.",
-        "de": "Place both hands on a sturdy kitchen counter or wall at chest height, step feet back slightly, lower your chest smoothly, and press back up.",
-        "et": "Toeta mõlemad käed toekale köögitasapinnale või seinale rinna kõrgusele, astu veidi tahapoole, langeta rind rahulikult ja suru üles."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true,
-          "factor": 0.45
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_supported_row",
-      "name": {
-        "en": "Supported Dumbbell Row",
-        "es": "Supported Dumbbell Row",
-        "fr": "Supported Dumbbell Row",
-        "de": "Supported Dumbbell Row",
-        "et": "Toetatud tõmbed hantliga"
-      },
-      "tags": [
-        "tag_back",
-        "tag_rear_delt",
-        "tag_biceps",
-        "tag_dumbbell",
-        "tag_horizontal_pull",
-        "tag_compound",
-        "tag_unilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Brace one hand and knee or hip against a sturdy table or chair back, then pull a light dumbbell smoothly toward your ribs and lower slowly.",
-        "es": "Brace one hand and knee or hip against a sturdy table or chair back, then pull a light dumbbell smoothly toward your ribs and lower slowly.",
-        "fr": "Brace one hand and knee or hip against a sturdy table or chair back, then pull a light dumbbell smoothly toward your ribs and lower slowly.",
-        "de": "Brace one hand and knee or hip against a sturdy table or chair back, then pull a light dumbbell smoothly toward your ribs and lower slowly.",
-        "et": "Toeta üks käsi ja puus või põlv toekale lauale või toolile, tõmba kerge hantel sujuvalt roiete suunas ja langeta aeglaselt."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_glute_bridge",
-      "name": {
-        "en": "Supported Glute Bridge",
-        "es": "Supported Glute Bridge",
-        "fr": "Supported Glute Bridge",
-        "de": "Supported Glute Bridge",
-        "et": "Puusatõsted matil"
-      },
-      "tags": [
-        "tag_glutes",
         "tag_hamstrings",
+        "tag_glutes",
+        "tag_back",
         "tag_bodyweight",
         "tag_hinge",
-        "tag_isolation",
+        "tag_compound",
         "tag_bilateral"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Lie on your back on a mat or firm bed with knees bent and feet flat, lift your hips gently until aligned with your knees, pause briefly, and lower.",
-        "es": "Lie on your back on a mat or firm bed with knees bent and feet flat, lift your hips gently until aligned with your knees, pause briefly, and lower.",
-        "fr": "Lie on your back on a mat or firm bed with knees bent and feet flat, lift your hips gently until aligned with your knees, pause briefly, and lower.",
-        "de": "Lie on your back on a mat or firm bed with knees bent and feet flat, lift your hips gently until aligned with your knees, pause briefly, and lower.",
-        "et": "Lama selili matil või kindlal alusel kõverdatud põlvedega, tõsta puusad rahulikult põlvedega ühele joonele, tee lühike paus ja langeta."
+        "en": "Stand facing a wall or kitchen counter with soft knees and fingertips resting lightly for balance. Push your hips back with a flat spine until you feel a mild hamstring stretch, then stand tall.",
+        "es": "Stand facing a wall or kitchen counter with soft knees and fingertips resting lightly for balance. Push your hips back with a flat spine until you feel a mild hamstring stretch, then stand tall.",
+        "fr": "Stand facing a wall or kitchen counter with soft knees and fingertips resting lightly for balance. Push your hips back with a flat spine until you feel a mild hamstring stretch, then stand tall.",
+        "de": "Stand facing a wall or kitchen counter with soft knees and fingertips resting lightly for balance. Push your hips back with a flat spine until you feel a mild hamstring stretch, then stand tall.",
+        "et": "Seisa näoga seina või köögitasapinna poole, põlved kergelt kõverad ja sõrmeotsad tasakaaluks toetatud. Lükka puusad sirge seljaga taha kuni kerge tagareie venituseni ja tõuse sirgeks."
       },
       "media": [],
       "metrics": {
@@ -1119,129 +485,28 @@
       "photos": []
     },
     {
-      "id": "user_senior_80f_seated_lateral_raise",
+      "id": "user_home_80f_counter_calf_raise",
       "name": {
-        "en": "Seated Lateral Raise",
-        "es": "Seated Lateral Raise",
-        "fr": "Seated Lateral Raise",
-        "de": "Seated Lateral Raise",
-        "et": "Tõsted küljele istudes"
+        "en": "Supported Calf Raise",
+        "es": "Supported Calf Raise",
+        "fr": "Supported Calf Raise",
+        "de": "Supported Calf Raise",
+        "et": "Pöiatõus toega"
       },
       "tags": [
-        "tag_side_delt",
-        "tag_dumbbell",
-        "tag_vertical_push",
+        "tag_calves",
+        "tag_bodyweight",
         "tag_isolation",
         "tag_bilateral"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit upright on a sturdy chair holding light dumbbells or water bottles at your sides, raise arms out to shoulder height with soft elbows, and lower slowly.",
-        "es": "Sit upright on a sturdy chair holding light dumbbells or water bottles at your sides, raise arms out to shoulder height with soft elbows, and lower slowly.",
-        "fr": "Sit upright on a sturdy chair holding light dumbbells or water bottles at your sides, raise arms out to shoulder height with soft elbows, and lower slowly.",
-        "de": "Sit upright on a sturdy chair holding light dumbbells or water bottles at your sides, raise arms out to shoulder height with soft elbows, and lower slowly.",
-        "et": "Istu sirgelt toekal toolil hoides kergeid hantleid või veepudeleid külgedel, tõsta käed kergelt kõverdatud küünarnukkidega õla kõrgusele ja langeta."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_suitcase_carry",
-      "name": {
-        "en": "Slow Suitcase Carry",
-        "es": "Slow Suitcase Carry",
-        "fr": "Slow Suitcase Carry",
-        "de": "Slow Suitcase Carry",
-        "et": "Aeglane kandmine ühes käes"
-      },
-      "tags": [
-        "tag_core",
-        "tag_forearms",
-        "tag_dumbbell",
-        "tag_carry",
-        "tag_compound",
-        "tag_unilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Walk slowly across the room with tall posture holding a light dumbbell or small bag in one hand for balance and core stability; switch hands each set.",
-        "es": "Walk slowly across the room with tall posture holding a light dumbbell or small bag in one hand for balance and core stability; switch hands each set.",
-        "fr": "Walk slowly across the room with tall posture holding a light dumbbell or small bag in one hand for balance and core stability; switch hands each set.",
-        "de": "Walk slowly across the room with tall posture holding a light dumbbell or small bag in one hand for balance and core stability; switch hands each set.",
-        "et": "Kõnni aeglaselt üle toa sirge rühiga, hoides ühes käes kerget hantlit või väikest kotti tasakaalu ja kere jaoks; vaheta kätt igal seerial."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": false
-        },
-        "time": {
-          "enabled": true
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_low_step_up",
-      "name": {
-        "en": "Low Step-Up (Rail Support)",
-        "es": "Low Step-Up (Rail Support)",
-        "fr": "Low Step-Up (Rail Support)",
-        "de": "Low Step-Up (Rail Support)",
-        "et": "Madal astumine toega"
-      },
-      "tags": [
-        "tag_quads",
-        "tag_glutes",
-        "tag_bodyweight",
-        "tag_lunge",
-        "tag_compound",
-        "tag_unilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Using a low, sturdy step beside a handrail or counter for balance, step up with one foot, bring the second foot up, and step down with control.",
-        "es": "Using a low, sturdy step beside a handrail or counter for balance, step up with one foot, bring the second foot up, and step down with control.",
-        "fr": "Using a low, sturdy step beside a handrail or counter for balance, step up with one foot, bring the second foot up, and step down with control.",
-        "de": "Using a low, sturdy step beside a handrail or counter for balance, step up with one foot, bring the second foot up, and step down with control.",
-        "et": "Kasuta madalat toekat astet käsipuu või tasapinna kõrval tasakaaluks, astu ühe jalaga üles, too teine järgi ja astu kontrollitult alla."
+        "en": "Stand tall holding a sturdy chair back or kitchen counter for balance, rise slowly onto the balls of your feet, pause for a second at the top, and lower smoothly over 3 seconds.",
+        "es": "Stand tall holding a sturdy chair back or kitchen counter for balance, rise slowly onto the balls of your feet, pause for a second at the top, and lower smoothly over 3 seconds.",
+        "fr": "Stand tall holding a sturdy chair back or kitchen counter for balance, rise slowly onto the balls of your feet, pause for a second at the top, and lower smoothly over 3 seconds.",
+        "de": "Stand tall holding a sturdy chair back or kitchen counter for balance, rise slowly onto the balls of your feet, pause for a second at the top, and lower smoothly over 3 seconds.",
+        "et": "Seisa sirgelt hoides tasakaaluks tooli seljatoest või köögitasapinnast, tõuse rahulikult päkkadele, hoia üleval sekund ja langeta kontrollitult 3 sekundiga."
       },
       "media": [],
       "metrics": {
@@ -1262,188 +527,37 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.6
+          "factor": 1.0
         }
       },
       "photos": []
     },
     {
-      "id": "user_senior_80f_soft_rdl",
+      "id": "user_home_80f_pull_up_item",
       "name": {
-        "en": "Soft-Knee Dumbbell Hinge",
-        "es": "Soft-Knee Dumbbell Hinge",
-        "fr": "Soft-Knee Dumbbell Hinge",
-        "de": "Soft-Knee Dumbbell Hinge",
-        "et": "Hantlitega puusapainutus"
+        "en": "Supported Household Pull",
+        "es": "Supported Household Pull",
+        "fr": "Supported Household Pull",
+        "de": "Supported Household Pull",
+        "et": "Tõmme koduse raskusega"
       },
       "tags": [
-        "tag_hamstrings",
-        "tag_glutes",
         "tag_back",
-        "tag_dumbbell",
-        "tag_hinge",
-        "tag_compound",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Stand with soft knees and light dumbbells in front of your thighs, push hips gently backward with a flat spine until a mild hamstring stretch, then return tall.",
-        "es": "Stand with soft knees and light dumbbells in front of your thighs, push hips gently backward with a flat spine until a mild hamstring stretch, then return tall.",
-        "fr": "Stand with soft knees and light dumbbells in front of your thighs, push hips gently backward with a flat spine until a mild hamstring stretch, then return tall.",
-        "de": "Stand with soft knees and light dumbbells in front of your thighs, push hips gently backward with a flat spine until a mild hamstring stretch, then return tall.",
-        "et": "Seisa kergelt kõverdatud põlvedega ja kergete hantlitega reite ees, lükka puusad sirge seljaga õrnalt taha kuni kerge venitustundeni ja tõuse püsti."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_seated_press",
-      "name": {
-        "en": "Seated Dumbbell Press",
-        "es": "Seated Dumbbell Press",
-        "fr": "Seated Dumbbell Press",
-        "de": "Seated Dumbbell Press",
-        "et": "Õlgade surumine istudes"
-      },
-      "tags": [
-        "tag_front_delt",
-        "tag_side_delt",
-        "tag_triceps",
-        "tag_dumbbell",
-        "tag_vertical_push",
-        "tag_compound",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit on a chair with back support, hold light dumbbells at shoulder level, press smoothly overhead without locking elbows hard, and lower with control.",
-        "es": "Sit on a chair with back support, hold light dumbbells at shoulder level, press smoothly overhead without locking elbows hard, and lower with control.",
-        "fr": "Sit on a chair with back support, hold light dumbbells at shoulder level, press smoothly overhead without locking elbows hard, and lower with control.",
-        "de": "Sit on a chair with back support, hold light dumbbells at shoulder level, press smoothly overhead without locking elbows hard, and lower with control.",
-        "et": "Istu seljatoega toolil, hoia kergeid hantleid õla kõrgusel, suru sujuvalt üles küünarnukke järsult lukustamata ja langeta kontrollitult."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_seated_rear_fly",
-      "name": {
-        "en": "Seated Rear Delt Fly",
-        "es": "Seated Rear Delt Fly",
-        "fr": "Seated Rear Delt Fly",
-        "de": "Seated Rear Delt Fly",
-        "et": "Tagaõla lendamine istudes"
-      },
-      "tags": [
-        "tag_rear_delt",
-        "tag_back",
-        "tag_dumbbell",
-        "tag_horizontal_pull",
-        "tag_isolation",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit near the front edge of a chair with a slight forward hinge, open light dumbbells out to the sides to strengthen upper-back posture, and lower slowly.",
-        "es": "Sit near the front edge of a chair with a slight forward hinge, open light dumbbells out to the sides to strengthen upper-back posture, and lower slowly.",
-        "fr": "Sit near the front edge of a chair with a slight forward hinge, open light dumbbells out to the sides to strengthen upper-back posture, and lower slowly.",
-        "de": "Sit near the front edge of a chair with a slight forward hinge, open light dumbbells out to the sides to strengthen upper-back posture, and lower slowly.",
-        "et": "Istu tooli esiserva lähedal kergelt ette kallutatult, ava kerged hantlid külgedele ülaselja rühi tugevdamiseks ja langeta aeglaselt."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": true
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": false,
-          "factor": 1
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_seated_curl",
-      "name": {
-        "en": "Seated Bicep Curl",
-        "es": "Seated Bicep Curl",
-        "fr": "Seated Bicep Curl",
-        "de": "Seated Bicep Curl",
-        "et": "Biitsepsi kõverdamine istudes"
-      },
-      "tags": [
         "tag_biceps",
-        "tag_forearms",
-        "tag_dumbbell",
-        "tag_vertical_pull",
-        "tag_isolation",
-        "tag_bilateral"
+        "tag_rear_delt",
+        "tag_bodyweight",
+        "tag_horizontal_pull",
+        "tag_compound",
+        "tag_unilateral"
       ],
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit tall with elbows close to your ribs and curl light dumbbells up smoothly to shoulder height, then lower under full control.",
-        "es": "Sit tall with elbows close to your ribs and curl light dumbbells up smoothly to shoulder height, then lower under full control.",
-        "fr": "Sit tall with elbows close to your ribs and curl light dumbbells up smoothly to shoulder height, then lower under full control.",
-        "de": "Sit tall with elbows close to your ribs and curl light dumbbells up smoothly to shoulder height, then lower under full control.",
-        "et": "Istu sirgelt küünarnukid roiete ligidal, kõverda kerged hantlid sujuvalt õla kõrgusele ja langeta täieliku kontrolliga."
+        "en": "Rest one hand on a sturdy table or chair back for balance, hold a light household item (like a water bottle, milk carton, or small bag) in the other hand, and pull your elbow smoothly up toward your ribs.",
+        "es": "Rest one hand on a sturdy table or chair back for balance, hold a light household item (like a water bottle, milk carton, or small bag) in the other hand, and pull your elbow smoothly up toward your ribs.",
+        "fr": "Rest one hand on a sturdy table or chair back for balance, hold a light household item (like a water bottle, milk carton, or small bag) in the other hand, and pull your elbow smoothly up toward your ribs.",
+        "de": "Rest one hand on a sturdy table or chair back for balance, hold a light household item (like a water bottle, milk carton, or small bag) in the other hand, and pull your elbow smoothly up toward your ribs.",
+        "et": "Toeta üks käsi tasakaaluks toekale lauale või toolile, võta teise kätte kerge kodune ese (nt veepudel, piimapakk või väike kott) ja tõmba küünarnukk sujuvalt roiete suunas üles."
       },
       "media": [],
       "metrics": {
@@ -1464,19 +578,19 @@
         },
         "bodyweight": {
           "enabled": false,
-          "factor": 1
+          "factor": 1.0
         }
       },
       "photos": []
     },
     {
-      "id": "user_senior_80f_wall_plank",
+      "id": "user_home_80f_standing_brace",
       "name": {
-        "en": "Wall Plank Hold",
-        "es": "Wall Plank Hold",
-        "fr": "Wall Plank Hold",
-        "de": "Wall Plank Hold",
-        "et": "Seinaplank"
+        "en": "Standing Core Brace Hold",
+        "es": "Standing Core Brace Hold",
+        "fr": "Standing Core Brace Hold",
+        "de": "Standing Core Brace Hold",
+        "et": "Seistes kerepinge hoidmine"
       },
       "tags": [
         "tag_core",
@@ -1488,11 +602,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Place forearms or palms against a wall at shoulder height, step back slightly, brace your belly gently to keep a straight line, and breathe steadily.",
-        "es": "Place forearms or palms against a wall at shoulder height, step back slightly, brace your belly gently to keep a straight line, and breathe steadily.",
-        "fr": "Place forearms or palms against a wall at shoulder height, step back slightly, brace your belly gently to keep a straight line, and breathe steadily.",
-        "de": "Place forearms or palms against a wall at shoulder height, step back slightly, brace your belly gently to keep a straight line, and breathe steadily.",
-        "et": "Toeta küünarvarred või peopesad õla kõrgusel vastu seina, astu veidi tahapoole, hoia kerelihased õrnalt pinges ja hinga ühtlaselt."
+        "en": "Stand tall next to a wall or chair for balance with hands on your belly or counter. Gently tighten your stomach and glutes as if preparing for a light cough, breathing slowly and steadily.",
+        "es": "Stand tall next to a wall or chair for balance with hands on your belly or counter. Gently tighten your stomach and glutes as if preparing for a light cough, breathing slowly and steadily.",
+        "fr": "Stand tall next to a wall or chair for balance with hands on your belly or counter. Gently tighten your stomach and glutes as if preparing for a light cough, breathing slowly and steadily.",
+        "de": "Stand tall next to a wall or chair for balance with hands on your belly or counter. Gently tighten your stomach and glutes as if preparing for a light cough, breathing slowly and steadily.",
+        "et": "Seisa sirgelt seina või tooli kõrval. Pingesta õrnalt kõhu- ja tuharalihased ning hoia rühti, hingates kogu aeg rahulikult ja ühtlaselt."
       },
       "media": [],
       "metrics": {
@@ -1513,13 +627,13 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0.35
+          "factor": 0.3
         }
       },
       "photos": []
     },
     {
-      "id": "user_senior_80f_mob_shoulders",
+      "id": "user_home_80f_mob_shoulder_rolls",
       "name": {
         "en": "Gentle Shoulder Rolls",
         "es": "Gentle Shoulder Rolls",
@@ -1535,11 +649,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Roll both shoulders smoothly forward and backward in comfortable circles to release neck and upper-back tension.",
-        "es": "Roll both shoulders smoothly forward and backward in comfortable circles to release neck and upper-back tension.",
-        "fr": "Roll both shoulders smoothly forward and backward in comfortable circles to release neck and upper-back tension.",
-        "de": "Roll both shoulders smoothly forward and backward in comfortable circles to release neck and upper-back tension.",
-        "et": "Tee õlgadega rahulikke ringe ette ja taha, et vabastada kaela- ja ülaseljapinget."
+        "en": "Roll both shoulders smoothly forward and backward in comfortable circles to warm up the upper back and shoulders.",
+        "es": "Roll both shoulders smoothly forward and backward in comfortable circles to warm up the upper back and shoulders.",
+        "fr": "Roll both shoulders smoothly forward and backward in comfortable circles to warm up the upper back and shoulders.",
+        "de": "Roll both shoulders smoothly forward and backward in comfortable circles to warm up the upper back and shoulders.",
+        "et": "Tee õlgadega rahulikke ringe ette ja taha, et ülaselg ja õlad soojaks teha."
       },
       "media": [],
       "metrics": {
@@ -1560,67 +674,19 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0
+          "factor": 0.0
         }
       },
       "photos": []
     },
     {
-      "id": "user_senior_80f_mob_hips",
+      "id": "user_home_80f_mob_ankle_circles",
       "name": {
-        "en": "Seated Hip Circles",
-        "es": "Seated Hip Circles",
-        "fr": "Seated Hip Circles",
-        "de": "Seated Hip Circles",
-        "et": "Puusaringid istudes"
-      },
-      "tags": [
-        "tag_bodyweight",
-        "tag_mobility",
-        "tag_rotation",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Sit tall with hands on hips or thighs and draw gentle circles with your pelvis in both directions.",
-        "es": "Sit tall with hands on hips or thighs and draw gentle circles with your pelvis in both directions.",
-        "fr": "Sit tall with hands on hips or thighs and draw gentle circles with your pelvis in both directions.",
-        "de": "Sit tall with hands on hips or thighs and draw gentle circles with your pelvis in both directions.",
-        "et": "Istu sirgelt käed puusadel või reitel ja tee vaagnaga rahulikke ringe mõlemas suunas."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true,
-          "factor": 0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_mob_ankles",
-      "name": {
-        "en": "Seated Ankle Pumps & Circles",
-        "es": "Seated Ankle Pumps & Circles",
-        "fr": "Seated Ankle Pumps & Circles",
-        "de": "Seated Ankle Pumps & Circles",
-        "et": "Hüppeliigese ringid istudes"
+        "en": "Seated Ankle Circles",
+        "es": "Seated Ankle Circles",
+        "fr": "Seated Ankle Circles",
+        "de": "Seated Ankle Circles",
+        "et": "Hüppeliigeseringid istudes"
       },
       "tags": [
         "tag_bodyweight",
@@ -1631,11 +697,11 @@
       "variants": [],
       "variantNameMaps": {},
       "description": {
-        "en": "Sit comfortably and rotate each ankle gently in both directions to support circulation and ankle mobility.",
-        "es": "Sit comfortably and rotate each ankle gently in both directions to support circulation and ankle mobility.",
-        "fr": "Sit comfortably and rotate each ankle gently in both directions to support circulation and ankle mobility.",
-        "de": "Sit comfortably and rotate each ankle gently in both directions to support circulation and ankle mobility.",
-        "et": "Istu mugavalt ja tee kummagi hüppeliigesega rahulikke ringe mõlemas suunas."
+        "en": "Sit comfortably on a chair and rotate each ankle gently in both directions.",
+        "es": "Sit comfortably on a chair and rotate each ankle gently in both directions.",
+        "fr": "Sit comfortably on a chair and rotate each ankle gently in both directions.",
+        "de": "Sit comfortably on a chair and rotate each ankle gently in both directions.",
+        "et": "Istu mugavalt toolil ja tee kummagi hüppeliigesega rahulikke ringe mõlemas suunas."
       },
       "media": [],
       "metrics": {
@@ -1656,149 +722,7 @@
         },
         "bodyweight": {
           "enabled": true,
-          "factor": 0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_mob_wrists",
-      "name": {
-        "en": "Wrist Mobility Circles",
-        "es": "Wrist Mobility Circles",
-        "fr": "Wrist Mobility Circles",
-        "de": "Wrist Mobility Circles",
-        "et": "Randmeringid"
-      },
-      "tags": [
-        "tag_bodyweight",
-        "tag_mobility",
-        "tag_rotation",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Gently rotate both wrists in small circles in each direction to warm up the joints before lifting.",
-        "es": "Gently rotate both wrists in small circles in each direction to warm up the joints before lifting.",
-        "fr": "Gently rotate both wrists in small circles in each direction to warm up the joints before lifting.",
-        "de": "Gently rotate both wrists in small circles in each direction to warm up the joints before lifting.",
-        "et": "Tee mõlema randmega väikseid rahulikke ringe kummaski suunas enne harjutusi."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true,
-          "factor": 0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_mob_leg_swings",
-      "name": {
-        "en": "Supported Pendulum Leg Swings",
-        "es": "Supported Pendulum Leg Swings",
-        "fr": "Supported Pendulum Leg Swings",
-        "de": "Supported Pendulum Leg Swings",
-        "et": "Jalgade kiigutamine toega"
-      },
-      "tags": [
-        "tag_bodyweight",
-        "tag_mobility",
-        "tag_unilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Hold a sturdy chair back or counter with one hand and swing the opposite leg gently front-to-back within a pain-free range.",
-        "es": "Hold a sturdy chair back or counter with one hand and swing the opposite leg gently front-to-back within a pain-free range.",
-        "fr": "Hold a sturdy chair back or counter with one hand and swing the opposite leg gently front-to-back within a pain-free range.",
-        "de": "Hold a sturdy chair back or counter with one hand and swing the opposite leg gently front-to-back within a pain-free range.",
-        "et": "Hoia ühe käega toekast toolist või tasapinnast ja kiiguta teist jalga valuvabas ulatuses ette-taha."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": true
-        },
-        "time": {
-          "enabled": false
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true,
-          "factor": 0
-        }
-      },
-      "photos": []
-    },
-    {
-      "id": "user_senior_80f_mob_chest_stretch",
-      "name": {
-        "en": "Doorframe Chest Stretch",
-        "es": "Doorframe Chest Stretch",
-        "fr": "Doorframe Chest Stretch",
-        "de": "Doorframe Chest Stretch",
-        "et": "Rinna venitus ukseavas"
-      },
-      "tags": [
-        "tag_bodyweight",
-        "tag_flexibility",
-        "tag_bilateral"
-      ],
-      "variants": [],
-      "variantNameMaps": {},
-      "description": {
-        "en": "Place forearms lightly on a doorframe just below shoulder height and lean gently forward for a comfortable chest stretch.",
-        "es": "Place forearms lightly on a doorframe just below shoulder height and lean gently forward for a comfortable chest stretch.",
-        "fr": "Place forearms lightly on a doorframe just below shoulder height and lean gently forward for a comfortable chest stretch.",
-        "de": "Place forearms lightly on a doorframe just below shoulder height and lean gently forward for a comfortable chest stretch.",
-        "et": "Toeta küünarvarred kergelt ukseavale veidi alla õla kõrguse ja kalla õrnalt ette rinna venitamiseks."
-      },
-      "media": [],
-      "metrics": {
-        "weight": {
-          "enabled": false
-        },
-        "reps": {
-          "enabled": false
-        },
-        "time": {
-          "enabled": true
-        },
-        "distance": {
-          "enabled": false
-        },
-        "rir": {
-          "enabled": false
-        },
-        "bodyweight": {
-          "enabled": true,
-          "factor": 0
+          "factor": 0.0
         }
       },
       "photos": []
